@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "posted_at": "2026-12-15T03:10:05+05:00",
+  "title": "What If You Opened a Plane Door Mid-Flight? ✈️",
+  "topic": "What if you opened a plane door mid-flight at 36,000 feet?",
+  "topic_reason": "Peak holiday air-travel season in the US/UK; a hugely searched everyday 'you' question (insights rule 1) whose first answer is a bigger surprise than the question (you physically can't: ~24,000 lb, six cars) to fix the 4-10 s drop (rule 2), plus a famous real event (Alaska 1282 door plug, Jan 2024, iPhone survived a 16,000 ft fall).",
+  "blender_opener_used": true,
+  "blender_opener_frames": 60,
+  "duration_s": 32.77,
+  "video_url": "https://raw.githubusercontent.com/zyphertech11-bot/whatiffery-shorts/main/videos/2026-12-15/whatiffery_what-if-you-opened-a-plane-door-mid-flight_2026-12-15.mp4",
+  "youtube": {
+    "status": "failed_retry_scheduled",
+    "error": "Windsor free plan: daily YouTube upload limit reached (1/day, resets at midnight Pacific = 13:00 PKT). Nothing was uploaded. One retry scheduled for 2026-12-15T13:10:00+05:00 with publish_at 2026-12-15T22:00:00+05:00."
+  },
+  "instagram": {
+    "status": "published",
+    "media_id": "17901170304413747"
+  },
+  "facebook": {
+    "status": "published",
+    "video_id": "1382533247181733",
+    "post_id": "1459307633943548_122102499495579664"
+  },
+  "tiktok": {
+    "status": "skipped",
+    "reason": "TikTok intentionally not used (cannot pay creators in Pakistan; refuses raw.githubusercontent.com links)."
+  },
+  "pinned_comment": "Be honest: after this, window seat or exit row? ✈️👇"
+}
