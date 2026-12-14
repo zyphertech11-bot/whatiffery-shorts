@@ -1,34 +1,42 @@
 # Whatiffery insights
 
-_Last updated: 2026-12-10 (weekly review). Data: Windsor.ai, last ~29 days (the Windsor trial only reaches 30 days back)._
+_Last updated: 2026-12-14 (weekly review). Data: Windsor.ai, last 28 days (the Windsor trial only reaches 30 days back, so older lifetime totals are not visible)._
 
 ## Caveat first
-Only 5 videos are visible on YouTube in this window and view counts are small (36 to ~1,300). YouTube Analytics per-video rows and audience-retention curves came back empty or near-empty (analytics lag / low volume), so there is **no retention curve yet**. Treat everything below as early signals, not firm conclusions. Re-check once 10+ videos have 1,000+ views.
+Still a small sample: 6 Shorts are visible on YouTube in this window, but YouTube Analytics only has rows for 4 of them with meaningful views (the 12 Dec and 13 Dec uploads have no analytics rows yet: normal 1-2 day lag). Only 2 videos have retention curves and one of them (shooting star) is based on ~50 engaged views. Instagram gives the most complete picture this week (5 Whatiffery reels). Treat this as direction, not proof; re-check once 10+ videos have 1,000+ views.
 
-## YouTube (lifetime views at 2026-12-10)
-| Video | Published | Views | Likes |
-|---|---|---|---|
-| What If Friction Disappeared? 🧊 | 2026-12-09 | 1,287 (in ~1 day) | 25 |
-| What If Gravity Turned Off for 10 Seconds? 😱 | 2026-10-29 | 1,282 | 28 |
-| What If Everyone on Earth Jumped at Once? 🌍 | 2026-10-31 | 670 | 10 |
-| What If a 1 km Asteroid Hit the Atlantic? ☄️ | 2026-11-08 | 558 | 10 |
-| What If Earth Never Had a Moon? 🌙 | 2026-10-30 | 36 | 2 |
+## YouTube (last 28 days)
+| Video | Views | Engaged views | Avg % viewed | Likes | Subs |
+|---|---|---|---|---|---|
+| What If Friction Disappeared? (9 Dec) | 1,296 | 624 (48%) | 66% | 25 | 2 |
+| What If a Shooting Star Hit Your House? (11 Dec) | 218 | 51 (23%) | 61% | 2 | 0 |
+| Christmas presents (12 Dec), Elevator (13 Dec) | no analytics rows yet | | | | |
+| Older Oct/Nov videos | 1-7 views each in the window (their initial push is over) | | | | |
 
-- **Best:** Friction and Gravity off. Both change the viewer's *own body and everyday world instantly* (you can't walk, you float). Instant, personal, visual.
-- **Worst:** "Earth never had a Moon": abstract, slow-burn, no single dramatic moment, nothing happens to *you* right now.
-- Middle: crowd/impact topics (jump, asteroid) do OK: clear visual, but less personal.
-- The 2026-12-09 video (first with the scheduled 22:00 PKT public time) reached ~1.3k views in one day, the channel's fastest start.
+Retention curves (audience_watch_ratio, >1 means replays):
+- **Friction:** 1.23 at the start, still 1.07 at 10% of the video, then the steepest fall of the video between 10% and 20% (1.07 -> 0.82), i.e. roughly seconds 4-10. After that it flattens and 47% are still there at the end (relative retention 0.89 at the end = better than similar videos).
+- **Shooting star:** strong first seconds (1.3 -> 1.2 = viewers replaying the opener), then a cliff between 14% and 28% (1.16 -> 0.65), again roughly seconds 4-9, and a second drop in the last 3%.
+- Both videos lose viewers at the **same spot: right after the opener, when the video moves from the dramatic moment into explanation.** The first 2-3 s are working (people even replay them).
 
-## Instagram
-- Friction reel: 1,887 views, 1,367 reach, avg watch 25.1 s, **29% skipped in the first 3 s**, 3 shares.
-- Instagram currently gives more reach than YouTube per video. The 3-second skip rate (~29%) is the main lever.
+## Instagram (Whatiffery reels)
+| Reel | Views | Reach | Avg watch | Skip <3 s | Likes |
+|---|---|---|---|---|---|
+| Friction (9 Dec) | 1,891 | 1,369 | 25.0 s | 29.2% | 27 |
+| Elevator cable snapped (13 Dec) | 1,607 | 1,108 | 16.0 s | **36.7%** | 23 |
+| Deliver every Christmas present (12 Dec) | 1,312 | 998 | **28.4 s** | 28.9% | 21 |
+| Shooting star hit your house (11 Dec) | 213 | 169 | 11.4 s | 32.5% | 0 |
+
+- **Best:** Friction (most views) and Christmas presents (longest watch: 28.4 s, the best hold so far). Both put **"you" inside a situation everyone instantly understands**, and Christmas rode the season.
+- **Worst:** Shooting star: lowest everywhere (YouTube 23% engaged, IG 213 views, 11 s watch). "Shooting star" + roof is a rare, abstract event; the Geminids news hook did not carry it.
+- Elevator got good reach but the highest early skip (36.7%) and short watch (16 s): the fall premise pulls people in, but the opener did not hold them as well as friction/Christmas.
+- Shares and saves are near zero on every reel; comments are near zero too (the pinned-question approach is not yet producing replies).
 
 ## Facebook
-- Friction reel: 77 people reached, ~0 counted views so far. Facebook is a minor channel for now.
+- Reach 0-196 per reel and 0 counted 3-second views. Still a minor channel; no conclusions possible.
 
 ## Rules for the next videos
-1. Prefer topics where something happens **to the viewer or their everyday world instantly** (body, home, city), or a famous figure/event people already know; avoid abstract "never had X from the start" premises.
-2. Make frame 1 a moving, high-contrast "something is wrong" moment (fireball, people floating) with the question caption already on screen: the 29% early skip says the first second must sell the video.
-3. Keep length ~30-35 s: Instagram viewers watched ~25 s on average of the friction reel, so payoffs belong before ~28 s and the end must loop.
-4. Ride seasonal/search demand (December: Christmas, Geminids, solstice) when it fits the "ridiculous question, real physics" format.
-5. Keep publishing YouTube at 22:00 PKT (US/UK evening window); it gave the best first-day start.
+1. **Keep "YOU + everyday world + instantly"** as the topic filter (friction, Christmas delivery, elevator all beat the abstract/rare ones). Seasonal angles help when they change *your* day (Christmas, a cold snap), not when they are a distant sky event.
+2. **Fix seconds 4-10.** That is where both retention curves fall. Line 2 must be a *bigger* surprise than line 1, not context or definitions; cut from the opener straight into a second visual shock, with a live number changing on screen.
+3. **Front-load the strongest fact by ~12 s and keep videos 30-35 s.** The best IG watch time is 28 s; payoffs after ~28 s are seen by fewer than half.
+4. **The first frame must already show the dramatic thing happening** (not a build-up): the opener is the part people replay. Keep the photoreal Blender opener, but make it 2 s, not longer.
+5. **Ask a sharper either/or question** in captions and the pinned comment ("Would you X or Y?") to get the first comments; comments and shares are currently ~0. Keep the 22:00 PKT YouTube slot.
