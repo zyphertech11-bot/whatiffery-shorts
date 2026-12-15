@@ -9,8 +9,12 @@
   "duration_s": 32.77,
   "video_url": "https://raw.githubusercontent.com/zyphertech11-bot/whatiffery-shorts/main/videos/2026-12-15/whatiffery_what-if-you-opened-a-plane-door-mid-flight_2026-12-15.mp4",
   "youtube": {
-    "status": "failed_retry_scheduled",
-    "error": "Windsor free plan: daily YouTube upload limit reached (1/day, resets at midnight Pacific = 13:00 PKT). Nothing was uploaded. One retry scheduled for 2026-12-15T13:10:00+05:00 with publish_at 2026-12-15T22:00:00+05:00."
+    "status": "scheduled",
+    "video_id": "wbsQcjdC7j4",
+    "url": "https://www.youtube.com/watch?v=wbsQcjdC7j4",
+    "publish_at": "2026-12-15T22:00:00+05:00",
+    "uploaded_at": "2026-12-15T13:11:00+05:00",
+    "note": "First attempt at 03:30 PKT hit Windsor's 1-upload/day limit (resets midnight Pacific); retried once after reset."
   },
   "instagram": {
     "status": "published",
