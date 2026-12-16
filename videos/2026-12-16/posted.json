@@ -9,9 +9,12 @@
   "duration_s": 33.72,
   "video_url": "https://raw.githubusercontent.com/zyphertech11-bot/whatiffery-shorts/main/videos/2026-12-16/whatiffery_what-if-you-fell-through-a-frozen-lake_2026-12-16.mp4",
   "youtube": {
-    "status": "pending",
-    "reason": "Windsor allows 1 YouTube upload per Pacific day and 15 Dec's was already used; no attempt made. Upload due after 13:00 PKT (midnight Pacific).",
+    "status": "scheduled",
+    "video_id": "bNZigrjVdO8",
+    "url": "https://www.youtube.com/watch?v=bNZigrjVdO8",
     "publish_at": "2026-12-16T22:00:00+05:00",
+    "uploaded_at": "2026-12-16T13:09:22+05:00",
+    "note": "Uploaded after Windsor's 1-upload/day limit reset (midnight Pacific).",
     "description": "What if you fell through a frozen lake?\n\nMost people think the cold gets you in minutes. It doesn't. The first danger is cold shock: one huge gasp, then breathing up to 10 times faster for about a minute. After that you have roughly 10 minutes before your arms and legs stop working, so turn back to the ice that already held you, kick, and slide out flat. Passing out from hypothermia takes closer to an hour.\n\n🤯 Did you know? In May 1999, skier Anna Bågenholm was trapped under ice in Norway for 80 minutes. Her body temperature fell to 13.7°C (56.7°F), and she survived, then went on to work at the same hospital that saved her.\n\nIce is never 100% safe. Check it, never go alone, and in an emergency call 911 (US) or 999 (UK).\n\nWould YOU survive? Comment below 👇\nGot a crazy 'what if'? Drop it and it might be the next episode!\n\n#whatif #science #shorts #physics #winter #frozenlake #survival",
     "tags": [
       "what if you fell through ice",
