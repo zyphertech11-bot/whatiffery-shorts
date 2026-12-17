@@ -81,10 +81,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - The label PROPERTY OF GRANDMA is on the charger from frame 1. Plant the twist in plain sight again, with something new.
 - Jokes used: "Take a number" 9,000,001, "We're on six", "She went to voicemail", "That's so weird".
 
-## Early numbers (17 Dec, 1 pm New York)
-- Is Your Fridge Running (16 Dec): 1,375 views, 71 likes, 31 shares, 15.4 s average watch. The most shared reel on the account: an everyday object with a point about YOUR habits.
-- The King Is a Toilet (17 Dec, under 4 hours): 1,652 views, 15 likes, 3 shares, 20.1 s average watch.
-- Two posts only, so a hint and not a rule: give people one line they recognise from their own life and would send to a friend.
+## Numbers (17 Dec, 7 pm New York)
+- Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
+- The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
+- The Mountain Is Asleep (17 Dec, 1:22 pm NY, under 6 hours): 674 views, 14 likes, 0 shares, 2 saves, 22.2 s average watch (best watch time so far).
+- Still a hint and not a rule: the town videos hold people longer (20-22 s), but the fridge got the shares. Give people one line they recognise from their own life and would send to a friend.
+- 17 Dec 7 pm run: no post, two were already out that day in New York time. town04 goes out on 18 Dec, 1 pm NY.
 
 ## Ideas (use each once; invent better ones)
 - Farting is illegal, and Kevin just ate nine tacos. The duck cop hunts for whoever did it; the blast launches him.
