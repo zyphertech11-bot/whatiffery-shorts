@@ -9,6 +9,8 @@ One continuous, stupid, fast 3D cartoon about Kevin, whose whole house is turnin
 - **The story must be continuous and connected.** Episode 1 felt like separate characters each saying a line. Never do that again.
 - Uncensored swearing is wanted. Instagram only, until the owner says otherwise.
 
+- Later on 17 Dec: start with "In this town..." (the whole town does one insane thing, Kevin is doing something else), more blocky-game style, goofier, proper physics. First version: episodes/town01, waiting for the owner's review. **Nothing gets posted until the owner approves it.**
+
 ## Why this series
 Ep 1 got 1,340 views, 70 likes, 31 shares and 9 saves in its first day. The last five "what if" reels got roughly 150-215 views and almost no shares.
 
@@ -63,3 +65,5 @@ Everything is in `engine/`. Copy the newest episode folder as a template; `episo
 6. `nohup node engine/render.mjs episodes/epNN full episodes/epNN/build/v.mp4 &` takes about 9 minutes, so run it in the background. Mux with `ffmpeg -i v.mp4 -i mix.wav -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest`.
 
 Framing: faces between y=350 and y=1250, captions at y=1400 (set `TM.capY` when they would cover a sign or a face), meter at y=205. Camera fov 38: distance 6-8 is a close-up, 10-12 full body, 14-17 a group.
+
+Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)`, `bigTown()`, name tags (`st.tag`), the town counter (`st.board`), and `Sim`, a Rapier physics world with ragdolls that is simulated once and played back. `npm i` in engine/ also installs Rapier. Re-render only some frames: `render.mjs <ep> full out.mp4 228-262`.

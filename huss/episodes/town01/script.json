@@ -1,0 +1,427 @@
+{
+ "number": "town01",
+ "title": "In This Town, Everybody Runs",
+ "lines": [
+  {
+   "id": "in1",
+   "who": "narrator",
+   "text": "In this town, everybody runs.",
+   "gap": 0.05
+  },
+  {
+   "id": "in2",
+   "who": "narrator",
+   "text": "And nobody knows why the fuck.",
+   "gap": 0.06
+  },
+  {
+   "id": "huss1",
+   "who": "huss",
+   "n": 5,
+   "crowd": true,
+   "gap": 0.06
+  },
+  {
+   "id": "kev1",
+   "who": "narrator",
+   "text": "This is Kevin. Kevin just wants to eat his burger.",
+   "gap": 0.95
+  },
+  {
+   "id": "what",
+   "who": "kevin",
+   "text": "What the fuck are we running from?!",
+   "gap": 0.06
+  },
+  {
+   "id": "nan",
+   "who": "grandma",
+   "text": "No idea, sweetie! Keep running!",
+   "gap": 0.06
+  },
+  {
+   "id": "askf",
+   "who": "kevin",
+   "text": "Fridge! Why are YOU running?!",
+   "gap": 0.05,
+   "say": "Fridge! Why are you running?!"
+  },
+  {
+   "id": "ansf",
+   "who": "fridge",
+   "text": "Because the toaster's running!",
+   "gap": 0.05
+  },
+  {
+   "id": "askt",
+   "who": "kevin",
+   "text": "Toaster! Why the fuck are you running?!",
+   "gap": 0.05
+  },
+  {
+   "id": "anst",
+   "who": "toaster",
+   "text": "Because the COP is running!",
+   "gap": 0.05,
+   "say": "Because the cop is running!"
+  },
+  {
+   "id": "askd",
+   "who": "kevin",
+   "text": "Officer! Who are we chasing?!",
+   "gap": 0.05
+  },
+  {
+   "id": "ansd",
+   "who": "duck",
+   "text": "Chasing?! I thought we were being CHASED!",
+   "gap": 0.1,
+   "say": "Chasing?! I thought we were being chased!"
+  },
+  {
+   "id": "look",
+   "who": "kevin",
+   "text": "By WHO?!",
+   "gap": 1.55,
+   "say": "By who?!"
+  },
+  {
+   "id": "front",
+   "who": "narrator",
+   "text": "So Kevin ran to the front, to find the dumbass who started it.",
+   "gap": 0.1
+  },
+  {
+   "id": "toi1",
+   "who": "toilet",
+   "text": "Help! They won't stop following me!",
+   "gap": 0.06
+  },
+  {
+   "id": "why",
+   "who": "kevin",
+   "text": "Then why the fuck did you START?!",
+   "gap": 0.06,
+   "say": "Then why the fuck did you start?!"
+  },
+  {
+   "id": "toi2",
+   "who": "toilet",
+   "text": "Because YOU were running! This morning!",
+   "gap": 0.25,
+   "say": "Because you were running! This morning!"
+  },
+  {
+   "id": "flash1",
+   "who": "kevin",
+   "text": "Come back, burger!",
+   "gap": 0.12
+  },
+  {
+   "id": "flash2",
+   "who": "toilet",
+   "text": "Oh shit. RUN!",
+   "gap": 0.35,
+   "say": "Oh shit. Run!"
+  },
+  {
+   "id": "real",
+   "who": "kevin",
+   "text": "I was chasing my fucking BURGER.",
+   "gap": 0.45,
+   "say": "I was chasing my fucking burger."
+  },
+  {
+   "id": "stop",
+   "who": "kevin",
+   "text": "Everybody STOP!",
+   "gap": 2.9,
+   "say": "Everybody stop!"
+  },
+  {
+   "id": "fin",
+   "who": "kevin",
+   "text": "Finally. My burger.",
+   "gap": 0.25
+  },
+  {
+   "id": "sneeze",
+   "who": "kevin",
+   "text": "Ah... ah... ah...",
+   "gap": 0.04
+  },
+  {
+   "id": "huss2",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 0.1
+  },
+  {
+   "id": "end",
+   "who": "narrator",
+   "text": "In this town...",
+   "gap": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "line": "in1",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "huss1",
+   "fx": "crash",
+   "dt": -0.05,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "huss1",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "kev1",
+   "fx": "pop",
+   "dt": -0.04,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "kev1",
+   "fx": "rumble",
+   "dt": -0.35,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "kev1",
+   "fx": "boing",
+   "dt": 0.42,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "what",
+   "fx": "whoosh",
+   "dt": -0.12,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "look",
+   "fx": "whoosh",
+   "dt": 0.12,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "look",
+   "fx": "crickets",
+   "dt": 0.45,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "look",
+   "fx": "snail",
+   "dt": 1.0,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "front",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "front",
+   "fx": "riser",
+   "dt": -0.9,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "toi2",
+   "fx": "whoosh",
+   "dt": 0.0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "flash2",
+   "fx": "boom",
+   "dt": -0.1,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "real",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "screech",
+   "dt": -0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 0.45,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 0.66,
+   "g": 0.48,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 0.87,
+   "g": 0.46,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 0.9299999999999999,
+   "g": 0.44,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 1.1400000000000001,
+   "g": 0.42,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 1.35,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 1.41,
+   "g": 0.38,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 1.62,
+   "g": 0.36,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 1.83,
+   "g": 0.33999999999999997,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "thud",
+   "dt": 1.89,
+   "g": 0.32,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "crash",
+   "dt": 0.6,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "oof",
+   "dt": 0.75,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "oof",
+   "dt": 1.15,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "oof",
+   "dt": 1.6,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "stop",
+   "fx": "boom",
+   "dt": 0.55,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "fin",
+   "fx": "pop",
+   "dt": -0.12,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "fin",
+   "fx": "ding",
+   "dt": -0.1,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "sneeze",
+   "fx": "riser",
+   "dt": -0.1,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "huss2",
+   "fx": "boom",
+   "dt": -0.03,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "end",
+   "fx": "rumble",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "start"
+  }
+ ],
+ "music_off": [
+  [
+   "stop",
+   "sneeze"
+  ]
+ ]
+}
