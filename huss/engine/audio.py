@@ -1,0 +1,82 @@
+"""Build voices, HUSS chant, sfx and music for one episode.
+usage: python3 audio.py <episode_dir> <kokoro.onnx> <voices.bin>   -> mix.wav, timing.json in <episode_dir>/build"""
+import sys,os,json,re,numpy as np,soundfile as sf
+from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
+from kokoro_onnx import Kokoro
+EP,M,V=sys.argv[1:4]; HERE=os.path.dirname(os.path.abspath(__file__)); B=EP+'/build'; os.makedirs(B,exist_ok=True)
+SR=44100; rng=np.random.default_rng(5); cast=json.load(open(HERE+'/cast.json')); ep=json.load(open(EP+'/script.json')); K=Kokoro(M,V)
+snd=lambda n: sf.read(f'{HERE}/sounds/{n}.wav')[0]
+def tts(l):
+    c=cast[l['who']]; p=c['pitch']; a,sr=K.create(l.get('say',l['text']),voice=c['voice'],speed=l.get('speed',c['speed']),lang='en-gb' if c['voice'][0]=='b' else 'en-us')
+    a=resample_poly(a,SR//100,int(round(sr*p))//100); n=np.where(abs(a)>.012)[0]; a=a[max(0,n[0]-200):n[-1]+400]
+    if c.get('phone'): a=sosfilt(butter(4,[420,3000],'band',fs=SR,output='sos'),a); a=np.tanh(a/abs(a).max()*2.2)
+    r=np.sqrt((a[abs(a)>.02]**2).mean()); a=a*(.17/r)*l.get('vol',1); w=int(.02*SR); e=[np.sqrt((a[i:i+w]**2).mean()) for i in range(0,len(a)-w,w)]; n=[i for i,x in enumerate(e) if x>.016]; a=a[max(0,(n[0]-1)*w):(n[-1]+3)*w]; return np.tanh(a*1.15)/1.15
+def words(l,a,t0):
+    ws=l['text'].split(); w=int(.02*SR); e=np.array([np.sqrt((a[i:i+w]**2).mean()) for i in range(0,len(a)-w,w)])<.016; gaps=[];i=0
+    while i<len(e):
+        if e[i]:
+            j=i
+            while j<len(e) and e[j]: j+=1
+            if j-i>=5 and i>3 and j<len(e)-3: gaps.append((i*.02,j*.02))
+            i=j
+        else: i+=1
+    cuts=[i+1 for i,x in enumerate(ws[:-1]) if re.search(r'[.!?,:]$',x)]
+    while len(gaps)>len(cuts): gaps.remove(min(gaps,key=lambda g:g[1]-g[0]))
+    if len(gaps)<len(cuts):  # pair each pause with the nearest punctuation by character share
+        tot=sum(map(len,ws)); D=len(a)/SR; pos=lambda c: sum(map(len,ws[:c]))/tot*D; cuts=sorted({min(cuts,key=lambda c:abs(pos(c)-g[0])) for g in gaps}); gaps=gaps[:len(cuts)]
+    out=[];k=0;s=0.
+    for c,g in zip(cuts+[len(ws)],gaps+[(len(a)/SR,0)]):
+        seg=ws[k:c]; tot=sum(len(x)+1.5 for x in seg)
+        for x in seg: d=(g[0]-s)*(len(x)+1.5)/tot; out.append([x,round(t0+s,3),round(t0+s+d,3)]); s+=d
+        k=c; s=g[1]
+    return out
+t=ep.get('lead',.05); L=[]; parts=[]; hits=[]
+for l in ep['lines']:
+    if l['who']=='huss':
+        n=l['n']; crowd=l.get('crowd',False); H=[]
+        for i in range(n): H.append(round(t+i*.21,3)); parts.append((t+i*.21,snd(('crowd_' if crowd else 'huss_')+('abcd' if crowd else 'ab')[i%(4 if crowd else 2)])*1.0))
+        d=n*.21; L.append(dict(id=l['id'],who='huss',start=t,end=t+d,words=[],hits=H)); hits+=H
+    else:
+        a=tts(l); d=len(a)/SR; parts.append((t,a)); e=[round(float(min(1,np.sqrt((a[int(i*SR/30):int((i+1)*SR/30)]**2).mean())/.22)),2) for i in range(int(d*30)+1)]
+        L.append(dict(id=l['id'],who=l['who'],start=round(t,3),end=round(t+d,3),words=words(l,a,t),env=e))
+    t+=d+l.get('gap',.08)
+DUR=round((t+ep.get('tail',0))*30)/30; N=int(DUR*SR); voice=np.zeros(N)
+def add(buf,s,at,g=1.):
+    i=int(at*SR); n=min(len(s),N-i)
+    if i>=0 and n>0: buf[i:i+n]+=s[:n]*g
+for at,a in parts: add(voice,a,at)
+q=lambda d: np.arange(int(d*SR))/SR
+bp=lambda x,lo,hi: sosfilt(butter(2,[lo,hi],'band',fs=SR,output='sos'),x)
+nrm=lambda x: x/abs(x).max()
+FX=dict(
+ boom=lambda: np.tanh(1.6*np.sin(2*np.pi*(46*q(1.1)+30*(1-np.exp(-q(1.1)*22))/22*2))*np.exp(-q(1.1)*3.6)),
+ pop=lambda: np.sin(2*np.pi*(480*q(.11)+1100*q(.11)**2))*np.exp(-q(.11)*36),
+ whoosh=lambda: nrm(bp(rng.normal(size=int(.45*SR)),300,2200))*np.sin(np.pi*q(.45)/.45)**2,
+ squeak=lambda: np.sin(2*np.pi*(700*q(.16)+900*np.sin(q(.16)*20)/20))*np.sin(np.pi*q(.16)/.16)*.6,
+ boing=lambda: np.sin(2*np.pi*(150*q(.6)+7*np.sin(2*np.pi*8*q(.6))*np.exp(-q(.6)*5)))*np.exp(-q(.6)*4.5),
+ ding=lambda: (np.sin(2*np.pi*1180*q(.9))+.5*np.sin(2*np.pi*2360*q(.9)))*np.exp(-q(.9)*5)*.6,
+ ring=lambda: sum(np.where((q(1.0)%.5)<.36,np.sin(2*np.pi*f*q(1.0)),0) for f in(880,1108))*.35*(.6+.4*np.sign(np.sin(2*np.pi*22*q(1.0)))),
+ rustle=lambda: nrm(bp(rng.normal(size=int(.5*SR)),1800,6000))*np.exp(-q(.5)*6)*(.5+.5*np.sin(q(.5)*90)),
+ splash=lambda: nrm(bp(rng.normal(size=int(1.8*SR)),180,2600))*np.clip(q(1.8)/.05,0,1)*np.exp(-q(1.8)*2.0),
+ rumble=lambda: nrm(sosfilt(butter(2,120,fs=SR,output='sos'),rng.normal(size=int(1.6*SR))))*np.sin(np.pi*q(1.6)/1.6)**.7,
+ creak=lambda: np.sin(2*np.pi*np.cumsum(180+120*q(.45)/.45+30*np.sin(q(.45)*160))/SR)*np.sin(np.pi*q(.45)/.45)*.5,
+ riser=lambda: np.sin(2*np.pi*np.cumsum(200+900*(q(1.1)/1.1)**2)/SR)*(q(1.1)/1.1)**2*.6,
+ sign=lambda: nrm(bp(rng.normal(size=int(.35*SR)),1500,5000))*(.5+.5*np.sign(np.sin(q(.35)*70)))*.5,
+ horn=lambda: sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
+idx={x['id']:x for x in L}; fx=np.zeros(N)
+for s in ep.get('sfx',[]):
+    x=idx[s['line']]; add(fx,FX[s['fx']](),(x['start'] if s.get('edge','start')=='start' else x['end'])+s.get('dt',0),s.get('g',.3))
+# quiet sneaky pizzicato bed
+mus=np.zeros(N); st=.21; bass=[40,None,47,None,43,None,47,None,45,None,52,None,47,None,46,None]; mel=[None,64,None,67,None,None,71,None,None,69,None,64,None,66,None,None]
+pl=lambda m,d,k: np.sin(2*np.pi*440*2**((m-69)/12)*q(d))*np.exp(-q(d)*k)+.35*np.sin(4*np.pi*440*2**((m-69)/12)*q(d))*np.exp(-q(d)*k*1.6)
+for i in range(int(DUR/st)):
+    b=bass[i%16]; m=mel[i%16]
+    if b: add(mus,pl(b,.5,7),i*st,.9)
+    if m and (i//16)%4!=3: add(mus,pl(m,.35,11),i*st,.45)
+ir=rng.normal(size=int(.5*SR))*np.exp(-q(.5)*9); ir/=np.sqrt((ir**2).sum()); mus=.8*mus+.3*fftconvolve(mus,ir)[:N]
+vr=np.sqrt((voice[abs(voice)>.02]**2).mean()); mus*=.11*vr/np.sqrt((mus**2).mean()); w=int(.1*SR); lv=np.sqrt(np.convolve(voice**2,np.ones(w)/w,'same')); mus*=1-.45*np.clip(lv/.08,0,1)
+for a,b in ep.get('music_off',[]): mus[int((idx[a]['start'])*SR):int(idx[b]['end']*SR)]*=0.0
+mix=voice+fx+mus; mix=np.tanh(mix*1.05); mix*=.95/abs(mix).max(); f=int(.03*SR); mix[-f:]*=np.linspace(1,0,f)
+sf.write(B+'/mix.wav',np.stack([mix,mix],1),SR); json.dump(dict(dur=DUR,lines=L,cast=cast),open(B+'/timing.json','w'))
+for x in L: print(x['id'],x['who'],round(x['start'],2),round(x['end'],2))
+print('DUR',DUR)

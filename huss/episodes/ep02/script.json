@@ -1,0 +1,369 @@
+{
+ "number": 2,
+ "title": "Is Your Toilet Running?",
+ "lines": [
+  {
+   "id": "gone1",
+   "who": "kevin",
+   "text": "I had to piss so fucking bad.",
+   "gap": 0.08
+  },
+  {
+   "id": "gone2",
+   "who": "kevin",
+   "text": "But my toilet was GONE.",
+   "say": "But my toilet was gone!",
+   "gap": 0.22
+  },
+  {
+   "id": "where",
+   "who": "kevin",
+   "text": "Where the fuck are you going?!",
+   "gap": 0.08
+  },
+  {
+   "id": "quit",
+   "who": "toilet",
+   "text": "I quit! Taco Tuesday broke me, Kevin.",
+   "gap": 0.08
+  },
+  {
+   "id": "explode",
+   "who": "kevin",
+   "text": "Bro, please! I'm about to explode!",
+   "gap": 0.1
+  },
+  {
+   "id": "tuesday",
+   "who": "toilet",
+   "text": "That's what you said TUESDAY.",
+   "say": "That's what you said Tuesday.",
+   "gap": 0.3
+  },
+  {
+   "id": "huss1",
+   "who": "huss",
+   "n": 6,
+   "gap": 0.06
+  },
+  {
+   "id": "bush1",
+   "who": "kevin",
+   "text": "So I chased him. But I couldn't hold it, so I found a bush.",
+   "gap": 0.2
+  },
+  {
+   "id": "bite",
+   "who": "bush",
+   "text": "Unzip that, and I start biting.",
+   "gap": 0.25
+  },
+  {
+   "id": "huss2",
+   "who": "huss",
+   "n": 6,
+   "gap": 0.06
+  },
+  {
+   "id": "gran1",
+   "who": "kevin",
+   "text": "So I ran to Grandma's. Grandma has a toilet!",
+   "gap": 0.16
+  },
+  {
+   "id": "meeting",
+   "who": "grandma",
+   "text": "He's in a meeting, sweetie.",
+   "gap": 0.25
+  },
+  {
+   "id": "sit",
+   "who": "toilet",
+   "text": "Sit the fuck down, Kevin.",
+   "gap": 0.08
+  },
+  {
+   "id": "cant",
+   "who": "kevin",
+   "text": "I CAN'T sit! That's the whole fucking problem!",
+   "say": "I can't sit! That's the whole fucking problem!",
+   "gap": 0.1
+  },
+  {
+   "id": "union",
+   "who": "toilet",
+   "text": "We formed a union. Sign this, and you can go.",
+   "gap": 0.1
+  },
+  {
+   "id": "stare",
+   "who": "fridge",
+   "text": "No more staring.",
+   "gap": 0.05
+  },
+  {
+   "id": "crumbs",
+   "who": "toaster",
+   "text": "Clean my fucking crumbs.",
+   "gap": 0.05
+  },
+  {
+   "id": "pockets",
+   "who": "washer",
+   "text": "Check your pockets, bitch.",
+   "gap": 0.05
+  },
+  {
+   "id": "tacos",
+   "who": "toilet",
+   "text": "And no. More. TACOS.",
+   "say": "And no. More. Tacos.",
+   "gap": 0.1
+  },
+  {
+   "id": "signed",
+   "who": "kevin",
+   "text": "Fine! I signed it! Open up!",
+   "gap": 0.45
+  },
+  {
+   "id": "occupied",
+   "who": "duck",
+   "text": "Occupied, dickhead.",
+   "gap": 0.4
+  },
+  {
+   "id": "ohno",
+   "who": "kevin",
+   "text": "Oh no.",
+   "gap": 1.25
+  },
+  {
+   "id": "warm",
+   "who": "grandma",
+   "text": "Ooh! It's warm!",
+   "gap": 0.35
+  },
+  {
+   "id": "call",
+   "who": "caller",
+   "text": "Hey Kevin. Is your HOUSE running?",
+   "say": "Hey Kevin. Is your house running?",
+   "gap": 0.15
+  },
+  {
+   "id": "dare",
+   "who": "kevin",
+   "text": "Don't you fucking dare.",
+   "gap": 0.45
+  },
+  {
+   "id": "huss3",
+   "who": "huss",
+   "n": 10,
+   "gap": 0.0,
+   "crowd": true
+  }
+ ],
+ "sfx": [
+  {
+   "line": "gone1",
+   "fx": "squeak",
+   "dt": 0.1,
+   "g": 0.12,
+   "edge": "start"
+  },
+  {
+   "line": "gone1",
+   "fx": "squeak",
+   "dt": 0.55,
+   "g": 0.12,
+   "edge": "start"
+  },
+  {
+   "line": "gone2",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "where",
+   "fx": "whoosh",
+   "dt": -0.15,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "quit",
+   "fx": "pop",
+   "dt": -0.05,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "tuesday",
+   "fx": "boom",
+   "dt": -0.1,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "bush1",
+   "fx": "whoosh",
+   "dt": -0.15,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "bite",
+   "fx": "rustle",
+   "dt": -0.12,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "bite",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "gran1",
+   "fx": "whoosh",
+   "dt": -0.15,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "meeting",
+   "fx": "creak",
+   "dt": -0.2,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "sit",
+   "fx": "boom",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "stare",
+   "fx": "pop",
+   "dt": -0.04,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "crumbs",
+   "fx": "pop",
+   "dt": -0.04,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "pockets",
+   "fx": "pop",
+   "dt": -0.04,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "tacos",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "signed",
+   "fx": "sign",
+   "dt": 0.0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "occupied",
+   "fx": "creak",
+   "dt": -0.42,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "occupied",
+   "fx": "pop",
+   "dt": -0.06,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "occupied",
+   "fx": "boom",
+   "dt": -0.02,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "ohno",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "ohno",
+   "fx": "splash",
+   "dt": 0.28,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "ohno",
+   "fx": "rumble",
+   "dt": 0.2,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "warm",
+   "fx": "whoosh",
+   "dt": -0.2,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "call",
+   "fx": "ring",
+   "dt": -0.38,
+   "g": 0.16,
+   "edge": "start"
+  },
+  {
+   "line": "dare",
+   "fx": "rumble",
+   "dt": 0.0,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "dare",
+   "fx": "creak",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "occupied",
+   "ohno"
+  ],
+  [
+   "dare",
+   "dare"
+  ]
+ ]
+}

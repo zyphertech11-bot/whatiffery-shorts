@@ -1,0 +1,3 @@
+node_modules/
+huss/episodes/*/build/
+__pycache__/
