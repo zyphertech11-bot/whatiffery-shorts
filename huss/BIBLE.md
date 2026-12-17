@@ -1,21 +1,23 @@
 # HUSS: series guide
 
-One continuous, stupid, fast 3D cartoon about Kevin, whose whole house is turning on him. One episode a day. Every episode starts where the last one ended.
+Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner loves (episodes/town02, "I love it post it", 17 Dec 2026): "In this town, [the whole town does one insane thing]. And I [really need to do the opposite]."** town02 is the gold standard: match its voices, look, speed, joke density and physics.
 
 ## What the owner asked for (17 Dec 2026)
-- Stop the "What If" series. Only make HUSS.
-- Post once a day.
-- Funnier and more brain rot.
-- **The story must be continuous and connected.** Episode 1 felt like separate characters each saying a line. Never do that again.
-- Uncensored swearing is wanted. Instagram only, until the owner says otherwise.
+- No more "What If" videos. Only HUSS. Instagram only.
+- **Two posts a day** in the best US/UK viewing windows.
+- Every video opens with "In this town, ...", then tells one whole connected story. The town does one thing, Kevin is doing something else.
+- Funny, brain rot, goofy, sweary, blocky-game look, proper physics.
+- **High voices.** Already set in cast.json and `HP` in audio.py ("pitch 1"). Kevin narrates. Never a deep narrator.
+- Rejected: episode 1's disconnected one-liners, and town01 (everybody runs), whose story they did not like: it was the same question asked over and over.
+- Keep it clear of religion: no worship, prayer or god jokes. No slurs, nothing sexual, no real people, no brands, no gore.
 
-- Later on 17 Dec: start with "In this town..." (the whole town does one insane thing, Kevin is doing something else), more blocky-game style, goofier, proper physics. **Nothing gets posted until the owner approves it.**
-
-- Rejected town01 (everybody runs): did not like the story; voices and HUSS too low. **Voices must be HIGH.** They chose "pitch 1": it is set in cast.json and `HP` in audio.py. Kevin narrates; never use a deep narrator.
-- town02 (the king is a toilet) is in review. Keep it clear of religion: no worship, prayer or god jokes.
-
-## Why this series
-Ep 1 got 1,340 views, 70 likes, 31 shares and 9 saves in its first day. The last five "what if" reels got roughly 150-215 views and almost no shares.
+## Why town02 works
+- The premise is clear, visual and insane in the first second.
+- Kevin has one urgent, embarrassing need that clashes with it.
+- Every line is a new joke AND causes the next beat. No beat repeats.
+- The twist flips the conflict (the king is thrilled). Then it escalates into a physics disaster.
+- The ending restarts the premise, so the video loops.
+- 34 seconds, 24 short lines, HUSS used as the town's chant with a reason to exist.
 
 ## Story rules (the important part)
 1. **One goal per episode.** Kevin wants one simple, urgent thing (ep 2: he needs to pee). Say it in the first 3 seconds.
@@ -24,11 +26,11 @@ Ep 1 got 1,340 views, 70 likes, 31 shares and 9 saves in its first day. The last
 4. **One thing on screen tracks the goal** from start to finish (ep 2: the bladder meter). It only gets worse until the climax.
 5. **Every character who enters changes the problem**, and if possible comes back later in the episode.
 6. **Climax = the worst version of what Kevin was avoiding.**
-7. **Cliffhanger = the next episode's problem**, always a phone call: "Is your ___ running?" Then HUSS. The next episode opens on it.
+7. **The last beat restarts the first line**, so it loops. No cliffhanger needed; each video stands alone.
 8. **Remember the past.** At least one callback per episode to an earlier one.
 
 ## Comedy rules
-- 35-45 s, about 95-120 spoken words, 20-27 short lines. Gaps 0.05-0.15 s; use a 0.3-0.45 s silent stare after the best lines.
+- 30-42 s, about 90-115 spoken words, 20-26 short lines. Gaps 0.05-0.15 s; use a 0.3-0.45 s silent stare after the best lines.
 - HUSS chant 2-3 times: whenever something starts running. Never a filler.
 - A dumb visual joke in the background of every shot (signs, notes, newspapers, faces).
 - Punch-in plus boom on the biggest word, at most 5 per episode.
@@ -51,15 +53,31 @@ Ep 1 got 1,340 views, 70 likes, 31 shares and 9 saves in its first day. The last
 | 1 | Is Your Fridge Running? | Catch the fridge | Phone: "Is your toilet running?" The toilet knows what Kevin did |
 | 2 | Is Your Toilet Running? | Pee before 100% | Kevin floods the street, then "Is your HOUSE running?" and his house stands up |
 
-## Next episodes (a plan, improve it freely; keep the chain)
+## Older episodic plan (not in use: the owner prefers the "In this town" format)
 - **3, Is Your House Running?** Kevin only wants to sleep, but his bed is inside the running house (tracker: energy %). He gets in through the chimney, the house objects to being lived in, the stairs join in. He finally lies down... on the bed. Call: "Is your bed running?"
 - **4, Is Your Bed Running?** The bed speeds down a highway with Kevin tucked in. The duck pulls them over. Everyone he has wronged testifies in duck court. Call: "Is your car running?"
 - **5, Is Your Car Running?** The car refuses to let him run away, and drives him to the union's trial. Call: "Is your nose running?"
 - **6, Is Your Nose Running?** His own nose leaves his face. Call comes from his own number.
 - **7, Are YOU Running?** Kevin is the one being chased. First real clue about the caller.
 
+## "In this town" log
+| Folder | Premise | Status |
+|---|---|---|
+| town01 | Everybody runs, nobody knows why | Rejected, never post |
+| town02 | The king is a toilet, Kevin has to go | Posted 17 Dec, owner loves it |
+
+## Ideas (use each once; invent better ones)
+- Farting is illegal, and Kevin just ate nine tacos. The duck cop hunts for whoever did it; the blast launches him.
+- There is a giant duck nobody is allowed to look at. Kevin looks.
+- The floor is everyone's enemy: they all live on furniture. Kevin drops his phone.
+- Everyone has to high-five the mayor. Kevin's hand is stuck in a jar of pickles.
+- Nobody is allowed to say "Steve". Kevin's new neighbour introduces himself.
+- Everyone whispers because the mountain is asleep. Kevin has hiccups.
+- The town votes on everything. Kevin wants to leave a party.
+- Everyone's best friend is a brick. Kevin builds a wall.
+
 ## How to build an episode
-Everything is in `engine/`. Copy the newest episode folder as a template; `episodes/ep02` uses every feature.
+Everything is in `engine/`. Copy `episodes/town02` as the template.
 1. `cd huss/engine && npm i` (three.js 0.170.0). `pip install --break-system-packages kokoro-onnx soundfile scipy opencv-python-headless`. Download `kokoro-v1.0.onnx` and `voices-v1.0.bin` from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/.
 2. `episodes/epNN/script.json`: lines (`who`, `text` on screen, optional `say` for the voice, `gap` after it), `huss` lines (`n` hits of 0.21 s, `crowd`), `sfx`, `music_off`. Write swear words normally. Put CAPS only in `text`, not in `say`.
 3. `python3 engine/audio.py episodes/epNN <kokoro.onnx> <voices.bin>` makes `build/mix.wav` and `build/timing.json`.
