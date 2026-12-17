@@ -67,7 +67,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town01 | Everybody runs, nobody knows why | Rejected, never post |
 | town02 | The king is a toilet, Kevin has to go | Posted 17 Dec, owner loves it |
 
-| town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Made 17 Dec |
+| town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Posted 17 Dec |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
