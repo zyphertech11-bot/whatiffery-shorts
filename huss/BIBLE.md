@@ -9,7 +9,10 @@ One continuous, stupid, fast 3D cartoon about Kevin, whose whole house is turnin
 - **The story must be continuous and connected.** Episode 1 felt like separate characters each saying a line. Never do that again.
 - Uncensored swearing is wanted. Instagram only, until the owner says otherwise.
 
-- Later on 17 Dec: start with "In this town..." (the whole town does one insane thing, Kevin is doing something else), more blocky-game style, goofier, proper physics. First version: episodes/town01, waiting for the owner's review. **Nothing gets posted until the owner approves it.**
+- Later on 17 Dec: start with "In this town..." (the whole town does one insane thing, Kevin is doing something else), more blocky-game style, goofier, proper physics. **Nothing gets posted until the owner approves it.**
+
+- Rejected town01 (everybody runs): did not like the story; voices and HUSS too low. **Voices must be HIGH.** They chose "pitch 1": it is set in cast.json and `HP` in audio.py. Kevin narrates; never use a deep narrator.
+- town02 (the king is a toilet) is in review. Keep it clear of religion: no worship, prayer or god jokes.
 
 ## Why this series
 Ep 1 got 1,340 views, 70 likes, 31 shares and 9 saves in its first day. The last five "what if" reels got roughly 150-215 views and almost no shares.

@@ -5,7 +5,8 @@ from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
 from kokoro_onnx import Kokoro
 EP,M,V=sys.argv[1:4]; HERE=os.path.dirname(os.path.abspath(__file__)); B=EP+'/build'; os.makedirs(B,exist_ok=True)
 SR=44100; rng=np.random.default_rng(5); cast=json.load(open(HERE+'/cast.json')); ep=json.load(open(EP+'/script.json')); K=Kokoro(M,V)
-snd=lambda n: sf.read(f'{HERE}/sounds/{n}.wav')[0]
+HP=1.18  # HUSS pitch chosen by the owner
+snd=lambda n: resample_poly(sf.read(f'{HERE}/sounds/{n}.wav')[0],100,int(100*HP))
 def tts(l):
     c=cast[l['who']]; p=c['pitch']; a,sr=K.create(l.get('say',l['text']),voice=c['voice'],speed=l.get('speed',c['speed']),lang='en-gb' if c['voice'][0]=='b' else 'en-us')
     a=resample_poly(a,SR//100,int(round(sr*p))//100); n=np.where(abs(a)>.012)[0]; a=a[max(0,n[0]-200):n[-1]+400]
@@ -65,6 +66,10 @@ FX=dict(
  thud=lambda: np.sin(2*np.pi*(85*q(.28)+60*(1-np.exp(-q(.28)*30))/30))*np.exp(-q(.28)*15),
  crash=lambda: nrm(bp(rng.normal(size=int(.9*SR)),250,5000)*np.exp(-q(.9)*5)*(.4+.6*(rng.random(int(.9*SR)//1800+1).repeat(1800)[:int(.9*SR)]>.45))),
  screech=lambda: np.sin(2*np.pi*np.cumsum(1500-500*q(.6)/.6+90*np.sin(q(.6)*210))/SR)*np.sin(np.pi*q(.6)/.6)**.6*.4,
+ plop=lambda: np.sin(2*np.pi*np.cumsum(260+520*(q(.16)/.16)**2)/SR)*np.sin(np.pi*q(.16)/.16)**.6*.9+0,
+ flush=lambda: nrm(bp(rng.normal(size=int(1.5*SR)),250,1800))*np.clip(q(1.5)/.2,0,1)*np.exp(-q(1.5)*1.0)*(.6+.4*np.sin(q(1.5)**1.5*30)),
+ gasp=lambda: nrm(bp(rng.normal(size=int(.4*SR)),900,3800))*(q(.4)/.4)**1.5*np.exp(-np.clip(q(.4)-.33,0,1)*60)*.5,
+ whistle=lambda: np.sin(2*np.pi*np.cumsum(1900-1300*q(.9)/.9)/SR)*np.clip(q(.9)/.1,0,1)*.35,
  oof=lambda: np.sin(2*np.pi*np.cumsum(330-190*(q(.22)/.22))/SR)*np.sin(np.pi*q(.22)/.22)**.5*(1+.5*np.sin(2*np.pi*660*q(.22))),
  crickets=lambda: np.sin(2*np.pi*4300*q(1.1))*(np.sin(2*np.pi*28*q(1.1))>0)*((q(1.1)%.42)<.2)*.35,
  snail=lambda: resample_poly(snd('huss_a'),10,17)*.7,

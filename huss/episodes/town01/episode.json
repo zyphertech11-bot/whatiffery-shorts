@@ -1,1 +1,9 @@
-{"number":"town01","title":"In This Town, Everybody Runs","video":"huss_in-this-town-everybody-runs_v1-review.mp4","instagram":{"status":"in_review","note":"Owner asked to review before posting. Do not post until they approve."}}
+{
+ "number": "town01",
+ "title": "In This Town, Everybody Runs",
+ "video": "huss_in-this-town-everybody-runs_v1-review.mp4",
+ "instagram": {
+  "status": "rejected",
+  "note": "Owner did not like the story, and the voices were too low. Never post."
+ }
+}
