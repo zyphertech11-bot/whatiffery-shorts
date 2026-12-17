@@ -66,5 +66,11 @@
   "speed": 1.134,
   "color": "#ffb38a"
  },
+ "mountain": {
+  "voice": "bm_fable",
+  "pitch": 1.6,
+  "speed": 0.8,
+  "color": "#c9f0ff"
+ },
  "_note": "Pitch chosen by the owner on 17 Dec 2026 (\"pitch 1\"): everything high. Kevin narrates. No deep narrator, ever."
 }

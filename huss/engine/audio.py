@@ -38,7 +38,10 @@ for l in ep['lines']:
         for i in range(n): H.append(round(t+i*.21,3)); parts.append((t+i*.21,snd(('crowd_' if crowd else 'huss_')+('abcd' if crowd else 'ab')[i%(4 if crowd else 2)])*1.0))
         d=n*.21; L.append(dict(id=l['id'],who='huss',start=t,end=t+d,words=[],hits=H)); hits+=H
     else:
-        a=tts(l); d=len(a)/SR; parts.append((t,a)); e=[round(float(min(1,np.sqrt((a[int(i*SR/30):int((i+1)*SR/30)]**2).mean())/.22)),2) for i in range(int(d*30)+1)]
+        a=tts(l); d=len(a)/SR; parts.append((t,a))
+        if l.get('echo'):  # last word bounces off the hills
+            for i in range(1,5): parts.append((t+d+.42*i-.42,sosfilt(butter(2,[300,2600],'band',fs=SR,output='sos'),a[-int(.42*SR):])*.8*.62**i))
+        e=[round(float(min(1,np.sqrt((a[int(i*SR/30):int((i+1)*SR/30)]**2).mean())/.22)),2) for i in range(int(d*30)+1) if int(i*SR/30)<len(a)]
         L.append(dict(id=l['id'],who=l['who'],start=round(t,3),end=round(t+d,3),words=words(l,a,t),env=e))
     t+=d+l.get('gap',.08)
 DUR=round((t+ep.get('tail',0))*30)/30; N=int(DUR*SR); voice=np.zeros(N)
@@ -50,6 +53,7 @@ q=lambda d: np.arange(int(d*SR))/SR
 bp=lambda x,lo,hi: sosfilt(butter(2,[lo,hi],'band',fs=SR,output='sos'),x)
 nrm=lambda x: x/abs(x).max()
 FX=dict(
+ hic=lambda: np.tanh(2*sum(np.sin(2*np.pi*k*np.cumsum(420+900*(q(.13)/.13)**1.5)/SR)/k for k in(1,2,3)))*np.sin(np.pi*np.clip(q(.13)/.13,0,1))**.5*.6,
  boom=lambda: np.tanh(1.6*np.sin(2*np.pi*(46*q(1.1)+30*(1-np.exp(-q(1.1)*22))/22*2))*np.exp(-q(1.1)*3.6)),
  pop=lambda: np.sin(2*np.pi*(480*q(.11)+1100*q(.11)**2))*np.exp(-q(.11)*36),
  whoosh=lambda: nrm(bp(rng.normal(size=int(.45*SR)),300,2200))*np.sin(np.pi*q(.45)/.45)**2,

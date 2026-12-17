@@ -45,6 +45,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - **Duck**: corrupt cop. Turns up in places he should not be.
 - **Bush**: bites. Joined the union.
 - **House**: Kevin's cream house with the red roof. Windows are eyes. Awake since the end of ep 2.
+- **Mountain** (town03): 36 units tall, in bed with a nightcap and a quilt, tiny high posh voice. Has not slept in 900 years, pretends to. `new W.Mountain()`, placed at z=-40.
 - **Caller**: unknown voice that always asks if something is running. Who it is stays a mystery.
 
 ## Episode log
@@ -66,17 +67,35 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town01 | Everybody runs, nobody knows why | Rejected, never post |
 | town02 | The king is a toilet, Kevin has to go | Posted 17 Dec, owner loves it |
 
+| town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Made 17 Dec |
+
+### What town03 did (do not repeat)
+- Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
+- Jokes used: shushing louder than the noise, "The rent is incredible", the rubbish "Boo", the echo that gets an answer, search history on a phone (Kevin's was "can you poop on a king").
+- HUSS works as the town's "hush".
+
+## Early numbers (17 Dec, 1 pm New York)
+- Is Your Fridge Running (16 Dec): 1,375 views, 71 likes, 31 shares, 15.4 s average watch. The most shared reel on the account: an everyday object with a point about YOUR habits.
+- The King Is a Toilet (17 Dec, under 4 hours): 1,652 views, 15 likes, 3 shares, 20.1 s average watch.
+- Two posts only, so a hint and not a rule: give people one line they recognise from their own life and would send to a friend.
+
 ## Ideas (use each once; invent better ones)
 - Farting is illegal, and Kevin just ate nine tacos. The duck cop hunts for whoever did it; the blast launches him.
 - There is a giant duck nobody is allowed to look at. Kevin looks.
 - The floor is everyone's enemy: they all live on furniture. Kevin drops his phone.
 - Everyone has to high-five the mayor. Kevin's hand is stuck in a jar of pickles.
 - Nobody is allowed to say "Steve". Kevin's new neighbour introduces himself.
-- Everyone whispers because the mountain is asleep. Kevin has hiccups.
 - The town votes on everything. Kevin wants to leave a party.
 - Everyone's best friend is a brick. Kevin builds a wall.
+- Nobody is allowed to leave a goodbye. They have been saying "right, I should get going" since Tuesday, and Kevin's house is on fire.
+- Everyone must reply "you too". The waiter says enjoy your meal, the duck says you're under arrest.
+- The only phone charger in town is guarded like a bank vault. Kevin is on 1%.
+- Everybody tells the truth. Kevin just got a haircut.
+- The whole town shares one brain cell, on a rota. Today is Kevin's day and he lost it.
 
 ## How to build an episode
+Speech check that works offline: `pip install pocketsphinx`, slow each line back down by its cast pitch, then transcribe. Give a line `speed` in script.json if it comes out too fast.
+
 Everything is in `engine/`. Copy `episodes/town02` as the template.
 1. `cd huss/engine && npm i` (three.js 0.170.0). `pip install --break-system-packages kokoro-onnx soundfile scipy opencv-python-headless`. Download `kokoro-v1.0.onnx` and `voices-v1.0.bin` from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/.
 2. `episodes/epNN/script.json`: lines (`who`, `text` on screen, optional `say` for the voice, `gap` after it), `huss` lines (`n` hits of 0.21 s, `crowd`), `sfx`, `music_off`. Write swear words normally. Put CAPS only in `text`, not in `say`.
@@ -87,4 +106,4 @@ Everything is in `engine/`. Copy `episodes/town02` as the template.
 
 Framing: faces between y=350 and y=1250, captions at y=1400 (set `TM.capY` when they would cover a sign or a face), meter at y=205. Camera fov 38: distance 6-8 is a close-up, 10-12 full body, 14-17 a group.
 
-Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)`, `bigTown()`, name tags (`st.tag`), the town counter (`st.board`), and `Sim`, a Rapier physics world with ragdolls that is simulated once and played back. `npm i` in engine/ also installs Rapier. Re-render only some frames: `render.mjs <ep> full out.mp4 228-262`.
+Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)`, `bigTown()`, name tags (`st.tag`), the town counter (`st.board`), and `Sim`, a Rapier physics world with ragdolls that is simulated once and played back. `npm i` in engine/ also installs Rapier. Also: `Mountain`, `pillowFeet(c)`, `shush(c)` (hand over the mouth), an `echo:1` flag on a script line (its last word bounces four times) and the `hic` sound. Re-render only some frames: `render.mjs <ep> full out.mp4 228-262`.

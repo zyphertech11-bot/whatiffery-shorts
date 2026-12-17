@@ -1,0 +1,594 @@
+{
+ "number": "town03",
+ "title": "In This Town, the Mountain Is Asleep",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, we whisper, so the mountain doesn't wake up.",
+   "gap": 0.07
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I just got the hiccups.",
+   "gap": 0.16
+  },
+  {
+   "id": "k1",
+   "who": "kevin",
+   "text": "*HIC*",
+   "gap": 0.22,
+   "say": "Hick!"
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 5,
+   "crowd": true,
+   "gap": 0.06
+  },
+  {
+   "id": "b1",
+   "who": "grandma",
+   "text": "If he wakes up, sweetie, we all fucking die.",
+   "gap": 0.07
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Then why do you LIVE here?!",
+   "gap": 0.07,
+   "say": "Then why do you live here?!"
+  },
+  {
+   "id": "b3",
+   "who": "fridge",
+   "text": "The rent is incredible.",
+   "gap": 0.12
+  },
+  {
+   "id": "k2",
+   "who": "kevin",
+   "text": "*HIC*",
+   "gap": 0.95,
+   "say": "Hick!"
+  },
+  {
+   "id": "b4",
+   "who": "toaster",
+   "text": "Somebody scare him! QUIETLY!",
+   "gap": 0.12,
+   "say": "Somebody scare him! Quietly!"
+  },
+  {
+   "id": "b5",
+   "who": "duck",
+   "text": "Boo.",
+   "gap": 0.5,
+   "say": "Boo.",
+   "vol": 0.75
+  },
+  {
+   "id": "b6",
+   "who": "kevin",
+   "text": "That was shit.",
+   "gap": 0.1
+  },
+  {
+   "id": "k3",
+   "who": "kevin",
+   "text": "*HIC*",
+   "gap": 0.1,
+   "say": "Hick!"
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 4,
+   "crowd": true,
+   "gap": 0.06
+  },
+  {
+   "id": "b7",
+   "who": "grandma",
+   "text": "Kevin. I've seen your search history.",
+   "gap": 0.4
+  },
+  {
+   "id": "b8",
+   "who": "kevin",
+   "text": "NO YOU FUCKING HAVEN'T!",
+   "gap": 1.75,
+   "say": "No you fucking haven't!",
+   "echo": 1,
+   "speed": 0.72
+  },
+  {
+   "id": "c1",
+   "who": "mountain",
+   "text": "Haven't what?",
+   "gap": 0.45
+  },
+  {
+   "id": "c2",
+   "who": "toaster",
+   "text": "You woke him up, dumbass!",
+   "gap": 0.07
+  },
+  {
+   "id": "c3",
+   "who": "mountain",
+   "text": "Woke me up? I haven't slept in nine hundred YEARS! You won't stop fucking WHISPERING!",
+   "gap": 0.1,
+   "say": "Woke me up? I haven't slept in nine hundred years! You won't stop fucking whispering!"
+  },
+  {
+   "id": "c4",
+   "who": "fridge",
+   "text": "We were being considerate.",
+   "gap": 0.1
+  },
+  {
+   "id": "c5",
+   "who": "mountain",
+   "text": "It's CREEPY!",
+   "gap": 0.14,
+   "say": "It's creepy!"
+  },
+  {
+   "id": "c6",
+   "who": "kevin",
+   "text": "Hey! My hiccups are gone!",
+   "gap": 0.2
+  },
+  {
+   "id": "m1",
+   "who": "mountain",
+   "text": "*HIC*",
+   "gap": 0.75,
+   "say": "Hick!"
+  },
+  {
+   "id": "d1",
+   "who": "mountain",
+   "text": "Did you just give me your fucking HICCUPS?!",
+   "gap": 0.08,
+   "say": "Did you just give me your fucking hiccups?!"
+  },
+  {
+   "id": "m2",
+   "who": "mountain",
+   "text": "*HIC*",
+   "gap": 0.6,
+   "say": "Hick!"
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "Somebody scare HIM!",
+   "gap": 0.06,
+   "say": "Somebody scare him!"
+  },
+  {
+   "id": "d3",
+   "who": "grandma",
+   "text": "I've seen your history too, sweetie.",
+   "gap": 0.65
+  },
+  {
+   "id": "d4",
+   "who": "mountain",
+   "text": "I'm asleep.",
+   "gap": 1.5
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 5,
+   "crowd": true,
+   "gap": 0
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "k1",
+   "fx": "hic",
+   "dt": 0,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "k1",
+   "fx": "rumble",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "k2",
+   "fx": "hic",
+   "dt": 0,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "k2",
+   "fx": "rumble",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "k3",
+   "fx": "hic",
+   "dt": 0,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "k3",
+   "fx": "rumble",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "pop",
+   "dt": -0.04,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "k2",
+   "fx": "thud",
+   "dt": 0.3,
+   "g": 1.0,
+   "edge": "start"
+  },
+  {
+   "line": "k2",
+   "fx": "ding",
+   "dt": 0.31,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "k2",
+   "fx": "whistle",
+   "dt": -0.5,
+   "g": 0.1,
+   "edge": "start"
+  },
+  {
+   "line": "b5",
+   "fx": "crickets",
+   "dt": 0.04,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "b7",
+   "fx": "gasp",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b8",
+   "fx": "boom",
+   "dt": -0.4,
+   "g": 0.7,
+   "edge": "end"
+  },
+  {
+   "line": "b8",
+   "fx": "crash",
+   "dt": -0.35,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b8",
+   "fx": "oof",
+   "dt": 0.15,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "pop",
+   "dt": -0.5,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "pop",
+   "dt": -0.36,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "crickets",
+   "dt": 0.02,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c4",
+   "fx": "pop",
+   "dt": -0.04,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "ding",
+   "dt": -0.05,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "m1",
+   "fx": "hic",
+   "dt": 0,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "m1",
+   "fx": "boom",
+   "dt": 0.08,
+   "g": 1.0,
+   "edge": "start"
+  },
+  {
+   "line": "m1",
+   "fx": "rumble",
+   "dt": 0.05,
+   "g": 0.9,
+   "edge": "start"
+  },
+  {
+   "line": "m1",
+   "fx": "crash",
+   "dt": 0.12,
+   "g": 0.28,
+   "edge": "start"
+  },
+  {
+   "line": "m1",
+   "fx": "whoosh",
+   "dt": 0.25,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "m2",
+   "fx": "hic",
+   "dt": 0,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "m2",
+   "fx": "boom",
+   "dt": 0.08,
+   "g": 1.0,
+   "edge": "start"
+  },
+  {
+   "line": "m2",
+   "fx": "rumble",
+   "dt": 0.05,
+   "g": 0.9,
+   "edge": "start"
+  },
+  {
+   "line": "m2",
+   "fx": "crash",
+   "dt": 0.12,
+   "g": 0.28,
+   "edge": "start"
+  },
+  {
+   "line": "m2",
+   "fx": "whoosh",
+   "dt": 0.25,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "oof",
+   "dt": 0.5,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "oof",
+   "dt": 1.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "whistle",
+   "dt": 0,
+   "g": 0.06,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "ding",
+   "dt": -0.1,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "screech",
+   "dt": -0.5,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "d4",
+   "fx": "pop",
+   "dt": 0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "thud",
+   "dt": 0.35,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "thud",
+   "dt": 0.5,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "thud",
+   "dt": 0.62,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "thud",
+   "dt": 0.78,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "thud",
+   "dt": 0.9,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "thud",
+   "dt": 1.05,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "oof",
+   "dt": 0.55,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "oof",
+   "dt": 0.95,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "squeak",
+   "dt": 1.25,
+   "g": 0.3,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "k2",
+   "k2"
+  ],
+  [
+   "b7",
+   "b7"
+  ],
+  [
+   "b8",
+   "c1"
+  ]
+ ]
+}
