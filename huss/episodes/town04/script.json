@@ -1,0 +1,634 @@
+{
+ "number": "town04",
+ "title": "In This Town, There Is Only One Phone Charger",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, there's only one phone charger.",
+   "gap": 0.06
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 4,
+   "crowd": true,
+   "gap": 0.06
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And my phone's on one percent.",
+   "gap": 0.08,
+   "speed": 0.78
+  },
+  {
+   "id": "p1",
+   "who": "phone",
+   "text": "Kevin... it's getting dark.",
+   "gap": 0.12
+  },
+  {
+   "id": "b1",
+   "who": "duck",
+   "text": "Take a number.",
+   "gap": 0.07,
+   "speed": 0.76
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Nine MILLION?!",
+   "gap": 0.07,
+   "say": "Nine million?!",
+   "speed": 0.8
+  },
+  {
+   "id": "b3",
+   "who": "duck",
+   "text": "We're on six.",
+   "gap": 0.4
+  },
+  {
+   "id": "p2",
+   "who": "phone",
+   "text": "New message from Grandma. We need to TALK.",
+   "gap": 0.85,
+   "say": "New message from Grandma! We need to talk."
+  },
+  {
+   "id": "b4",
+   "who": "fridge",
+   "text": "Oh, fuck the queue. Get him IN there!",
+   "gap": 0.06,
+   "say": "Oh, fuck the queue. Get him in there!"
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 7,
+   "crowd": true,
+   "gap": 0.06
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "So I plugged it in. And nothing happened.",
+   "gap": 0.1,
+   "speed": 0.8
+  },
+  {
+   "id": "c2",
+   "who": "toaster",
+   "text": "You gotta hold it at the ANGLE!",
+   "gap": 0.06,
+   "say": "You gotta hold it at the angle!"
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "WHAT angle?!",
+   "gap": 0.06,
+   "say": "What angle?!"
+  },
+  {
+   "id": "c4",
+   "who": "toaster",
+   "text": "THE FUCKING ANGLE!",
+   "gap": 0.08,
+   "say": "The fucking angle!"
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 0.45
+  },
+  {
+   "id": "c5",
+   "who": "toaster",
+   "text": "Nobody. Fucking. MOVE.",
+   "gap": 0.85,
+   "say": "Nobody. Fucking. Move."
+  },
+  {
+   "id": "p3",
+   "who": "phone",
+   "text": "Ooh! Grandma's calling!",
+   "gap": 2.75
+  },
+  {
+   "id": "p4",
+   "who": "phone",
+   "text": "She went to voicemail.",
+   "gap": 0.25
+  },
+  {
+   "id": "d1",
+   "who": "grandma",
+   "text": "Kevin. Somebody stole my phone charger.",
+   "gap": 0.95,
+   "speed": 0.8
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "That's so weird.",
+   "gap": 0.5
+  },
+  {
+   "id": "d3",
+   "who": "grandma",
+   "text": "Fine. I'll text fucking EVERYONE.",
+   "gap": 0.95,
+   "say": "Fine. I'll text fucking everyone."
+  },
+  {
+   "id": "d4",
+   "who": "duck",
+   "text": "TAKE A NUMBER!",
+   "gap": 0.25,
+   "say": "Take a number!",
+   "speed": 0.78
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "ding",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "beep",
+   "dt": -0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "p1",
+   "fx": "whistle",
+   "dt": 0.1,
+   "g": 0.05,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "pop",
+   "dt": -0.05,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "sign",
+   "dt": -0.05,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "crickets",
+   "dt": 0.03,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "p2",
+   "fx": "buzz",
+   "dt": -0.06,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "p2",
+   "fx": "gasp",
+   "dt": 0.08,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "p2",
+   "fx": "boom",
+   "dt": 0.02,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.48,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.63,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.69,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.84,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.8999999999999999,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 1.05,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 1.11,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 0.45,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "pop",
+   "dt": 0.45,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "crickets",
+   "dt": -0.1,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "squeak",
+   "dt": -0.05,
+   "g": 0.1,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.21,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.42,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.63,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.84,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boing",
+   "dt": 1.05,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "ding",
+   "dt": 0.08,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "c5",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "buzz",
+   "dt": -0.02,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "p3",
+   "fx": "buzz",
+   "dt": 0.0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "buzz",
+   "dt": 0.45,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "creak",
+   "dt": 0.35,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "riser",
+   "dt": 0.0,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "crash",
+   "dt": 0.85,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "boom",
+   "dt": 0.85,
+   "g": 0.7,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "oof",
+   "dt": 1.0,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "thud",
+   "dt": 1.1,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "oof",
+   "dt": 1.15,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "thud",
+   "dt": 1.25,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "oof",
+   "dt": 1.3,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "thud",
+   "dt": 1.4000000000000001,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "oof",
+   "dt": 1.4,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "thud",
+   "dt": 1.5,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "pop",
+   "dt": 1.6,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "ding",
+   "dt": 1.68,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "whistle",
+   "dt": 1.45,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "boom",
+   "dt": 2.2,
+   "g": 1.0,
+   "edge": "end"
+  },
+  {
+   "line": "p3",
+   "fx": "crash",
+   "dt": 2.2,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "whoosh",
+   "dt": -0.15,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "sign",
+   "dt": 0.3,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "squeak",
+   "dt": 0.45,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "squeak",
+   "dt": 0.6,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "crickets",
+   "dt": 0.02,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": 0.2,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": 0.33,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": 0.45,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "gasp",
+   "dt": 0.45,
+   "g": 0.9,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "whoosh",
+   "dt": 0.0,
+   "g": 0.4,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "b3",
+   "b3"
+  ],
+  [
+   "c5",
+   "p3"
+  ],
+  [
+   "d2",
+   "d2"
+  ]
+ ]
+}

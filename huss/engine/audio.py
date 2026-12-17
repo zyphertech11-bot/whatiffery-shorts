@@ -53,6 +53,8 @@ q=lambda d: np.arange(int(d*SR))/SR
 bp=lambda x,lo,hi: sosfilt(butter(2,[lo,hi],'band',fs=SR,output='sos'),x)
 nrm=lambda x: x/abs(x).max()
 FX=dict(
+ buzz=lambda: np.tanh(2.5*np.sin(2*np.pi*165*q(.42))+np.sin(2*np.pi*330*q(.42)))*np.clip(np.minimum(q(.42),.42-q(.42))/.01,0,1)*.5,
+ beep=lambda: np.sin(2*np.pi*np.where(q(.3)<.15,980,740)*q(.3))*np.clip((.3-q(.3))/.02,0,1)*.4,
  hic=lambda: np.tanh(2*sum(np.sin(2*np.pi*k*np.cumsum(420+900*(q(.13)/.13)**1.5)/SR)/k for k in(1,2,3)))*np.sin(np.pi*np.clip(q(.13)/.13,0,1))**.5*.6,
  boom=lambda: np.tanh(1.6*np.sin(2*np.pi*(46*q(1.1)+30*(1-np.exp(-q(1.1)*22))/22*2))*np.exp(-q(1.1)*3.6)),
  pop=lambda: np.sin(2*np.pi*(480*q(.11)+1100*q(.11)**2))*np.exp(-q(.11)*36),

@@ -46,6 +46,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - **Bush**: bites. Joined the union.
 - **House**: Kevin's cream house with the red roof. Windows are eyes. Awake since the end of ep 2.
 - **Mountain** (town03): 36 units tall, in bed with a nightcap and a quilt, tiny high posh voice. Has not slept in 900 years, pretends to. `new W.Mountain()`, placed at z=-40.
+- **Phone** (town04): Kevin's phone, dramatic, always dying. `new W.Phone()`, `setScreen('ok'|'two'|'msg'|'call'|'dead')`. Cracked since town04.
 - **Caller**: unknown voice that always asks if something is running. Who it is stays a mystery.
 
 ## Episode log
@@ -68,11 +69,17 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town02 | The king is a toilet, Kevin has to go | Posted 17 Dec, owner loves it |
 
 | town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Posted 17 Dec |
+| town04 | One phone charger for the whole town, Kevin is on 1% | Made 17 Dec, goes out next |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
 - Jokes used: shushing louder than the noise, "The rent is incredible", the rubbish "Boo", the echo that gets an answer, search history on a phone (Kevin's was "can you poop on a king").
 - HUSS works as the town's "hush".
+
+### What town04 did (do not repeat)
+- Structure: endless queue > "We need to talk" text turns the whole town to his side > they smash through the queue > it only charges at THE angle > human tower > the call vibrates > collapse, fridge lands on the phone > Grandma's charger was stolen > the town hides it badly > she texts everyone, so everyone needs the charger > loop.
+- The label PROPERTY OF GRANDMA is on the charger from frame 1. Plant the twist in plain sight again, with something new.
+- Jokes used: "Take a number" 9,000,001, "We're on six", "She went to voicemail", "That's so weird".
 
 ## Early numbers (17 Dec, 1 pm New York)
 - Is Your Fridge Running (16 Dec): 1,375 views, 71 likes, 31 shares, 15.4 s average watch. The most shared reel on the account: an everyday object with a point about YOUR habits.
@@ -89,11 +96,14 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Everyone's best friend is a brick. Kevin builds a wall.
 - Nobody is allowed to leave a goodbye. They have been saying "right, I should get going" since Tuesday, and Kevin's house is on fire.
 - Everyone must reply "you too". The waiter says enjoy your meal, the duck says you're under arrest.
-- The only phone charger in town is guarded like a bank vault. Kevin is on 1%.
+- Nobody has ever pressed the red button, and nobody knows what it does. Kevin leans on it.
+- Every argument is settled by rock paper scissors, even court. Kevin only knows rock.
 - Everybody tells the truth. Kevin just got a haircut.
 - The whole town shares one brain cell, on a rota. Today is Kevin's day and he lost it.
 
 ## How to build an episode
+The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
+
 Speech check that works offline: `pip install pocketsphinx`, slow each line back down by its cast pitch, then transcribe. Give a line `speed` in script.json if it comes out too fast.
 
 Everything is in `engine/`. Copy `episodes/town02` as the template.
@@ -106,4 +116,4 @@ Everything is in `engine/`. Copy `episodes/town02` as the template.
 
 Framing: faces between y=350 and y=1250, captions at y=1400 (set `TM.capY` when they would cover a sign or a face), meter at y=205. Camera fov 38: distance 6-8 is a close-up, 10-12 full body, 14-17 a group.
 
-Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)`, `bigTown()`, name tags (`st.tag`), the town counter (`st.board`), and `Sim`, a Rapier physics world with ragdolls that is simulated once and played back. `npm i` in engine/ also installs Rapier. Also: `Mountain`, `pillowFeet(c)`, `shush(c)` (hand over the mouth), an `echo:1` flag on a script line (its last word bounces four times) and the `hic` sound. Re-render only some frames: `render.mjs <ep> full out.mp4 228-262`.
+Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)`, `bigTown()`, name tags (`st.tag`), the town counter (`st.board`), and `Sim`, a Rapier physics world with ragdolls that is simulated once and played back. `npm i` in engine/ also installs Rapier. Also: `Phone`, `cable()` (re-hung every frame), `aim(arm,x,y,z)` (point any arm), `buzz` and `beep` sounds, `Mountain`, `pillowFeet(c)`, `shush(c)` (hand over the mouth), an `echo:1` flag on a script line (its last word bounces four times) and the `hic` sound. Re-render only some frames: `render.mjs <ep> full out.mp4 228-262`.
