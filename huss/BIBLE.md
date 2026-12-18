@@ -70,6 +70,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 
 | town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Posted 17 Dec |
 | town04 | One phone charger for the whole town, Kevin is on 1% | Posted 18 Dec, 8:35 am NY (owner asked to post it early) |
+| town05 | You must say goodbye to everyone before you leave, Kevin's house is on fire | Made and posted 18 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -80,6 +81,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Structure: endless queue > "We need to talk" text turns the whole town to his side > they smash through the queue > it only charges at THE angle > human tower > the call vibrates > collapse, fridge lands on the phone > Grandma's charger was stolen > the town hides it badly > she texts everyone, so everyone needs the charger > loop.
 - The label PROPERTY OF GRANDMA is on the charger from frame 1. Plant the twist in plain sight again, with something new.
 - Jokes used: "Take a number" 9,000,001, "We're on six", "She went to voicemail", "That's so weird".
+
+### What town05 did (do not repeat)
+- Structure: goodbye line > house texts "i'm on fire lol" > Grandma: leave without a goodbye and you're dead to me > "forty" / "forty-one" (Baby Fridge: "Hiya!") > speed goodbyes fling the line (physics) > "then I should get going too" turns 40 goodbyes into 1,681 > group hug pops Kevin out like a cork (physics) > lands where his house was: gone > the house went to the party > now the HOUSE can't leave without a goodbye > loop.
+- HUSS is the sound of one goodbye hug.
+- Jokes used: the guy with the beard who has been leaving since Tuesday, the house texting "lol", "Forty-one" + Baby Fridge, everyone leaving at once when one person leaves (the relatable line), marshmallows on the burning house.
+- The house speaks only through texts on Kevin's phone, because its voice in cast.json is low. Keep it that way.
 
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
@@ -102,6 +109,10 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Every argument is settled by rock paper scissors, even court. Kevin only knows rock.
 - Everybody tells the truth. Kevin just got a haircut.
 - The whole town shares one brain cell, on a rota. Today is Kevin's day and he lost it.
+- Nobody is allowed to say "no". Kevin is being asked to help someone move house... the house itself.
+- Every text must be answered within 3 seconds or the phone explodes. Grandma types with one finger.
+- The town only has one chair, and it's musical chairs every time the music plays. Kevin's legs are asleep.
+- Everyone has to wear the same outfit as the mayor. The mayor is the duck.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.

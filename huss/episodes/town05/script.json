@@ -1,0 +1,692 @@
+{
+ "number": "town05",
+ "title": "In This Town, Nobody Leaves Without a Goodbye",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, you have to say goodbye to everyone before you leave.",
+   "gap": 0.06
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And my house is on fire.",
+   "gap": 0.08,
+   "speed": 0.8
+  },
+  {
+   "id": "p1",
+   "who": "phone",
+   "text": "New message from House. I'm on fire, lol.",
+   "say": "New message from House! I'm on fire. L, O, L.",
+   "gap": 0.1
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Okay, BYE!",
+   "say": "Okay, bye!",
+   "gap": 0.05
+  },
+  {
+   "id": "b2",
+   "who": "grandma",
+   "text": "Kevin. You leave without a goodbye, you're fucking DEAD to me.",
+   "say": "Kevin. You leave without a goodbye, you're fucking dead to me.",
+   "gap": 0.1
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "There's FORTY people here!",
+   "say": "There's forty people here!",
+   "gap": 0.07
+  },
+  {
+   "id": "b4",
+   "who": "fridge",
+   "text": "Forty-one.",
+   "gap": 0.08
+  },
+  {
+   "id": "b5",
+   "who": "baby",
+   "text": "Hiya!",
+   "gap": 0.42
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "So I did the fastest goodbyes in history.",
+   "gap": 0.06,
+   "speed": 0.82
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 7,
+   "crowd": true,
+   "gap": 0.25
+  },
+  {
+   "id": "c2",
+   "who": "toaster",
+   "text": "Oh, you're going? Then I should get going too.",
+   "gap": 0.07
+  },
+  {
+   "id": "c3",
+   "who": "washer",
+   "text": "Yeah, me too.",
+   "gap": 0.5
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "SIXTEEN HUNDRED fucking goodbyes?!",
+   "say": "Sixteen hundred fucking goodbyes?!",
+   "gap": 0.1,
+   "speed": 0.8
+  },
+  {
+   "id": "d1",
+   "who": "grandma",
+   "text": "Relax, sweetie. Group hug.",
+   "gap": 0.06
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 1.0
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "That group hug launched me all the way home.",
+   "gap": 0.08,
+   "speed": 0.8
+  },
+  {
+   "id": "d3",
+   "who": "kevin",
+   "text": "And my house was fucking GONE.",
+   "say": "And my house was fucking gone.",
+   "gap": 0.45
+  },
+  {
+   "id": "p2",
+   "who": "phone",
+   "text": "New message from House. I went to the party, lol.",
+   "say": "New message from House! I went to the party. L, O, L.",
+   "gap": 0.55
+  },
+  {
+   "id": "e1",
+   "who": "grandma",
+   "text": "Nobody leaves without a goodbye, sweetie.",
+   "gap": 0.06
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 0
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "ding",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "squeak",
+   "dt": 0.6,
+   "g": 0.12,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "squeak",
+   "dt": 1.2999999999999998,
+   "g": 0.12,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "squeak",
+   "dt": 2.0,
+   "g": 0.12,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "squeak",
+   "dt": 2.6999999999999997,
+   "g": 0.12,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "crash",
+   "dt": -0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a2",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "p1",
+   "fx": "buzz",
+   "dt": -0.06,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "p1",
+   "fx": "crickets",
+   "dt": 0.02,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": -0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b2",
+   "fx": "screech",
+   "dt": -0.15,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "crickets",
+   "dt": -0.05,
+   "g": 0.0,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "creak",
+   "dt": -0.2,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "b5",
+   "fx": "pop",
+   "dt": -0.08,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b5",
+   "fx": "boing",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b5",
+   "fx": "crickets",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "whoosh",
+   "dt": 0.0,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 0.08,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.18,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.26,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 0.29,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.39,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.47,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 0.5,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.6,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.68,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 0.71,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.81,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.89,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 0.9199999999999999,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.02,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 1.1,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 1.1300000000000001,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.23,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 1.31,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 1.34,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.44,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "ding",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "squeak",
+   "dt": -0.05,
+   "g": 0.1,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "sign",
+   "dt": 0.02,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "gasp",
+   "dt": 0.08,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "boom",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c4",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "riser",
+   "dt": 0.0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.1,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.15,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.31,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.36,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.52,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.57,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.73,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.78,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.94,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.99,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 1.1500000000000001,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 1.2,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.0,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whistle",
+   "dt": 0.15,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "crash",
+   "dt": -0.05,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "thud",
+   "dt": -0.05,
+   "g": 0.7,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "p2",
+   "fx": "buzz",
+   "dt": -0.06,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "p2",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "p2",
+   "fx": "boom",
+   "dt": 0.1,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "creak",
+   "dt": 0.02,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.02,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.22999999999999998,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.44,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.65,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.86,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 1.07,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": -0.1,
+   "g": 0.4,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "b5",
+   "b5"
+  ],
+  [
+   "d3",
+   "d3"
+  ]
+ ],
+ "tail": 0.5
+}
