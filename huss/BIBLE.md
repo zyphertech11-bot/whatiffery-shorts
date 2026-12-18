@@ -71,7 +71,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Posted 17 Dec |
 | town04 | One phone charger for the whole town, Kevin is on 1% | Posted 18 Dec, 8:35 am NY (owner asked to post it early) |
 | town05 | You must say goodbye to everyone before you leave, Kevin's house is on fire | Posted 18 Dec, 1:24 pm NY (made in the same run) |
-| town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Ready, goes out 18 Dec, 7 pm NY run |
+| town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Ready, goes out 19 Dec, 1 pm NY run (18 Dec already had 2 posts) |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -101,6 +101,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - The Mountain Is Asleep (17 Dec, 1:22 pm NY, under 6 hours): 674 views, 14 likes, 0 shares, 2 saves, 22.2 s average watch (best watch time so far).
 - Still a hint and not a rule: the town videos hold people longer (20-22 s), but the fridge got the shares. Give people one line they recognise from their own life and would send to a friend.
 - 17 Dec 7 pm run: no post, two were already out that day in New York time. town04 goes out on 18 Dec, 1 pm NY.
+
+## Numbers (18 Dec, 7 pm New York)
+- Nobody Leaves Without a Goodbye (18 Dec, 1:24 pm NY, under 6 hours): 1,459 views, 14 likes, 0 comments, 0 shares, 0 saves, 28.1 s average watch (best watch time so far, the video is 32.9 s).
+- Windsor returned no rows for the fridge, toilet, mountain and phone-charger reels this time, so their numbers could not be updated.
+- Hint so far: the town videos keep getting watched almost to the end, but shares and comments stay near zero. The either/or caption question is not pulling comments yet; the next scripts need one line people would send to a specific friend ("this is you").
+- 18 Dec 7 pm run: no post, two were already out that day in New York time (town04 went early on the owner's request). town06 goes out on 19 Dec, 1 pm NY. No new video made, because town06 is still waiting.
 
 ## Ideas (use each once; invent better ones)
 - Farting is illegal, and Kevin just ate nine tacos. The duck cop hunts for whoever did it; the blast launches him.
