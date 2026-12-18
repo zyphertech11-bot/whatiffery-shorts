@@ -71,6 +71,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town03 | Everybody whispers because the mountain is asleep, Kevin has the hiccups | Posted 17 Dec |
 | town04 | One phone charger for the whole town, Kevin is on 1% | Posted 18 Dec, 8:35 am NY (owner asked to post it early) |
 | town05 | You must say goodbye to everyone before you leave, Kevin's house is on fire | Posted 18 Dec, 1:24 pm NY (made in the same run) |
+| town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Ready, goes out 18 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -88,6 +89,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Jokes used: the guy with the beard who has been leaving since Tuesday, the house texting "lol", "Forty-one" + Baby Fridge, everyone leaving at once when one person leaves (the relatable line), marshmallows on the burning house.
 - The house speaks only through texts on Kevin's phone, because its voice in cast.json is low. Keep it that way.
 
+### What town06 did (do not repeat)
+- Structure: "I'm fine" guy launched by the LIAR LAUNCHER > barber: "Be honest" > "It's... definitely a haircut" (TRUE) > "I LOVE... that you tried" (LIE-O-METER spikes and drops) > "I didn't try. I sneezed" > "Twice. Check your eyebrows" (they fly off) > "You look like a thumb" / "A sad little thumb" > "Fine, I fucking love it!" > the chair fires him through the roof (physics) > he lands on the whole town, everyone's hair flies off (physics) > now everybody has his haircut > "How do WE look?" > "You all look... GREAT!" > launched > loop.
+- HUSS is the sound of the lie alarm.
+- New character: **Barber** (white coat, huge moustache, voice am_puck at pitch 1.5 in cast.json). New prop: the LIAR LAUNCHER spring pad and the LIE ALARM tower. Kevin's haircut since town06: bald with one tall tuft, no eyebrows.
+- Relatable line: lying to the barber when he shows you the mirror.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -103,11 +110,9 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Nobody is allowed to say "Steve". Kevin's new neighbour introduces himself.
 - The town votes on everything. Kevin wants to leave a party.
 - Everyone's best friend is a brick. Kevin builds a wall.
-- Nobody is allowed to leave a goodbye. They have been saying "right, I should get going" since Tuesday, and Kevin's house is on fire.
 - Everyone must reply "you too". The waiter says enjoy your meal, the duck says you're under arrest.
 - Nobody has ever pressed the red button, and nobody knows what it does. Kevin leans on it.
 - Every argument is settled by rock paper scissors, even court. Kevin only knows rock.
-- Everybody tells the truth. Kevin just got a haircut.
 - The whole town shares one brain cell, on a rota. Today is Kevin's day and he lost it.
 - Nobody is allowed to say "no". Kevin is being asked to help someone move house... the house itself.
 - Every text must be answered within 3 seconds or the phone explodes. Grandma types with one finger.

@@ -78,5 +78,11 @@
   "speed": 0.88,
   "color": "#7ef0b0"
  },
+ "barber": {
+  "voice": "am_puck",
+  "pitch": 1.5,
+  "speed": 0.9,
+  "color": "#ffd0a0"
+ },
  "_note": "Pitch chosen by the owner on 17 Dec 2026 (\"pitch 1\"): everything high. Kevin narrates. No deep narrator, ever."
 }
