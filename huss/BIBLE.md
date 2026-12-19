@@ -72,6 +72,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town04 | One phone charger for the whole town, Kevin is on 1% | Posted 18 Dec, 8:35 am NY (owner asked to post it early) |
 | town05 | You must say goodbye to everyone before you leave, Kevin's house is on fire | Posted 18 Dec, 1:24 pm NY (made in the same run) |
 | town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Posted 19 Dec, 12:54 pm NY |
+| town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Ready, goes out 19 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -95,6 +96,14 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - New character: **Barber** (white coat, huge moustache, voice am_puck at pitch 1.5 in cast.json). New prop: the LIAR LAUNCHER spring pad and the LIE ALARM tower. Kevin's haircut since town06: bald with one tall tuft, no eyebrows.
 - Relatable line: lying to the barber when he shows you the mirror.
 
+### What town07 did (do not repeat)
+- Structure: duck arrests a guy, guy says "you too", duck is in cuffs (frame 1) > Kevin takes Grandma to LE FANCY with $11 > waiter: "Enjoy your meal" / "You too" > the waiter sits down and orders lobster > "You WORK here!" / "You too" > Kevin is HIRED (bow tie, towel) > Grandma orders thirty lobsters > "Grandma, I'm fucking broke!" / "Oh, you too, sweetie" (a moth flies out of her purse) > thirty plates stacked on Kevin (HUSS) > duck: "Your shoelace!" / "You too!" > he looks down, the tower falls (physics, lobsters land on heads) > "You're under arrest" / "You too" / duck holds up his cuffs: "I KNOW" > Kevin turns it round: "Chef! Your dinner is free!" / "...You too" (bill $0) > Grandma tells the street, the whole town smashes through the wall (physics) > "The restaurant lasted four seconds" > chef: "You owe me a whole restaurant!" / "...You too" > loop.
+- HUSS is the kitchen's "order up" call (sign: ORDER UP = HUSS!).
+- Counter: THE BILL vs KEVIN HAS $11; the bill ends as "1 RESTAURANT".
+- New character: **Waiter** (black jacket, bow tie, slicked hair, towel on arm; voice bm_daniel at pitch 1.45 in cast.json). The Toaster is now also the town's chef (white chef's hat). New set: LE FANCY restaurant (wall panels that can be knocked down, kitchen pass, chandelier, King Flush IV portrait). New props: plated lobsters, `lob()` in town07/shots.js, handcuffs on the duck (`cuffs()`).
+- Relatable line: saying "you too" when the waiter says "enjoy your meal". Caption asks people to tag the friend who does it.
+- Kevin still has no eyebrows (town06 sneeze). The duck's newspaper: LOCAL DUCK ARRESTS SELF.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -107,6 +116,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Windsor returned no rows for the fridge, toilet, mountain and phone-charger reels this time, so their numbers could not be updated.
 - Hint so far: the town videos keep getting watched almost to the end, but shares and comments stay near zero. The either/or caption question is not pulling comments yet; the next scripts need one line people would send to a specific friend ("this is you").
 - 18 Dec 7 pm run: no post, two were already out that day in New York time (town04 went early on the owner's request). town06 goes out on 19 Dec, 1 pm NY. No new video made, because town06 is still waiting.
+
+## Numbers (19 Dec, 1 pm New York)
+- Nobody Leaves Without a Goodbye (town05, about 24 hours): 1,505 views, 1,078 reach, 16 likes, 0 comments, 0 shares, 0 saves, 29.8 s average watch on a 32.9 s video.
+- Windsor again returned no rows for the fridge, toilet, mountain and phone-charger reels.
+- Still the same picture: people watch the town videos almost to the end, but nobody shares or comments. town07 tries a relatable everyday line ("you too" to the waiter) plus a "tag the friend who does this" caption.
 
 ## Ideas (use each once; invent better ones)
 - Farting is illegal, and Kevin just ate nine tacos. The duck cop hunts for whoever did it; the blast launches him.
@@ -124,6 +138,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Every text must be answered within 3 seconds or the phone explodes. Grandma types with one finger.
 - The town only has one chair, and it's musical chairs every time the music plays. Kevin's legs are asleep.
 - Everyone has to wear the same outfit as the mayor. The mayor is the duck.
+- Every group chat message must be read out loud in the town square. Grandma just learned voice notes.
+- Nobody is allowed to be the first to hang up. Kevin's phone call with Grandma has lasted nine days.
+- "Reply all" is the law: whatever you say to one person, you say to everyone. Kevin needs to tell one neighbour he broke their lawnmower.
+- Everyone must hold the door for anyone within a mile. Kevin is late, and there is a queue of doors.
+- Nobody can leave a shop without buying something. Kevin went in to ask for directions.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.

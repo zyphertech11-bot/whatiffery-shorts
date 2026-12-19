@@ -84,5 +84,11 @@
   "speed": 0.9,
   "color": "#ffd0a0"
  },
+ "waiter": {
+  "voice": "bm_daniel",
+  "pitch": 1.45,
+  "speed": 0.92,
+  "color": "#ffe9a8"
+ },
  "_note": "Pitch chosen by the owner on 17 Dec 2026 (\"pitch 1\"): everything high. Kevin narrates. No deep narrator, ever."
 }

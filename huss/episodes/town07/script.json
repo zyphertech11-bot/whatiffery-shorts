@@ -1,0 +1,579 @@
+{
+ "number": "town07",
+ "title": "In This Town, You Have to Say You Too",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, whatever anyone says to you, you have to say YOU TOO.",
+   "gap": 0.12,
+   "say": "In this town, whatever anyone says to you, you have to say, you too.",
+   "speed": 0.74
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I took Grandma to dinner with eleven dollars.",
+   "gap": 0.12,
+   "speed": 0.76
+  },
+  {
+   "id": "b1",
+   "who": "waiter",
+   "text": "Enjoy your meal, sir.",
+   "gap": 0.1
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "...You too.",
+   "gap": 0.5,
+   "say": "You too.",
+   "speed": 0.78
+  },
+  {
+   "id": "b3",
+   "who": "waiter",
+   "text": "Lovely. I'll have the lobster.",
+   "gap": 0.06
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 3,
+   "crowd": true,
+   "gap": 0.3
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "You WORK here!",
+   "gap": 0.08,
+   "say": "You work here!",
+   "speed": 0.8
+  },
+  {
+   "id": "b5",
+   "who": "waiter",
+   "text": "You too.",
+   "gap": 0.4
+  },
+  {
+   "id": "b6",
+   "who": "grandma",
+   "text": "Ooh, waiter! Thirty lobsters, please!",
+   "gap": 0.08
+  },
+  {
+   "id": "b7",
+   "who": "kevin",
+   "text": "Grandma, I'm fucking broke!",
+   "gap": 0.08,
+   "speed": 0.8
+  },
+  {
+   "id": "b8",
+   "who": "grandma",
+   "text": "Oh, you too, sweetie.",
+   "gap": 0.45
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 0.15
+  },
+  {
+   "id": "c1",
+   "who": "duck",
+   "text": "Kevin! Your shoelace!",
+   "gap": 0.06
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "You too!",
+   "gap": 1.5,
+   "speed": 0.8
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "Kevin. You're under arrest.",
+   "gap": 0.1
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "...You too.",
+   "gap": 0.3,
+   "say": "You too.",
+   "speed": 0.78
+  },
+  {
+   "id": "c5",
+   "who": "duck",
+   "text": "I KNOW.",
+   "gap": 0.5,
+   "say": "I know."
+  },
+  {
+   "id": "d1",
+   "who": "kevin",
+   "text": "Chef! Your dinner is free!",
+   "gap": 0.1,
+   "speed": 0.8
+  },
+  {
+   "id": "d2",
+   "who": "toaster",
+   "text": "...You too.",
+   "gap": 0.3,
+   "say": "You too."
+  },
+  {
+   "id": "d3",
+   "who": "grandma",
+   "text": "Everybody! Dinner is FREE!",
+   "gap": 0.05,
+   "say": "Everybody! Dinner is free!"
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 1.0
+  },
+  {
+   "id": "e1",
+   "who": "kevin",
+   "text": "The restaurant lasted four seconds.",
+   "gap": 0.25,
+   "speed": 0.82
+  },
+  {
+   "id": "e2",
+   "who": "toaster",
+   "text": "Kevin! You owe me a whole RESTAURANT!",
+   "gap": 0.1,
+   "say": "Kevin! You owe me a whole restaurant!",
+   "speed": 0.75
+  },
+  {
+   "id": "e3",
+   "who": "kevin",
+   "text": "...You too.",
+   "gap": 0.2,
+   "say": "You too.",
+   "speed": 0.78
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "ding",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 0.5,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": -0.15,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "ding",
+   "dt": 0,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "plop",
+   "dt": 0.5,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b5",
+   "fx": "pop",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b5",
+   "fx": "ding",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "squeak",
+   "dt": 0,
+   "g": 0.12,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "screech",
+   "dt": -0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b8",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b8",
+   "fx": "rustle",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "squeak",
+   "dt": -0.05,
+   "g": 0.15,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "whistle",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 0.3,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "oof",
+   "dt": 0.32,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "crash",
+   "dt": 0.35,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "crash",
+   "dt": 0.7,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "plop",
+   "dt": 0.9,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "plop",
+   "dt": 1.0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "plop",
+   "dt": 1.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c4",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c5",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c5",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "ding",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "pop",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "riser",
+   "dt": 0.3,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.25,
+   "g": 0.8,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.3,
+   "g": 0.7,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.6,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.4,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.45,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.55,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.6,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.7,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.75,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.85,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.8999999999999999,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 1.05,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.15,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 1.2,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.2999999999999998,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 1.3499999999999999,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "e1",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "e2",
+   "fx": "boom",
+   "dt": -0.35,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "e3",
+   "fx": "squeak",
+   "dt": 0.1,
+   "g": 0.15,
+   "edge": "end"
+  },
+  {
+   "line": "e3",
+   "fx": "crickets",
+   "dt": 0.15,
+   "g": 0.25,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "b2",
+   "b2"
+  ],
+  [
+   "b8",
+   "b8"
+  ],
+  [
+   "c4",
+   "c5"
+  ],
+  [
+   "e1",
+   "e1"
+  ]
+ ],
+ "tail": 0.7
+}
