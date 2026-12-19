@@ -72,7 +72,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town04 | One phone charger for the whole town, Kevin is on 1% | Posted 18 Dec, 8:35 am NY (owner asked to post it early) |
 | town05 | You must say goodbye to everyone before you leave, Kevin's house is on fire | Posted 18 Dec, 1:24 pm NY (made in the same run) |
 | town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Posted 19 Dec, 12:54 pm NY |
-| town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Ready, goes out 19 Dec, 7 pm NY run |
+| town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Posted 19 Dec, 6:53 pm NY |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
