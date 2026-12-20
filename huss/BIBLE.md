@@ -74,7 +74,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Posted 19 Dec, 12:54 pm NY |
 | town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Posted 19 Dec, 6:53 pm NY |
 | town08 | You must hold the door for anyone you can see; Kevin's bus leaves in 30 s and Grandma is 2 miles away | Posted 20 Dec, 12:54 pm NY |
-| town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Ready, goes out 20 Dec, 7 pm NY run |
+| town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Posted 20 Dec, 6:53 pm NY |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
