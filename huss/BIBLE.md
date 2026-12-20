@@ -74,6 +74,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Posted 19 Dec, 12:54 pm NY |
 | town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Posted 19 Dec, 6:53 pm NY |
 | town08 | You must hold the door for anyone you can see; Kevin's bus leaves in 30 s and Grandma is 2 miles away | Posted 20 Dec, 12:54 pm NY |
+| town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Ready, goes out 20 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -112,6 +113,14 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - New set and props: Kevin's house front with a working door (`hDoor`) and loose bricks over it; a city bus (`bus` in town08/shots.js: glass windows, folding door, steering wheel, destination sign TO: WHERE LE FANCY WAS, ad KING FLUSH IV SAYS: HOLD IT.); free-standing door frames (`panel()`, `frame1`). Physics trick: bodies start with gravity scale 0 and switch on when the kinematic bus reaches them, so ragdolls stay standing until they are hit.
 - Relatable line: doing the little jog when someone holds the door for you from too far away. Caption asks people to tag the friend who does it.
 - The duck is now also the bus driver. Grandma's "hold" is hard for the offline speech check to hear, but it is clear with captions.
+
+### What town09 did (do not repeat)
+- Structure: two strangers forced to hang out on a bench ("SO... YOU LIKE AIR?" / "I DO.", the duck with a hangout timer, frame 1) > flashback: Kevin escapes TaxEvader9's story with "we should hang out sometime" > Kevin at his door with a hot pizza > Linda: "You said we should hang out sometime!" / "That was in an elevator! For ONE floor!" / "Well... it's sometime." > reveal: a queue down the whole street, everyone tagged with where he said it (AT THE DENTIST, WRONG NUMBER, THROUGH A WALL...) > Grandma: "Your first words were 'we should hang out sometime'" > "I was ONE! I didn't fucking mean it!" > duck: "Nobody means it, Kevin. That's why it's the law." > twist: Kevin says it back to Linda, "Oh no. Then we're even." > he sprints down the queue cancelling everyone ("Sometime! Sometime!") > on autopilot he says it to the last thing in the line: the Mountain's quilt > the Mountain (town03 callback): "Nobody's invited me anywhere in nine hundred years." > "Oh, shit." > it picks Kevin up and hops to his house (physics: the whole queue thrown in the air at each landing) > "Budge up." > sits on the house (physics: the house is built from blocks and bursts) > "Lovely. We should do this again sometime." > duck stamps it: BINDING > loop.
+- HUSS is the duck's official hangout stamp (sign: OFFICIAL HANGOUT STAMP = HUSS!).
+- Counter: HANGOUTS OWED (0, 347, counting down to 0, 1 MOUNTAIN, FOREVER) vs PIZZA (HOT, WARM, COLD, FLAT).
+- New character: **Linda** speaks for the first time (the townie Linda, voice af_sarah at pitch 1.38 in cast.json). New props: Kevin's house rebuilt from studded wall blocks that can be simulated (`piece()` in town09/shots.js), a pizza box, the duck's rubber stamp and clipboard, a park bench. The Mountain now gets out of bed, hops and carries Kevin on its fist (`mAt()`, `mPose()` in town09/shots.js). Kevin's house is gone since town09.
+- Relatable line: saying "we should hang out sometime" just to end a conversation. Caption asks people to tag the friend they've said it to 9 times.
+- The offline speech check could not hear the Mountain's "I'll come right over" (fine with captions); everything else came through.
 
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
@@ -157,11 +166,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Nobody is allowed to be the first to hang up. Kevin's phone call with Grandma has lasted nine days.
 - "Reply all" is the law: whatever you say to one person, you say to everyone. Kevin needs to tell one neighbour he broke their lawnmower.
 - Nobody can leave a shop without buying something. Kevin went in to ask for directions.
-- Every "we should hang out sometime" is legally binding. Kevin said it to 40 people last year.
+- (used in town09) Every "we should hang out sometime" is legally binding.
 - The last person to touch the remote has to watch whatever is on, forever. Grandma hands Kevin the remote.
 - Whoever says "last one there is a rotten egg" turns into one. Kevin is very slow.
 - If you wave back at someone who wasn't waving at you, you have to move in with them.
 - The town's group photo is retaken until everyone's eyes are open. Kevin blinks when he is nervous.
+- Whoever leaves the group chat gets exiled to the actual desert. Kevin just got added to Grandma's 'FAMILY 2 (REAL)' chat.
+- Every "one sec" must last exactly one second, or you go to duck jail. Kevin is in the shower.
+- You must laugh at every dad joke within 2 seconds. Kevin's dad is the fridge.
+- The last person to reply "lol" has to pay for everything. Kevin's phone is on 1% again.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
@@ -179,3 +192,9 @@ Everything is in `engine/`. Copy `episodes/town02` as the template.
 Framing: faces between y=350 and y=1250, captions at y=1400 (set `TM.capY` when they would cover a sign or a face), meter at y=205. Camera fov 38: distance 6-8 is a close-up, 10-12 full body, 14-17 a group.
 
 Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)`, `bigTown()`, name tags (`st.tag`), the town counter (`st.board`), and `Sim`, a Rapier physics world with ragdolls that is simulated once and played back. `npm i` in engine/ also installs Rapier. Also: `Phone`, `cable()` (re-hung every frame), `aim(arm,x,y,z)` (point any arm), `buzz` and `beep` sounds, `Mountain`, `pillowFeet(c)`, `shush(c)` (hand over the mouth), an `echo:1` flag on a script line (its last word bounces four times) and the `hic` sound. Re-render only some frames: `render.mjs <ep> full out.mp4 228-262`.
+
+## Numbers (20 Dec, 1 pm New York)
+- You Have to Say You Too (town07, about 18 hours): 1,994 views, 1,373 reach, 24 likes, 0 comments, 0 shares, 21.8 s average watch. Best town video so far for views and likes.
+- Nobody Is Allowed to Lie (town06, about 24 hours): 1,499 views, 7 likes, 0 shares, 14.8 s average watch.
+- Nobody Leaves Without a Goodbye (town05): 1,508 views, 16 likes, 0 shares, 29.8 s average watch.
+- Hint, not a rule: the everyday-habit premise ("you too" to the waiter) got the most views and likes, so town08 (the little jog) and town09 ("we should hang out sometime") stay with habits everybody has. Shares and comments are still zero on every town video.

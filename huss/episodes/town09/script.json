@@ -1,0 +1,487 @@
+{
+ "number": "town09",
+ "title": "In This Town, You Have to Hang Out Sometime",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you say \"we should hang out sometime\", you legally HAVE to.",
+   "gap": 0.12,
+   "speed": 0.8,
+   "say": "In this town, if you say we should hang out sometime, you legally have to."
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I say it to everyone, just to end conversations.",
+   "gap": 0.12,
+   "speed": 0.8
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "Tonight it's me, a hot pizza, and nobody.",
+   "gap": 0.15,
+   "speed": 0.8,
+   "say": "Tonight it is me, a hot pizza, and nobody."
+  },
+  {
+   "id": "b1",
+   "who": "linda",
+   "text": "Hiii! You said we should hang out sometime!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "That was in an elevator! For ONE floor!",
+   "gap": 0.1,
+   "speed": 0.8,
+   "say": "That was in an elevator! For one floor!"
+  },
+  {
+   "id": "b3",
+   "who": "linda",
+   "text": "Well... it's sometime.",
+   "gap": 0.5,
+   "speed": 0.84,
+   "say": "Well. It is sometime."
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 3,
+   "crowd": true,
+   "gap": 0.3
+  },
+  {
+   "id": "b4",
+   "who": "grandma",
+   "text": "Your first words were \"we should hang out sometime\".",
+   "gap": 0.1,
+   "speed": 0.76,
+   "say": "Your first words were, we should hang out sometime."
+  },
+  {
+   "id": "b5",
+   "who": "kevin",
+   "text": "I was ONE! I didn't fucking mean it!",
+   "gap": 0.1,
+   "speed": 0.8,
+   "say": "I was one! I didn't fucking mean it!"
+  },
+  {
+   "id": "b6",
+   "who": "duck",
+   "text": "Nobody means it, Kevin. That's why it's the law.",
+   "gap": 0.4,
+   "speed": 0.78,
+   "say": "Nobody means it, Kevin. That is why it is the law."
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Wait. Linda... WE should hang out sometime.",
+   "gap": 0.1,
+   "speed": 0.8,
+   "say": "Wait. Linda. We should hang out sometime."
+  },
+  {
+   "id": "c2",
+   "who": "linda",
+   "text": "Oh no. Then we're even.",
+   "gap": 0.12,
+   "speed": 0.8,
+   "say": "Oh no. Then we are even."
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "Sometime! Sometime! Sometime!",
+   "gap": 0.05,
+   "speed": 0.86
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 0.2
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "...and we should hang out sometime.",
+   "gap": 0.3,
+   "speed": 0.8,
+   "say": "And we should hang out sometime."
+  },
+  {
+   "id": "c5",
+   "who": "mountain",
+   "text": "Oh! Nobody's invited me anywhere in nine hundred years.",
+   "gap": 0.12,
+   "say": "Oh! Nobody has invited me anywhere in nine hundred years."
+  },
+  {
+   "id": "c6",
+   "who": "kevin",
+   "text": "Oh, shit.",
+   "gap": 0.35,
+   "speed": 0.8
+  },
+  {
+   "id": "c7",
+   "who": "mountain",
+   "text": "I'll come right over.",
+   "gap": 1.9,
+   "say": "I will come right over.",
+   "speed": 0.68
+  },
+  {
+   "id": "d1",
+   "who": "mountain",
+   "text": "Budge up.",
+   "gap": 1.5
+  },
+  {
+   "id": "e1",
+   "who": "mountain",
+   "text": "Lovely. We should do this again sometime.",
+   "gap": 0.12
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 3,
+   "crowd": true,
+   "gap": 0.2
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "ding",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "pop",
+   "dt": 0.05,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "b1",
+   "fx": "ding",
+   "dt": -0.45,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "ding",
+   "dt": -0.25,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "boom",
+   "dt": -0.35,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "riser",
+   "dt": -0.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "b5",
+   "fx": "boom",
+   "dt": -0.45,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "pop",
+   "dt": -0.2,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "squeak",
+   "dt": 0,
+   "g": 0.15,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "whoosh",
+   "dt": 0.4,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "whoosh",
+   "dt": 0.8,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.63,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.84,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 1.05,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c5",
+   "fx": "rumble",
+   "dt": -0.3,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "c6",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "boom",
+   "dt": 0.25,
+   "g": 0.7,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "thud",
+   "dt": 0.27,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "boom",
+   "dt": 1.15,
+   "g": 0.8,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "thud",
+   "dt": 1.17,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "oof",
+   "dt": 0.35,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "oof",
+   "dt": 1.25,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "boom",
+   "dt": 0.45,
+   "g": 0.9,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "crash",
+   "dt": 0.46,
+   "g": 0.7,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": 0.55,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": 0.8,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "crash",
+   "dt": 0.9,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "ding",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.55,
+   "edge": "start"
+  }
+ ],
+ "music_off": [
+  [
+   "b6",
+   "b6"
+  ],
+  [
+   "c6",
+   "c6"
+  ],
+  [
+   "c4",
+   "c4"
+  ]
+ ],
+ "tail": 0.6
+}

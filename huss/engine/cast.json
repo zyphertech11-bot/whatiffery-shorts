@@ -90,5 +90,11 @@
   "speed": 0.92,
   "color": "#ffe9a8"
  },
+ "linda": {
+  "voice": "af_sarah",
+  "pitch": 1.38,
+  "speed": 0.9,
+  "color": "#ff8f7a"
+ },
  "_note": "Pitch chosen by the owner on 17 Dec 2026 (\"pitch 1\"): everything high. Kevin narrates. No deep narrator, ever."
 }
