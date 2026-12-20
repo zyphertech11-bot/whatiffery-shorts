@@ -73,6 +73,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town05 | You must say goodbye to everyone before you leave, Kevin's house is on fire | Posted 18 Dec, 1:24 pm NY (made in the same run) |
 | town06 | Nobody is allowed to lie, Kevin's barber asks if he likes his haircut | Posted 19 Dec, 12:54 pm NY |
 | town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Posted 19 Dec, 6:53 pm NY |
+| town08 | You must hold the door for anyone you can see; Kevin's bus leaves in 30 s and Grandma is 2 miles away | Ready, goes out 20 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -104,6 +105,14 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Relatable line: saying "you too" when the waiter says "enjoy your meal". Caption asks people to tag the friend who does it.
 - Kevin still has no eyebrows (town06 sneeze). The duck's newspaper: LOCAL DUCK ARRESTS SELF.
 
+### What town08 did (do not repeat)
+- Structure: a man holds a door for a snail (frame 1) > Kevin's bus leaves in 30 s > Grandma, 2 miles down the road: "Wait! Hold the door, sweetie!" > "you're in a different time zone" > she does "the little jog" (moves one inch, the town chants HUSS) > "that's a fucking vibration" > the duck drives the bus: "The bus is leaving" > Kevin rips his own front door off (bricks fall, physics) and runs it to her through a row of held doors > Grandma: "After you, sweetie" / "I'm holding it for YOU" / "Then we'll be here forever. Lovely." > twist: the duck can see Kevin holding a door, so HE has to hold the bus door (bus PAUSED) > aerial: the whole town is stuck holding doors (fridge holds his own door for Baby Fridge, toilet holds his lid) > "Everybody! Close your eyes!" > the duck closes his too and drives off blind through every door (physics: frames and townies fly) > Kevin ends flattened on the windscreen: "Technically... I caught the bus." > Grandma: "Hold the bus, sweetie!" > loop.
+- HUSS is the town's chant for anyone doing the little jog, then for the running bus.
+- Counter: BUS LEAVES IN (fast countdown, PAUSED, LEAVING, CAUGHT) vs GRANDMA IS 2.1 MILES (2.09 after the jog, 0 FT), then DOORS HELD 2,417, WHO CAN SEE: NOBODY, KEVIN IS: FLAT.
+- New set and props: Kevin's house front with a working door (`hDoor`) and loose bricks over it; a city bus (`bus` in town08/shots.js: glass windows, folding door, steering wheel, destination sign TO: WHERE LE FANCY WAS, ad KING FLUSH IV SAYS: HOLD IT.); free-standing door frames (`panel()`, `frame1`). Physics trick: bodies start with gravity scale 0 and switch on when the kinematic bus reaches them, so ragdolls stay standing until they are hit.
+- Relatable line: doing the little jog when someone holds the door for you from too far away. Caption asks people to tag the friend who does it.
+- The duck is now also the bus driver. Grandma's "hold" is hard for the offline speech check to hear, but it is clear with captions.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -121,6 +130,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Nobody Leaves Without a Goodbye (town05, about 24 hours): 1,505 views, 1,078 reach, 16 likes, 0 comments, 0 shares, 0 saves, 29.8 s average watch on a 32.9 s video.
 - Windsor again returned no rows for the fridge, toilet, mountain and phone-charger reels.
 - Still the same picture: people watch the town videos almost to the end, but nobody shares or comments. town07 tries a relatable everyday line ("you too" to the waiter) plus a "tag the friend who does this" caption.
+
+## Numbers (19 Dec, 7 pm New York)
+- Nobody Is Allowed to Lie (town06, about 6 hours): 1,496 views, 1,189 reach, 7 likes, 0 comments, 0 shares, 0 saves, 14.8 s average watch on a 31.1 s video. Watch time halved compared with town05 (29.8 s).
+- Nobody Leaves Without a Goodbye (town05, about 30 hours): 1,506 views, 16 likes, 0 shares, 29.8 s average watch.
+- Hint, not a rule: town05 opened on a burning house and a clear ticking problem; town06 opened on a guy being launched for saying "I'm fine" and the barber's question came later. Keep the urgent problem and the ticking counter in the first 5 seconds. town08 does: the bus countdown appears at 3 s.
+- Shares and comments are still zero on every town video.
 
 ## Ideas (use each once; invent better ones)
 - Farting is illegal, and Kevin just ate nine tacos. The duck cop hunts for whoever did it; the blast launches him.
@@ -141,8 +156,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Every group chat message must be read out loud in the town square. Grandma just learned voice notes.
 - Nobody is allowed to be the first to hang up. Kevin's phone call with Grandma has lasted nine days.
 - "Reply all" is the law: whatever you say to one person, you say to everyone. Kevin needs to tell one neighbour he broke their lawnmower.
-- Everyone must hold the door for anyone within a mile. Kevin is late, and there is a queue of doors.
 - Nobody can leave a shop without buying something. Kevin went in to ask for directions.
+- Every "we should hang out sometime" is legally binding. Kevin said it to 40 people last year.
+- The last person to touch the remote has to watch whatever is on, forever. Grandma hands Kevin the remote.
+- Whoever says "last one there is a rotten egg" turns into one. Kevin is very slow.
+- If you wave back at someone who wasn't waving at you, you have to move in with them.
+- The town's group photo is retaken until everyone's eyes are open. Kevin blinks when he is nervous.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
