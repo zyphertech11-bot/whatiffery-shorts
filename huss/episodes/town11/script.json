@@ -1,0 +1,541 @@
+{
+ "number": "town11",
+ "title": "In This Town, You Have to Be Exactly Five Minutes Away",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you say you're five minutes away... you have to get there in EXACTLY five minutes.",
+   "say": "In this town, if you say you are five minutes away, you have to get there in exactly five minutes.",
+   "speed": 0.8,
+   "gap": 0.05
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 2,
+   "crowd": true,
+   "gap": 0.2
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "So I just texted Grandma: \"five minutes away\".",
+   "say": "So I just texted Grandma. Five minutes away.",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "I'm in the bath.",
+   "say": "I am in the bath.",
+   "speed": 0.76,
+   "gap": 0.42
+  },
+  {
+   "id": "b1",
+   "who": "toilet",
+   "text": "In MY bathroom. Out.",
+   "say": "In my bathroom. Out!",
+   "gap": 0.1
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "She lives on the other side of fucking town!",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "b3",
+   "who": "toilet",
+   "text": "Then take the bath.",
+   "gap": 0.15
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 4,
+   "crowd": true,
+   "gap": 0.15
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "I'm gonna make it!",
+   "say": "I am gonna make it!",
+   "speed": 0.84,
+   "gap": 1.0
+  },
+  {
+   "id": "c2",
+   "who": "duck",
+   "text": "Early.",
+   "speed": 0.72,
+   "gap": 0.3
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "Early is GOOD!",
+   "say": "Early is good!",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "Exactly means exactly. Knock early and I tow your pile.",
+   "say": "Exactly means exactly. Knock early, and I tow your pile.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "So I just stand out here for two minutes like a weirdo?",
+   "say": "So I just stand out here for two minutes, like a weirdo?",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "c6",
+   "who": "duck",
+   "text": "Like everybody.",
+   "speed": 0.78,
+   "gap": 0.45
+  },
+  {
+   "id": "d1",
+   "who": "kevin",
+   "text": "Three, two, one... Right on time!",
+   "say": "Three. Two. One. Right on time!",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "...Grandma?",
+   "say": "Grandma?",
+   "speed": 0.84,
+   "gap": 0.35
+  },
+  {
+   "id": "d3",
+   "who": "duck",
+   "text": "Sent two hours ago.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "d4",
+   "who": "kevin",
+   "text": "Shit! That's her HOUSE!",
+   "say": "Shit! That is her house!",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "d5",
+   "who": "duck",
+   "text": "Was.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 3,
+   "crowd": true,
+   "gap": 1.5
+  },
+  {
+   "id": "e1",
+   "who": "grandma",
+   "text": "Sorry, sweetie! I was in the bath!",
+   "speed": 0.74,
+   "gap": 0.12
+  },
+  {
+   "id": "e2",
+   "who": "kevin",
+   "text": "Your house is gone.",
+   "speed": 0.82,
+   "gap": 0.15
+  },
+  {
+   "id": "e3",
+   "who": "grandma",
+   "text": "Then dinner's at your place, sweetie.",
+   "say": "Then dinner is at your place, sweetie.",
+   "speed": 0.74,
+   "gap": 0.08
+  },
+  {
+   "id": "e4",
+   "who": "grandma",
+   "text": "I'll tell everyone we're five minutes away!",
+   "say": "I will tell everyone we are five minutes away!",
+   "speed": 0.74,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "horn",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 0.8,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 1.4,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 2.1,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 2.8,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "pop",
+   "dt": -0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a3",
+   "fx": "splash",
+   "dt": -0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "squeak",
+   "dt": 0.05,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "b1",
+   "fx": "flush",
+   "dt": -0.2,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "boing",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "splash",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.63,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 0.5,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 0.7,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "crash",
+   "dt": 0.35,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "splash",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "thud",
+   "dt": 0.55,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "oof",
+   "dt": 0.6,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "ding",
+   "dt": -0.2,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "whistle",
+   "dt": -0.2,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c6",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": -0.55,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": -0.35,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "ding",
+   "dt": 0,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "buzz",
+   "dt": 0.05,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "crickets",
+   "dt": -0.4,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "d4",
+   "fx": "gasp",
+   "dt": -0.2,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "d5",
+   "fx": "horn",
+   "dt": 0.05,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.2,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "creak",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.5,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.8,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.1,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "splash",
+   "dt": -0.4,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "e2",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "e4",
+   "fx": "pop",
+   "dt": -0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "e4",
+   "fx": "boom",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "a3",
+   "a3"
+  ],
+  [
+   "c6",
+   "c6"
+  ]
+ ],
+ "tail": 0.6
+}

@@ -76,6 +76,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town08 | You must hold the door for anyone you can see; Kevin's bus leaves in 30 s and Grandma is 2 miles away | Posted 20 Dec, 12:54 pm NY |
 | town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Posted 20 Dec, 6:53 pm NY |
 | town10 | Wave back at someone who wasn't waving at you and you have to move in with them; Kevin is homeless since town09 and WANTS to | Posted 21 Dec, 12:53 pm NY |
+| town11 | Say "I'm five minutes away" and you must arrive in EXACTLY five minutes (early is also illegal) or the duck tows your house; Kevin says it to Grandma from the bath | Ready, goes out 21 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -132,6 +133,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Relatable line: waving back at someone who was waving at the person behind you, and turning it into a stretch. Caption asks: commit to the wave or pretend you were stretching?
 - Kevin now lives under a pile of the whole town's furniture, with the Toilet, Grandma and 2,417 roommates.
 
+### What town11 did (do not repeat)
+- Structure: the duck's tow truck drags BigSteve42's house down the street while he chases it in a towel, his furniture falling out of the front door (frame 1, physics) > Kevin texts Grandma "five minutes away" > reveal: he's in the bath, on top of the pile (town10 callback) > Toilet: "In MY bathroom. Out." > "She lives on the other side of fucking town!" > Toilet: "Then take the bath." and kicks it > the bath sleds down the whole street backwards, townies and bins flying (physics, HUSS) > crash at Grandma's step, Kevin flattened on her door > duck: "Early." (2:13 early) > "Exactly means exactly. Knock early and I tow your pile." > "So I just stand out here for two minutes like a weirdo?" / "Like everybody." (reveal: the whole street sitting in parked cars so they're not early) > "Three, two, one... Right on time!" > nobody answers > Grandma's text: "5 min away sweetie!! xx", sent 2 hours ago > duck: "Sent two hours ago." > "Shit! That's her HOUSE!" / "Was." > the crane drags Grandma's house away, her stuff pours out the door, Kevin is left holding the front door (physics, HUSS) > Grandma arrives in her own pink bath: "Sorry, sweetie! I was in the bath!" > "Your house is gone." > "Then dinner's at your place." > she texts everyone "five minutes away" > loop.
+- HUSS is the tow-away chant (sign: LATE? = HUSS! (TOWED)) and the town cheering the bath sled.
+- Counter: KEVIN'S ETA (5:00 counting down, 2:13 EARLY, 0:03-0:01 on the knocks, 0:00 green) then GRANDMA'S ETA (2 HRS LATE, HERE) then EVERYONE'S ETA 5:00, vs KEVIN IS (TEXTING, IN THE BATH, IN A BATH, EARLY, WAITING, ON TIME, HAS A DOOR).
+- New props: `tub(color)` bathtubs with a seat group (characters sit in them, `inTub`), the duck's TOW TRUCK with a crane (`truck()`, `crane()`), houses on a tilting rig (`rig()`, pivot at the back-bottom edge so the front lifts when towed), a detachable front door, convertible cars with townies waiting inside, a rubber duck on Kevin's beanie (from the bath), Grandma's pink shower cap, the duck's remote. A 2D phone screen overlay (`phoneUI`) and fixed-size labels (`lab`) that stay readable at any distance (st.tag gets tiny far away).
+- Grandma's house is gone since town11 (towed); Kevin still lives under the pile, and now dinner is at his place.
+- Relatable lines: texting "five minutes away" from the bath/bed, and sitting outside in the car so you're not early. The caption asks which one you are.
+- Engine lessons: the portrait frame is narrow (at distance 13 only about 5.4 units are visible across), so two-shots need the characters staggered in depth. A camera inside a shop (|x| > 11) shows grey. The engine put a1's caption words in the wrong places; `fixwords.py` in town11 rewrites word times from a pocketsphinx alignment after audio.py.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -185,10 +195,14 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Every "one sec" must last exactly one second, or you go to duck jail. Kevin is in the shower.
 - You must laugh at every dad joke within 2 seconds. Kevin's dad is the fridge.
 - The last person to reply "lol" has to pay for everything. Kevin's phone is on 1% again.
-- Whoever says "I'm 5 minutes away" has to arrive in exactly 5 minutes, or the duck tows their house. Kevin is still in bed.
+- (used in town11) Whoever says "I'm 5 minutes away" has to arrive in exactly 5 minutes, or the duck tows their house.
 - Every "no worries" turns into an actual worry that follows you around. Kevin says it 40 times at work.
 - If you walk into a room and forget why, you have to live in that room. Kevin went to the kitchen.
 - Pressing the elevator button twice makes it come faster, and the whole town does it. Kevin is stuck between floors with the Toilet.
+- Every "I'm on my way" text starts a real race against everyone who ever sent one. Kevin hasn't left the pile.
+- Saying "I'm five minutes away" again resets your clock, so the whole town has been five minutes away for a year. The duck finally checks.
+- Whoever says "let me know if you need anything" has to do the next thing you ask. Kevin says it to the Mountain.
+- Every "I'll just rest my eyes for five minutes" puts you to sleep for exactly five years. Grandma says it at dinner.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
@@ -217,3 +231,8 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - You Have to Hold the Door (town08, about 6 hours): 1,741 views, 1,225 reach, 32 likes, 0 comments, 0 shares, 1 save, 20.5 s average watch on a 38.3 s video. Most likes of any town video so far, in only 6 hours.
 - You Have to Say You Too (town07, about 24 hours): 1,994 views, 24 likes, 0 shares, 21.8 s average watch.
 - Hint, not a rule: everyday-habit premises (the little jog, "you too") keep winning likes. Shares and comments are still zero; town10 adds a clear either/or in the caption tied to a habit almost everybody has (waving back at a stranger).
+
+## Numbers (21 Dec, 1 pm New York)
+- You Have to Hang Out Sometime (town09, about 18 hours): 1,662 views, 1,229 reach, 20 likes, 0 comments, 1 share, 1 save, 21.7 s average watch on a 41.4 s video. First share on a town video in days.
+- You Have to Hold the Door (town08, about 24 hours): 1,751 views, 1,227 reach, 32 likes, 0 comments, 0 shares, 1 save, 20.4 s average watch.
+- Hint, not a rule: every-day habit premises hold at 1,600-2,000 views and 20-32 likes; watch time sits at 20-22 s. town11 keeps the habit angle (texting "5 min away" from the bath, waiting in the car so you're not early), opens on a towed house with furniture falling out, and puts a ticking ETA counter on screen from 5 s.
