@@ -12,17 +12,17 @@ Every number in this video was calculated for a 1,500 kg car with a frontal area
 
 CHAPTERS
 0:00 Cold open
-0:47 The rules
-1:22 100 to 400 km/h
-3:14 The sound barrier
-5:14 The heat barrier
-7:04 The driver
-8:14 Running out of planet
-9:32 Faster than anything we've built
-10:29 What one million km/h feels like
-11:48 Could anything really do this?
-12:34 Back on the ground
-15:01 What it teaches us
+0:45 The rules
+1:19 100 to 400 km/h
+3:09 The sound barrier
+5:05 The heat barrier
+6:51 The driver
+7:59 Running out of planet
+9:15 Faster than anything we've built
+10:10 What one million km/h feels like
+11:27 Could anything really do this?
+12:13 Back on the ground
+14:36 What it teaches us
 
 KEY NUMBERS
 • 1,000,000 km/h = 278 km per second = Mach 810 at sea level

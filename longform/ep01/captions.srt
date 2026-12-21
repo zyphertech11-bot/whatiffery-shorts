@@ -1,1147 +1,1147 @@
 1
-00:00:00,600 --> 00:00:04,873
+00:00:00,600 --> 00:00:04,768
 This is what happens when an ordinary family car drives at one
 
 2
-00:00:04,873 --> 00:00:06,804
+00:00:04,768 --> 00:00:06,650
 million kilometres per hour.
 
 3
-00:00:08,853 --> 00:00:09,531
+00:00:08,701 --> 00:00:09,346
 No bomb.
 
 4
-00:00:09,531 --> 00:00:10,462
+00:00:09,346 --> 00:00:10,233
 No warhead.
 
 5
-00:00:10,462 --> 00:00:11,393
+00:00:10,233 --> 00:00:11,120
 Just a car.
 
 6
-00:00:11,393 --> 00:00:15,964
+00:00:11,120 --> 00:00:15,474
 The same kind of car you drove to the shops last week.
 
 7
-00:00:17,614 --> 00:00:20,123
+00:00:17,125 --> 00:00:19,572
 It weighs about one and a half tonnes.
 
 8
-00:00:20,123 --> 00:00:23,093
+00:00:19,572 --> 00:00:22,470
 It has four seats, a radio, and a cup holder.
 
 9
-00:00:23,093 --> 00:00:26,658
+00:00:22,470 --> 00:00:25,947
 And in a few minutes, it will carry the same energy as
 
 10
-00:00:26,658 --> 00:00:28,902
+00:00:25,947 --> 00:00:28,137
 the bomb that destroyed Hiroshima.
 
 11
-00:00:30,553 --> 00:00:34,677
+00:00:29,786 --> 00:00:33,700
 To get there, it will have to break the sound barrier, survive
 
 12
-00:00:34,677 --> 00:00:39,867
+00:00:33,700 --> 00:00:38,623
 temperatures that melt steel, outrun the planet's gravity, and leave the solar
 
 13
-00:00:39,867 --> 00:00:40,798
+00:00:38,623 --> 00:00:39,506
 system behind.
 
 14
-00:00:40,798 --> 00:00:44,325
+00:00:39,506 --> 00:00:42,852
 Let's find out what happens at every step of the way.
 
 15
-00:00:50,524 --> 00:00:51,824
+00:00:49,051 --> 00:00:50,310
 First, the rules.
 
 16
-00:00:51,824 --> 00:00:56,868
+00:00:50,310 --> 00:00:55,194
 We're giving this car one piece of magic: an engine with unlimited
 
 17
-00:00:56,868 --> 00:00:59,619
+00:00:55,194 --> 00:00:57,859
 power, and fuel that weighs nothing.
 
 18
-00:00:59,619 --> 00:01:01,683
+00:00:57,859 --> 00:00:59,857
 Everything else stays real.
 
 19
-00:01:01,683 --> 00:01:02,370
+00:00:59,857 --> 00:01:00,523
 Real air.
 
 20
-00:01:02,370 --> 00:01:03,211
+00:01:00,523 --> 00:01:01,337
 Real tyres.
 
 21
-00:01:03,211 --> 00:01:04,205
+00:01:01,337 --> 00:01:02,299
 Real gravity.
 
 22
-00:01:04,205 --> 00:01:06,879
+00:01:02,299 --> 00:01:04,890
 A real person in the driver's seat.
 
 23
-00:01:08,530 --> 00:01:12,895
+00:01:06,540 --> 00:01:10,767
 The road is perfectly flat and perfectly straight, and it goes on
 
 24
-00:01:12,895 --> 00:01:13,432
+00:01:10,767 --> 00:01:11,287
 forever.
 
 25
-00:01:13,432 --> 00:01:16,656
+00:01:11,287 --> 00:01:14,409
 And the car will speed up a little at a time, so
 
 26
-00:01:16,656 --> 00:01:19,275
+00:01:14,409 --> 00:01:16,945
 we can watch exactly what breaks first.
 
 27
-00:01:19,275 --> 00:01:21,088
+00:01:16,945 --> 00:01:18,701
 Spoiler: almost everything.
 
 28
-00:01:25,489 --> 00:01:29,345
+00:01:23,102 --> 00:01:26,818
 At one hundred kilometres per hour, this is just a drive.
 
 29
-00:01:29,345 --> 00:01:31,307
+00:01:26,818 --> 00:01:28,709
 The engine is barely working.
 
 30
-00:01:31,307 --> 00:01:35,232
+00:01:28,709 --> 00:01:32,491
 Most of its effort goes into one thing you can't even see:
 
 31
-00:01:35,232 --> 00:01:37,058
+00:01:32,491 --> 00:01:34,251
 pushing air out of the way.
 
 32
-00:01:38,709 --> 00:01:40,319
+00:01:35,902 --> 00:01:37,482
 Air feels like nothing.
 
 33
-00:01:40,319 --> 00:01:45,362
+00:01:37,482 --> 00:01:42,431
 But a car moving at highway speed shoves about seventy-five kilograms of
 
 34
-00:01:45,362 --> 00:01:46,902
+00:01:42,431 --> 00:01:43,943
 it aside every second.
 
 35
-00:01:46,902 --> 00:01:49,844
+00:01:43,943 --> 00:01:46,830
 The weight of a grown adult, every second.
 
 36
-00:01:49,844 --> 00:01:52,015
+00:01:46,830 --> 00:01:48,961
 That resistance is called drag.
 
 37
-00:01:52,015 --> 00:01:56,147
+00:01:48,961 --> 00:01:53,016
 And drag has a nasty habit: double your speed, and the drag
 
 38
-00:01:56,147 --> 00:01:57,898
+00:01:53,016 --> 00:01:54,734
 gets four times stronger.
 
 39
-00:01:57,898 --> 00:02:01,260
+00:01:54,734 --> 00:01:58,034
 The power needed to beat it goes up eight times.
 
 40
-00:02:02,909 --> 00:02:07,712
+00:01:59,683 --> 00:02:04,319
 At one hundred kilometres per hour, about twelve horsepower is enough to
 
 41
-00:02:07,712 --> 00:02:08,779
+00:02:04,319 --> 00:02:05,349
 hold your speed.
 
 42
-00:02:08,779 --> 00:02:12,314
+00:02:05,349 --> 00:02:08,761
 At three hundred, it's over three hundred horsepower.
 
 43
-00:02:12,314 --> 00:02:16,716
+00:02:08,761 --> 00:02:13,009
 At four hundred, around seven hundred and fifty, just to fight the
 
 44
-00:02:16,716 --> 00:02:16,982
+00:02:13,009 --> 00:02:13,267
 air.
 
 45
-00:02:16,982 --> 00:02:20,917
+00:02:13,267 --> 00:02:17,065
 That's why the fastest cars on Earth top out a little under
 
 46
-00:02:20,917 --> 00:02:23,118
+00:02:17,065 --> 00:02:19,189
 five hundred kilometres per hour.
 
 47
-00:02:23,118 --> 00:02:27,587
+00:02:19,189 --> 00:02:23,503
 Not because engines can't spin faster, but because the air builds a
 
 48
-00:02:27,587 --> 00:02:27,920
+00:02:23,503 --> 00:02:23,824
 wall.
 
 49
-00:02:29,570 --> 00:02:31,272
+00:02:25,474 --> 00:02:27,123
 There's a second problem.
 
 50
-00:02:31,272 --> 00:02:35,016
+00:02:27,123 --> 00:02:30,748
 An ordinary car is shaped a bit like an aeroplane wing.
 
 51
-00:02:35,016 --> 00:02:38,147
+00:02:30,748 --> 00:02:33,781
 Air rushing over the curved roof creates lift.
 
 52
-00:02:38,147 --> 00:02:41,754
+00:02:33,781 --> 00:02:37,274
 Race cars fight this with wings that press them down.
 
 53
-00:02:41,754 --> 00:02:46,655
+00:02:37,274 --> 00:02:42,021
 Our car doesn't have any, so somewhere past three hundred kilometres per
 
 54
-00:02:46,655 --> 00:02:48,697
+00:02:42,021 --> 00:02:43,998
 hour, it starts to feel light.
 
 55
-00:02:48,697 --> 00:02:50,331
+00:02:43,998 --> 00:02:45,581
 The steering goes vague.
 
 56
-00:02:50,331 --> 00:02:52,100
+00:02:45,581 --> 00:02:47,295
 The tyres lose their grip.
 
 57
-00:02:53,751 --> 00:02:56,447
+00:02:48,944 --> 00:02:51,596
 And then there are the tyres themselves.
 
 58
-00:02:56,447 --> 00:03:01,369
+00:02:51,596 --> 00:02:56,435
 Most ordinary tyres are rated for well under three hundred kilometres per
 
 59
-00:03:01,369 --> 00:03:01,707
+00:02:56,435 --> 00:02:56,766
 hour.
 
 60
-00:03:01,707 --> 00:03:06,291
+00:02:56,766 --> 00:03:01,273
 Beyond that, the spinning rubber is pulled outward so hard it starts
 
 61
-00:03:06,291 --> 00:03:07,707
+00:03:01,273 --> 00:03:02,665
 to tear itself apart.
 
 62
-00:03:07,707 --> 00:03:11,685
+00:03:02,665 --> 00:03:06,576
 Our magic engine doesn't care, so let's keep the car on the
 
 63
-00:03:11,685 --> 00:03:12,967
+00:03:06,576 --> 00:03:07,836
 ground and push on.
 
 64
-00:03:17,366 --> 00:03:22,107
+00:03:12,235 --> 00:03:16,615
 At around twelve hundred kilometres per hour, something strange happens.
 
 65
-00:03:22,107 --> 00:03:24,610
+00:03:16,615 --> 00:03:18,926
 The car catches up with its own sound.
 
 66
-00:03:26,259 --> 00:03:30,118
+00:03:20,576 --> 00:03:24,315
 Sound is just a wave of pressure moving through the air at
 
 67
-00:03:30,118 --> 00:03:33,310
+00:03:24,315 --> 00:03:27,409
 about three hundred and forty metres per second.
 
 68
-00:03:33,310 --> 00:03:37,302
+00:03:27,409 --> 00:03:31,276
 As the car gets faster, it starts catching the waves it just
 
 69
-00:03:37,302 --> 00:03:37,634
+00:03:31,276 --> 00:03:31,598
 made.
 
 70
-00:03:37,634 --> 00:03:41,891
+00:03:31,598 --> 00:03:35,723
 They pile up in front of it, squeezed together, until they merge
 
 71
-00:03:41,891 --> 00:03:43,953
+00:03:35,723 --> 00:03:37,721
 into a single wall of pressure.
 
 72
-00:03:45,604 --> 00:03:47,368
+00:03:39,372 --> 00:03:41,087
 That wall is a shock wave.
 
 73
-00:03:47,368 --> 00:03:51,577
+00:03:41,087 --> 00:03:45,179
 When the car pushes through it, the air around it can suddenly
 
 74
-00:03:51,577 --> 00:03:56,126
+00:03:45,179 --> 00:03:49,601
 cool enough for water vapour to condense into a ghostly white cone.
 
 75
-00:03:56,126 --> 00:03:59,791
+00:03:49,601 --> 00:03:53,165
 Behind the car, the shock spreads out in a cone of its
 
 76
-00:03:59,791 --> 00:04:03,525
+00:03:53,165 --> 00:03:56,795
 own, and everyone it passes hears it as a single crack.
 
 77
-00:04:03,525 --> 00:04:04,408
+00:03:56,795 --> 00:03:57,652
 A sonic boom.
 
 78
-00:04:07,457 --> 00:04:10,384
+00:04:00,703 --> 00:04:03,489
 Only one car has ever done this for real.
 
 79
-00:04:10,384 --> 00:04:14,810
+00:04:03,489 --> 00:04:07,703
 In 1997, a jet-powered car set the land speed record at twelve
 
 80
-00:04:14,810 --> 00:04:20,164
+00:04:07,703 --> 00:04:12,800
 hundred and twenty-eight kilometres per hour, just over the speed of sound.
 
 81
-00:04:20,164 --> 00:04:24,162
+00:04:12,800 --> 00:04:16,606
 It was ten tonnes of engine with solid aluminium wheels.
 
 82
-00:04:24,162 --> 00:04:29,087
+00:04:16,606 --> 00:04:21,296
 Our little hatchback, with its rubber tyres and its cup holder, would
 
 83
-00:04:29,087 --> 00:04:33,584
+00:04:21,296 --> 00:04:25,577
 already have shed its mirrors, its wipers and most of its trim.
 
 84
-00:04:35,235 --> 00:04:39,294
+00:04:27,228 --> 00:04:31,176
 Near the sound barrier, drag doesn't just grow, it spikes.
 
 85
-00:04:39,294 --> 00:04:43,842
+00:04:31,176 --> 00:04:35,601
 The engine now needs tens of thousands of horsepower just to keep
 
 86
-00:04:43,842 --> 00:04:44,262
+00:04:35,601 --> 00:04:36,009
 going.
 
 87
-00:04:44,262 --> 00:04:46,852
+00:04:36,009 --> 00:04:38,528
 The air isn't just resisting anymore.
 
 88
-00:04:46,852 --> 00:04:47,901
+00:04:38,528 --> 00:04:39,550
 It's attacking.
 
 89
-00:04:49,552 --> 00:04:53,319
+00:04:41,199 --> 00:04:44,796
 And spare a thought for anyone living along the road.
 
 90
-00:04:53,319 --> 00:04:57,157
+00:04:44,796 --> 00:04:48,461
 A sonic boom from a car hugging the ground, just a few
 
 91
-00:04:57,157 --> 00:05:01,563
+00:04:48,461 --> 00:04:52,668
 metres away, is nothing like the distant thump of a jet flying
 
 92
-00:05:01,563 --> 00:05:02,558
+00:04:52,668 --> 00:04:53,618
 high overhead.
 
 93
-00:05:02,558 --> 00:05:07,392
+00:04:53,618 --> 00:04:58,233
 The pressure jump would shatter windows, set off every car alarm for
 
 94
-00:05:07,392 --> 00:05:11,727
+00:04:58,233 --> 00:05:02,372
 miles, and knock dust off every roof in a long straight line,
 
 95
-00:05:11,727 --> 00:05:13,789
+00:05:02,372 --> 00:05:04,341
 exactly where the car passed.
 
 96
-00:05:18,189 --> 00:05:21,386
+00:05:08,740 --> 00:05:11,900
 Keep accelerating, and a new enemy appears: heat.
 
 97
-00:05:21,386 --> 00:05:24,844
+00:05:11,900 --> 00:05:15,317
 When a car slams into air this fast, the air in front
 
 98
-00:05:24,844 --> 00:05:26,867
+00:05:15,317 --> 00:05:17,316
 of it can't get out of the way.
 
 99
-00:05:26,867 --> 00:05:29,738
+00:05:17,316 --> 00:05:20,153
 It gets squashed, and squashed air gets hot.
 
 100
-00:05:31,389 --> 00:05:35,134
+00:05:21,803 --> 00:05:25,488
 At the speed of sound, the very front of the car reaches
 
 101
-00:05:35,134 --> 00:05:36,940
+00:05:25,488 --> 00:05:27,264
 about seventy-five degrees.
 
 102
-00:05:36,940 --> 00:05:41,020
+00:05:27,264 --> 00:05:31,277
 At three times the speed of sound, over five hundred degrees.
 
 103
-00:05:41,020 --> 00:05:45,502
+00:05:31,277 --> 00:05:35,685
 That's why the fastest spy planes ever built were made of titanium,
 
 104
-00:05:45,502 --> 00:05:49,582
+00:05:35,685 --> 00:05:39,698
 and why their fuel tanks leaked on the ground until the metal
 
 105
-00:05:49,582 --> 00:05:51,790
+00:05:39,698 --> 00:05:41,869
 heated up and expanded in flight.
 
 106
-00:05:53,439 --> 00:05:58,337
+00:05:43,519 --> 00:05:48,179
 At five times the speed of sound, around six thousand kilometres per
 
 107
-00:05:58,337 --> 00:06:02,515
+00:05:48,179 --> 00:05:52,153
 hour, the nose of our car passes thirteen hundred degrees.
 
 108
-00:06:02,515 --> 00:06:06,692
+00:05:52,153 --> 00:05:56,128
 Aluminium melted long ago, at about six hundred and sixty.
 
 109
-00:06:06,692 --> 00:06:09,573
+00:05:56,128 --> 00:05:58,870
 Steel is glowing and starting to soften.
 
 110
-00:06:09,573 --> 00:06:12,310
+00:05:58,870 --> 00:06:01,474
 The windscreen turns soft like toffee.
 
 111
-00:06:12,310 --> 00:06:16,344
+00:06:01,474 --> 00:06:05,312
 If our car were real, this is where the story would end:
 
 112
-00:06:16,344 --> 00:06:21,241
+00:06:05,312 --> 00:06:09,972
 in a long, bright streak across the desert, like a meteor travelling
 
 113
-00:06:21,241 --> 00:06:21,890
+00:06:09,972 --> 00:06:10,588
 sideways.
 
 114
-00:06:24,839 --> 00:06:29,121
+00:06:13,538 --> 00:06:17,673
 But we promised magic, so let's give the car one more gift:
 
 115
-00:06:29,121 --> 00:06:34,129
+00:06:17,673 --> 00:06:22,508
 an indestructible heat shield, like the ones on returning spacecraft.
 
 116
-00:06:34,129 --> 00:06:38,193
+00:06:22,508 --> 00:06:26,432
 Now the only thing that can still go wrong is the person
 
 117
-00:06:38,193 --> 00:06:38,700
+00:06:26,432 --> 00:06:26,923
 inside.
 
 118
-00:06:40,350 --> 00:06:43,821
+00:06:28,572 --> 00:06:31,918
 Even with a shield, the car is now wrapped in a thin
 
 119
-00:06:43,821 --> 00:06:45,156
+00:06:31,918 --> 00:06:33,205
 skin of glowing gas.
 
 120
-00:06:45,156 --> 00:06:47,892
+00:06:33,205 --> 00:06:35,843
 Returning spacecraft know this skin well.
 
 121
-00:06:47,892 --> 00:06:52,564
+00:06:35,843 --> 00:06:40,346
 It's so electrically charged that radio waves can't get through it, so
 
 122
-00:06:52,564 --> 00:06:56,302
+00:06:40,346 --> 00:06:43,949
 for a few minutes every capsule coming home goes silent.
 
 123
-00:06:56,302 --> 00:07:00,373
+00:06:43,949 --> 00:06:47,874
 Our driver has just lost the radio, and the phone signal, and
 
 124
-00:07:00,373 --> 00:07:01,107
+00:06:47,874 --> 00:06:48,581
 the satnav.
 
 125
-00:07:01,107 --> 00:07:03,310
+00:06:48,581 --> 00:06:50,704
 Not that they'll need directions.
 
 126
-00:07:07,709 --> 00:07:09,431
+00:06:55,105 --> 00:06:56,768
 Speed itself doesn't hurt.
 
 127
-00:07:09,431 --> 00:07:13,934
+00:06:56,768 --> 00:07:01,117
 Right now, you're moving around the Sun at over one hundred thousand
 
 128
-00:07:13,934 --> 00:07:17,046
+00:07:01,117 --> 00:07:04,123
 kilometres per hour and you can't feel a thing.
 
 129
-00:07:17,046 --> 00:07:18,966
+00:07:04,123 --> 00:07:05,978
 What hurts is changing speed.
 
 130
-00:07:18,966 --> 00:07:19,827
+00:07:05,978 --> 00:07:06,810
 Acceleration.
 
 131
-00:07:21,476 --> 00:07:22,785
+00:07:08,459 --> 00:07:09,714
 We measure it in G.
 
 132
-00:07:22,785 --> 00:07:26,092
+00:07:09,714 --> 00:07:12,883
 One G is the pull of gravity you feel right now.
 
 133
-00:07:26,092 --> 00:07:29,054
+00:07:12,883 --> 00:07:15,722
 A big roller coaster gives you about three.
 
 134
-00:07:29,054 --> 00:07:33,670
+00:07:15,722 --> 00:07:20,145
 Fighter pilots in special suits can handle nine, for a few seconds.
 
 135
-00:07:33,670 --> 00:07:38,010
+00:07:20,145 --> 00:07:24,305
 Much more than that, for long enough, and blood drains from the
 
 136
-00:07:38,010 --> 00:07:40,766
+00:07:24,305 --> 00:07:26,946
 brain and the body simply stops working.
 
 137
-00:07:42,415 --> 00:07:46,623
+00:07:28,596 --> 00:07:32,629
 So how fast can our driver reach a million kilometres per hour?
 
 138
-00:07:46,623 --> 00:07:50,162
+00:07:32,629 --> 00:07:36,022
 If we did it in ten seconds, they would feel over two
 
 139
-00:07:50,162 --> 00:07:54,903
+00:07:36,022 --> 00:07:40,568
 thousand eight hundred G, and they'd be flattened against the seat long
 
 140
-00:07:54,903 --> 00:07:57,107
+00:07:40,568 --> 00:07:42,681
 before the first second was over.
 
 141
-00:07:57,107 --> 00:08:00,846
+00:07:42,681 --> 00:07:46,266
 To keep them comfortable at one G, the car would have to
 
 142
-00:08:00,846 --> 00:08:03,117
+00:07:46,266 --> 00:07:48,443
 accelerate for nearly eight hours.
 
 143
-00:08:03,117 --> 00:08:07,324
+00:07:48,443 --> 00:07:52,476
 And in that time it would cover almost four million kilometres.
 
 144
-00:08:07,324 --> 00:08:09,661
+00:07:52,476 --> 00:07:54,717
 Ten times the distance to the Moon.
 
 145
-00:08:09,661 --> 00:08:11,397
+00:07:54,717 --> 00:07:56,382
 So our road has a problem.
 
 146
-00:08:11,397 --> 00:08:13,201
+00:07:56,382 --> 00:07:58,110
 The Earth isn't big enough.
 
 147
-00:08:17,600 --> 00:08:19,873
+00:08:02,511 --> 00:08:04,693
 The Earth looks flat, but it isn't.
 
 148
-00:08:19,873 --> 00:08:24,418
+00:08:04,693 --> 00:08:09,057
 Over one kilometre, the ground curves down by about eight centimetres.
 
 149
-00:08:24,418 --> 00:08:26,820
+00:08:09,057 --> 00:08:11,363
 At normal speeds that doesn't matter.
 
 150
-00:08:26,820 --> 00:08:30,262
+00:08:11,363 --> 00:08:14,668
 Gravity simply pulls the car back down onto the road.
 
 151
-00:08:31,911 --> 00:08:36,497
+00:08:16,317 --> 00:08:20,765
 But as the car goes faster, the ground starts curving away beneath
 
 152
-00:08:36,497 --> 00:08:39,276
+00:08:20,765 --> 00:08:23,460
 it before gravity can pull it back down.
 
 153
-00:08:39,276 --> 00:08:44,696
+00:08:23,460 --> 00:08:28,715
 At about twenty-eight thousand kilometres per hour, the car is falling towards
 
 154
-00:08:44,696 --> 00:08:48,239
+00:08:28,715 --> 00:08:32,152
 the Earth exactly as fast as the Earth curves away.
 
 155
-00:08:48,239 --> 00:08:49,281
+00:08:32,152 --> 00:08:33,162
 It never lands.
 
 156
-00:08:49,281 --> 00:08:50,323
+00:08:33,162 --> 00:08:34,173
 It is in orbit.
 
 157
-00:08:50,323 --> 00:08:53,519
+00:08:34,173 --> 00:08:37,273
 That is all an orbit is: falling, and missing.
 
 158
-00:08:55,169 --> 00:08:58,602
+00:08:38,923 --> 00:08:42,219
 At this speed our car would go all the way around the
 
 159
-00:08:58,602 --> 00:09:03,589
+00:08:42,219 --> 00:08:47,009
 planet in about eighty-five minutes, a little quicker than the space station.
 
 160
-00:09:03,589 --> 00:09:07,798
+00:08:47,009 --> 00:08:51,052
 Without our magic heat shield, the air at ground level would turn
 
 161
-00:09:07,798 --> 00:09:09,029
+00:08:51,052 --> 00:08:52,234
 it into a fireball.
 
 162
-00:09:09,029 --> 00:09:13,497
+00:08:52,234 --> 00:08:56,526
 Real spacecraft only survive this speed because they do it high above
 
 163
-00:09:13,497 --> 00:09:14,015
+00:08:56,526 --> 00:08:57,023
 the air.
 
 164
-00:09:15,666 --> 00:09:20,516
+00:08:58,674 --> 00:09:03,340
 Push to forty thousand kilometres per hour, and the car reaches escape
 
 165
-00:09:20,516 --> 00:09:21,140
+00:09:03,340 --> 00:09:03,940
 velocity.
 
 166
-00:09:21,140 --> 00:09:24,674
+00:09:03,940 --> 00:09:07,339
 Now gravity can't bend its path back around at all.
 
 167
-00:09:24,674 --> 00:09:28,901
+00:09:07,339 --> 00:09:11,405
 The car leaves the road, leaves the sky, and leaves the Earth
 
 168
-00:09:28,901 --> 00:09:30,009
+00:09:11,405 --> 00:09:12,471
 behind for good.
 
 169
-00:09:35,809 --> 00:09:39,566
+00:09:18,272 --> 00:09:21,972
 Our car is now a spacecraft, and it's about to race the
 
 170
-00:09:39,566 --> 00:09:42,367
+00:09:21,972 --> 00:09:24,730
 fastest machines humanity has ever built.
 
 171
-00:09:42,367 --> 00:09:46,329
+00:09:24,730 --> 00:09:28,632
 The record belongs to a solar probe that dives so close to
 
 172
-00:09:46,329 --> 00:09:50,086
+00:09:28,632 --> 00:09:32,332
 the Sun that the Sun's gravity whips it up to more than
 
 173
-00:09:50,086 --> 00:09:53,638
+00:09:32,332 --> 00:09:35,831
 six hundred and ninety thousand kilometres per hour.
 
 174
-00:09:55,288 --> 00:09:59,841
+00:09:37,480 --> 00:09:42,014
 A rifle bullet flies at about three and a half thousand kilometres
 
 175
-00:09:59,841 --> 00:10:00,462
+00:09:42,014 --> 00:09:42,632
 per hour.
 
 176
-00:10:00,462 --> 00:10:02,600
+00:09:42,632 --> 00:09:44,761
 Orbit is twenty-eight thousand.
 
 177
-00:10:02,600 --> 00:10:04,946
+00:09:44,761 --> 00:09:47,097
 Escape velocity is forty thousand.
 
 178
-00:10:04,946 --> 00:10:08,740
+00:09:47,097 --> 00:09:50,874
 The solar probe is six hundred and ninety-two thousand.
 
 179
-00:10:08,740 --> 00:10:11,568
+00:09:50,874 --> 00:09:53,691
 And our car is about to pass one million.
 
 180
-00:10:13,219 --> 00:10:15,384
+00:09:55,341 --> 00:09:57,446
 One million kilometres per hour.
 
 181
-00:10:15,384 --> 00:10:19,513
+00:09:57,446 --> 00:10:01,458
 Two hundred and seventy-eight kilometres every single second.
 
 182
-00:10:19,513 --> 00:10:23,642
+00:10:01,458 --> 00:10:05,471
 Fast enough to leave not just the Earth, but the entire solar
 
 183
-00:10:23,642 --> 00:10:24,116
+00:10:05,471 --> 00:10:05,932
 system.
 
 184
-00:10:24,116 --> 00:10:27,026
+00:10:05,932 --> 00:10:08,761
 The Sun's gravity could never pull it back.
 
 185
-00:10:32,226 --> 00:10:36,193
+00:10:13,961 --> 00:10:17,756
 At this speed you could cross the entire Earth, from one side
 
 186
-00:10:36,193 --> 00:10:38,469
+00:10:17,756 --> 00:10:19,934
 to the other, in forty-six seconds.
 
 187
-00:10:38,469 --> 00:10:41,396
+00:10:19,934 --> 00:10:22,734
 London to New York would take twenty seconds.
 
 188
-00:10:41,396 --> 00:10:45,493
+00:10:22,734 --> 00:10:26,654
 A lap of the whole planet, two minutes and twenty-four seconds.
 
 189
-00:10:47,743 --> 00:10:52,501
+00:10:28,904 --> 00:10:33,737
 The Moon, which took the Apollo astronauts three days to reach, would
 
 190
-00:10:52,501 --> 00:10:54,501
+00:10:33,737 --> 00:10:35,769
 be twenty-three minutes away.
 
 191
-00:10:54,501 --> 00:10:57,605
+00:10:35,769 --> 00:10:38,921
 Mars, at its closest, a little over two days.
 
 192
-00:10:57,605 --> 00:10:58,846
+00:10:38,921 --> 00:10:40,182
 The Sun, six days.
 
 193
-00:11:00,496 --> 00:11:04,235
+00:10:41,831 --> 00:10:45,403
 And something even stranger is happening inside the car.
 
 194
-00:11:04,235 --> 00:11:08,375
+00:10:45,403 --> 00:10:49,357
 Einstein showed that time runs slower for anything that moves.
 
 195
-00:11:08,375 --> 00:11:12,648
+00:10:49,357 --> 00:10:53,439
 At one million kilometres per hour, the effect is tiny but real.
 
 196
-00:11:12,648 --> 00:11:16,720
+00:10:53,439 --> 00:10:57,330
 After an hour of driving, the clock on the dashboard would be
 
 197
-00:11:16,720 --> 00:11:20,793
+00:10:57,330 --> 00:11:01,220
 one and a half thousandths of a second behind the clocks back
 
 198
-00:11:20,793 --> 00:11:21,127
+00:11:01,220 --> 00:11:01,539
 home.
 
 199
-00:11:21,127 --> 00:11:24,932
+00:11:01,539 --> 00:11:05,174
 The driver has, very slightly, travelled into the future.
 
 200
-00:11:26,582 --> 00:11:27,810
+00:11:06,825 --> 00:11:07,993
 But space is big.
 
 201
-00:11:27,810 --> 00:11:28,604
+00:11:07,993 --> 00:11:08,749
 Really big.
 
 202
-00:11:28,604 --> 00:11:33,948
+00:11:08,749 --> 00:11:13,837
 Even at a million kilometres per hour, the nearest star, Proxima Centauri,
 
 203
-00:11:33,948 --> 00:11:37,703
+00:11:13,837 --> 00:11:17,412
 is four thousand five hundred and eighty years away.
 
 204
-00:11:37,703 --> 00:11:42,108
+00:11:17,412 --> 00:11:21,605
 If the car had left when the first pyramids were being built,
 
 205
-00:11:42,108 --> 00:11:44,636
+00:11:21,605 --> 00:11:24,011
 it would only just be arriving now.
 
 206
-00:11:51,336 --> 00:11:54,149
+00:11:30,711 --> 00:11:33,391
 So is any of this possible on the ground?
 
 207
-00:11:54,149 --> 00:11:58,473
+00:11:33,391 --> 00:11:37,508
 The fastest thing ever to travel on Earth's surface isn't a car
 
 208
-00:11:58,473 --> 00:11:58,953
+00:11:37,508 --> 00:11:37,966
 at all.
 
 209
-00:11:58,953 --> 00:12:03,002
+00:11:37,966 --> 00:11:41,822
 It's a rocket sled, riding on steel rails in the New Mexico
 
 210
-00:12:03,002 --> 00:12:03,483
+00:11:41,822 --> 00:11:42,279
 desert.
 
 211
-00:12:03,483 --> 00:12:08,424
+00:11:42,279 --> 00:11:46,985
 In 2003 it reached about ten thousand three hundred kilometres per hour.
 
 212
-00:12:08,424 --> 00:12:11,307
+00:11:46,985 --> 00:11:49,730
 Eight and a half times the speed of sound.
 
 213
-00:12:12,956 --> 00:12:14,386
+00:11:51,379 --> 00:11:52,790
 It carried no driver.
 
 214
-00:12:14,386 --> 00:12:18,948
+00:11:52,790 --> 00:11:57,289
 Its rails were lined with helium-filled covers to thin out the air.
 
 215
-00:12:18,948 --> 00:12:22,625
+00:11:57,289 --> 00:12:00,915
 And it only kept that speed for a fraction of a second
 
 216
-00:12:22,625 --> 00:12:24,259
+00:12:00,915 --> 00:12:02,527
 before the run was over.
 
 217
-00:12:24,259 --> 00:12:28,548
+00:12:02,527 --> 00:12:06,758
 That is the real-world limit of going fast on the ground: about
 
 218
-00:12:28,548 --> 00:12:30,318
+00:12:06,758 --> 00:12:08,504
 one percent of our target.
 
 219
-00:12:30,318 --> 00:12:33,791
+00:12:08,504 --> 00:12:11,929
 The other ninety-nine percent only exists in space.
 
 220
-00:12:38,191 --> 00:12:39,672
+00:12:16,328 --> 00:12:17,749
 So far we've cheated.
 
 221
-00:12:39,672 --> 00:12:43,411
+00:12:17,749 --> 00:12:21,334
 We let the car reach this speed slowly, out in space.
 
 222
-00:12:43,411 --> 00:12:45,738
+00:12:21,334 --> 00:12:23,566
 But the question was about a car.
 
 223
-00:12:45,738 --> 00:12:46,444
+00:12:23,566 --> 00:12:24,242
 On a road.
 
 224
-00:12:46,444 --> 00:12:50,606
+00:12:24,242 --> 00:12:28,233
 So let's do the one thing physics really doesn't want us to
 
 225
-00:12:50,606 --> 00:12:50,817
+00:12:28,233 --> 00:12:28,436
 do.
 
 226
-00:12:50,817 --> 00:12:55,403
+00:12:28,436 --> 00:12:32,832
 Let's put that same car, at one million kilometres per hour, back
 
 227
-00:12:55,403 --> 00:12:57,731
+00:12:32,832 --> 00:12:35,065
 down here, in the air we breathe.
 
 228
-00:12:59,380 --> 00:13:01,413
+00:12:36,715 --> 00:12:38,716
 We'll need to slow time down.
 
 229
-00:13:01,413 --> 00:13:01,833
+00:12:38,716 --> 00:12:39,131
 A lot.
 
 230
-00:13:01,833 --> 00:13:06,108
+00:12:39,131 --> 00:12:43,341
 At this speed, the car crosses the length of a football field
 
 231
-00:13:06,108 --> 00:13:08,842
+00:12:43,341 --> 00:12:46,034
 in a third of a thousandth of a second.
 
 232
-00:13:10,491 --> 00:13:14,775
+00:12:47,683 --> 00:12:51,928
 In that instant, the car hits seven hundred and fifty tonnes of
 
 233
-00:13:14,775 --> 00:13:15,931
+00:12:51,928 --> 00:12:53,073
 air every second.
 
 234
-00:13:15,931 --> 00:13:18,242
+00:12:53,073 --> 00:12:55,364
 Five hundred times its own weight.
 
 235
-00:13:18,242 --> 00:13:20,486
+00:12:55,364 --> 00:12:57,587
 The air can't move aside in time.
 
 236
-00:13:20,486 --> 00:13:25,109
+00:12:57,587 --> 00:13:02,168
 It's squeezed so hard that its molecules are torn apart into glowing
 
 237
-00:13:25,109 --> 00:13:28,304
+00:13:02,168 --> 00:13:05,335
 plasma, far hotter than the surface of the Sun.
 
 238
-00:13:29,955 --> 00:13:34,017
+00:13:06,985 --> 00:13:10,904
 The force of that air is over a hundred billion newtons.
 
 239
-00:13:34,017 --> 00:13:36,918
+00:13:10,904 --> 00:13:13,704
 Seven million times the pull of gravity.
 
 240
-00:13:36,918 --> 00:13:41,126
+00:13:13,704 --> 00:13:17,764
 No metal, no heat shield, nothing we know how to build can
 
 241
-00:13:41,126 --> 00:13:42,069
+00:13:17,764 --> 00:13:18,674
 survive that.
 
 242
-00:13:42,069 --> 00:13:45,986
+00:13:18,674 --> 00:13:22,454
 In about two thousandths of a second, the car is gone.
 
 243
-00:13:45,986 --> 00:13:46,856
+00:13:22,454 --> 00:13:23,294
 Not crushed.
 
 244
-00:13:46,856 --> 00:13:47,582
+00:13:23,294 --> 00:13:23,994
 Vaporised.
 
 245
-00:13:50,032 --> 00:13:54,945
+00:13:26,443 --> 00:13:31,329
 And all of its energy, fifty-eight trillion joules, is dumped into the
 
 246
-00:13:54,945 --> 00:13:55,787
+00:13:31,329 --> 00:13:32,166
 air at once.
 
 247
-00:13:55,787 --> 00:13:58,454
+00:13:32,166 --> 00:13:34,818
 That's about fourteen kilotons of TNT.
 
 248
-00:13:58,454 --> 00:14:01,472
+00:13:34,818 --> 00:13:37,819
 Close to the bomb that destroyed Hiroshima.
 
 249
-00:14:01,472 --> 00:14:02,665
+00:13:37,819 --> 00:13:39,005
 A blinding flash.
 
 250
-00:14:02,665 --> 00:14:08,561
+00:13:39,005 --> 00:13:44,867
 A shock wave racing outward faster than sound, flattening everything for kilometres.
 
 251
-00:14:08,561 --> 00:14:12,491
+00:13:44,867 --> 00:13:48,775
 A rising column of fire and dust that could be seen from
 
 252
-00:14:12,491 --> 00:14:14,035
+00:13:48,775 --> 00:13:50,311
 far across the desert.
 
 253
-00:14:19,485 --> 00:14:23,856
+00:13:55,760 --> 00:13:59,964
 If you were watching from ten kilometres away, the first thing you'd
 
 254
-00:14:23,856 --> 00:14:25,270
+00:13:59,964 --> 00:14:01,324
 notice is the silence.
 
 255
-00:14:25,270 --> 00:14:29,512
+00:14:01,324 --> 00:14:05,404
 The flash reaches you instantly, but the sound needs half a minute
 
 256
-00:14:29,512 --> 00:14:30,797
+00:14:05,404 --> 00:14:06,640
 to cross the desert.
 
 257
-00:14:30,797 --> 00:14:33,690
+00:14:06,640 --> 00:14:09,422
 You'd have time to wonder what just happened.
 
 258
-00:14:33,690 --> 00:14:37,289
+00:14:09,422 --> 00:14:12,884
 And then the shock wave would arrive, a wall of wind and
 
 259
-00:14:37,289 --> 00:14:40,631
+00:14:12,884 --> 00:14:16,098
 dust, and a bang loud enough to be heard in the next
 
 260
-00:14:40,631 --> 00:14:40,953
+00:14:16,098 --> 00:14:16,408
 town.
 
 261
-00:14:42,602 --> 00:14:46,314
+00:14:18,057 --> 00:14:21,678
 To give one car this much energy, you'd need to run a
 
 262
-00:14:46,314 --> 00:14:50,026
+00:14:21,678 --> 00:14:25,299
 large nuclear power plant flat out for sixteen hours.
 
 263
-00:14:50,026 --> 00:14:54,228
+00:14:25,299 --> 00:14:29,398
 Or burn about one point seven million litres of petrol, in a
 
 264
-00:14:54,228 --> 00:14:55,279
+00:14:29,398 --> 00:14:30,422
 perfect engine.
 
 265
-00:14:55,279 --> 00:14:59,551
+00:14:30,422 --> 00:14:34,589
 All of it, packed into a hatchback, and released in the blink
 
 266
-00:14:59,551 --> 00:15:00,251
+00:14:34,589 --> 00:14:35,272
 of an eye.
 
 267
-00:15:04,652 --> 00:15:07,374
+00:14:39,673 --> 00:14:42,261
 So what did our impossible car teach us?
 
 268
-00:15:07,374 --> 00:15:09,416
+00:14:42,261 --> 00:14:44,202
 That speed itself is harmless.
 
 269
-00:15:09,416 --> 00:15:13,772
+00:14:44,202 --> 00:14:48,343
 We are all moving at over a hundred thousand kilometres per hour
 
 270
-00:15:13,772 --> 00:15:15,474
+00:14:48,343 --> 00:14:49,960
 around the Sun right now.
 
 271
-00:15:15,474 --> 00:15:19,966
+00:14:49,960 --> 00:14:54,231
 What makes speed dangerous is everything else: the air in the way,
 
 272
-00:15:19,966 --> 00:15:24,050
+00:14:54,231 --> 00:14:58,113
 the heat that air creates, the forces it takes to get there,
 
 273
-00:15:24,050 --> 00:15:25,820
+00:14:58,113 --> 00:14:59,796
 and the energy it carries.
 
 274
-00:15:27,470 --> 00:15:30,160
+00:15:01,446 --> 00:15:04,074
 Energy grows with the square of speed.
 
 275
-00:15:30,160 --> 00:15:33,134
+00:15:04,074 --> 00:15:06,980
 Twice as fast means four times the energy.
 
 276
-00:15:33,134 --> 00:15:35,967
+00:15:06,980 --> 00:15:09,747
 Ten times as fast means a hundred times.
 
 277
-00:15:35,967 --> 00:15:39,507
+00:15:09,747 --> 00:15:13,207
 That one simple rule is why a meteor the size of a
 
 278
-00:15:39,507 --> 00:15:44,252
+00:15:13,207 --> 00:15:17,842
 car can flatten a forest, why spacecraft need heat shields, and why
 
 279
-00:15:44,252 --> 00:15:48,996
+00:15:17,842 --> 00:15:22,477
 the fastest thing on four wheels will probably always be stuck just
 
 280
-00:15:48,996 --> 00:15:50,696
+00:15:22,477 --> 00:15:24,137
 past the speed of sound.
 
 281
-00:15:52,346 --> 00:15:55,973
+00:15:25,788 --> 00:15:29,322
 And yet, somewhere out there, a probe the size of a car
 
 282
-00:15:55,973 --> 00:16:00,789
+00:15:29,322 --> 00:15:34,013
 is falling around the Sun at nearly seven hundred thousand kilometres per
 
 283
-00:16:00,789 --> 00:16:01,844
+00:15:34,013 --> 00:15:35,041
 hour, right now.
 
 284
-00:16:01,844 --> 00:16:04,878
+00:15:35,041 --> 00:15:37,996
 We just had to stop trying to do it on a road.
 
 285
-00:16:06,528 --> 00:16:08,318
+00:15:39,647 --> 00:15:41,327
 So here's my question for you.
 
 286
-00:16:08,318 --> 00:16:10,645
+00:15:41,327 --> 00:15:43,512
 What should we push to its limits next?
 
 287
-00:16:10,645 --> 00:16:13,628
+00:15:43,512 --> 00:15:46,313
 Tell me in the comments, and I'll run the numbers.
