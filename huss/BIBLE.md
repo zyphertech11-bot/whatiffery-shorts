@@ -76,7 +76,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town08 | You must hold the door for anyone you can see; Kevin's bus leaves in 30 s and Grandma is 2 miles away | Posted 20 Dec, 12:54 pm NY |
 | town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Posted 20 Dec, 6:53 pm NY |
 | town10 | Wave back at someone who wasn't waving at you and you have to move in with them; Kevin is homeless since town09 and WANTS to | Posted 21 Dec, 12:53 pm NY |
-| town11 | Say "I'm five minutes away" and you must arrive in EXACTLY five minutes (early is also illegal) or the duck tows your house; Kevin says it to Grandma from the bath | Ready, goes out 21 Dec, 7 pm NY run |
+| town11 | Say "I'm five minutes away" and you must arrive in EXACTLY five minutes (early is also illegal) or the duck tows your house; Kevin says it to Grandma from the bath | Posted 21 Dec, 6:54 pm NY |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
