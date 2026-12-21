@@ -1,3 +1,5 @@
 node_modules/
 huss/episodes/*/build/
 __pycache__/
+longform/*/build/
+longform/engine/node_modules

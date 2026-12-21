@@ -1,0 +1,162 @@
+# What If a Car Went 1,000,000 km/h?
+# Format: "@ shot_id | scene | visual note" starts a shot; the lines below it are the narration for that shot.
+# "# CHAPTER: title" starts a chapter (shown on screen and used for YouTube chapters).
+
+# CHAPTER: Cold open
+@ open1 | flash | A white flash fills the sky over a salt flat. A dome of fire rises. A counter reads 13.8 KILOTONS.
+This is what happens when an ordinary family car drives at one million kilometres per hour.
+
+@ open2 | salt_dawn | Dawn. The same salt flat, perfectly still. A plain red hatchback sits on the start line.
+No bomb. No warhead. Just a car. The same kind of car you drove to the shops last week.
+
+@ open3 | salt_orbit | Slow orbit around the car. Light glints off the paint.
+It weighs about one and a half tonnes. It has four seats, a radio, and a cup holder. And in a few minutes, it will carry the same energy as the bomb that destroyed Hiroshima.
+
+@ open4 | title | Title card over the car: WHAT IF A CAR WENT 1,000,000 KM/H?
+To get there, it will have to break the sound barrier, survive temperatures that melt steel, outrun the planet's gravity, and leave the solar system behind. Let's find out what happens at every step of the way.
+
+# CHAPTER: The rules
+@ rules1 | salt_side | Side view, the car on the endless white plain. Labels appear: 1,500 KG, 4.5 M, ORDINARY TYRES.
+First, the rules. We're giving this car one piece of magic: an engine with unlimited power, and fuel that weighs nothing. Everything else stays real. Real air. Real tyres. Real gravity. A real person in the driver's seat.
+
+@ rules2 | salt_aerial | Aerial shot: the salt flat stretches to the horizon, a single straight line drawn across it.
+The road is perfectly flat and perfectly straight, and it goes on forever. And the car will speed up a little at a time, so we can watch exactly what breaks first. Spoiler: almost everything.
+
+# CHAPTER: 100 to 400 km/h
+@ s100 | salt_track | Tracking shot beside the car. Speedometer HUD: 100 KM/H.
+At one hundred kilometres per hour, this is just a drive. The engine is barely working. Most of its effort goes into one thing you can't even see: pushing air out of the way.
+
+@ drag1 | airflow | Air streamlines flow over the car, coloured by speed. A label: DRAG.
+Air feels like nothing. But a car moving at highway speed shoves about seventy-five kilograms of it aside every second. The weight of a grown adult, every second. That resistance is called drag. And drag has a nasty habit: double your speed, and the drag gets four times stronger. The power needed to beat it goes up eight times.
+
+@ drag2 | graph_power | A graph: power needed vs speed, the curve bending sharply upward.
+At one hundred kilometres per hour, about twelve horsepower is enough to hold your speed. At three hundred, it's over three hundred horsepower. At four hundred, around seven hundred and fifty, just to fight the air. That's why the fastest cars on Earth top out a little under five hundred kilometres per hour. Not because engines can't spin faster, but because the air builds a wall.
+
+@ lift1 | salt_low | Low shot, the front of the car lifting slightly, air pouring under it.
+There's a second problem. An ordinary car is shaped a bit like an aeroplane wing. Air rushing over the curved roof creates lift. Race cars fight this with wings that press them down. Our car doesn't have any, so somewhere past three hundred kilometres per hour, it starts to feel light. The steering goes vague. The tyres lose their grip.
+
+@ tyre1 | tyre_close | Extreme close-up of a spinning tyre, the tread blurring, then the rubber stretching outward.
+And then there are the tyres themselves. Most ordinary tyres are rated for well under three hundred kilometres per hour. Beyond that, the spinning rubber is pulled outward so hard it starts to tear itself apart. Our magic engine doesn't care, so let's keep the car on the ground and push on.
+
+# CHAPTER: The sound barrier
+@ mach1 | salt_track | Speed HUD climbing past 1,000. Dust trails behind the car.
+At around twelve hundred kilometres per hour, something strange happens. The car catches up with its own sound.
+
+@ mach2 | soundwaves | Top-down diagram: rings of sound spreading from the car, bunching up in front as it speeds up.
+Sound is just a wave of pressure moving through the air at about three hundred and forty metres per second. As the car gets faster, it starts catching the waves it just made. They pile up in front of it, squeezed together, until they merge into a single wall of pressure.
+
+@ mach3 | vapor_cone | The car at speed with a white cone of vapour wrapped around it, a shock wave fanning out behind.
+That wall is a shock wave. When the car pushes through it, the air around it can suddenly cool enough for water vapour to condense into a ghostly white cone. Behind the car, the shock spreads out in a cone of its own, and everyone it passes hears it as a single crack. A sonic boom.
+
+@ mach4 | salt_aerial_boom | Aerial: a V-shaped shock trail cuts across the salt, kicking up dust on both sides.
+Only one car has ever done this for real. In 1997, a jet-powered car set the land speed record at twelve hundred and twenty-eight kilometres per hour, just over the speed of sound. It was ten tonnes of engine with solid aluminium wheels. Our little hatchback, with its rubber tyres and its cup holder, would already have shed its mirrors, its wipers and most of its trim.
+
+@ mach5 | debris | Physics simulation: mirrors, wipers and panels rip off the car and tumble away behind it.
+Near the sound barrier, drag doesn't just grow, it spikes. The engine now needs tens of thousands of horsepower just to keep going. The air isn't just resisting anymore. It's attacking.
+
+@ mach6 | boom_town | A small desert town beside the road. The shock cone sweeps over it; windows burst outward in slow motion.
+And spare a thought for anyone living along the road. A sonic boom from a car hugging the ground, just a few metres away, is nothing like the distant thump of a jet flying high overhead. The pressure jump would shatter windows, set off every car alarm for miles, and knock dust off every roof in a long straight line, exactly where the car passed.
+
+# CHAPTER: The heat barrier
+@ heat1 | salt_track_hot | The nose of the car begins to glow dull red. Heat haze ripples behind it.
+Keep accelerating, and a new enemy appears: heat. When a car slams into air this fast, the air in front of it can't get out of the way. It gets squashed, and squashed air gets hot.
+
+@ heat2 | heat_gauge | A temperature gauge beside the car's nose: 75°C at Mach 1, 530°C at Mach 3, 1,375°C at Mach 5.
+At the speed of sound, the very front of the car reaches about seventy-five degrees. At three times the speed of sound, over five hundred degrees. That's why the fastest spy planes ever built were made of titanium, and why their fuel tanks leaked on the ground until the metal heated up and expanded in flight.
+
+@ heat3 | melt | The car's body glows orange, aluminium parts sag and drip away, sparks stream behind.
+At five times the speed of sound, around six thousand kilometres per hour, the nose of our car passes thirteen hundred degrees. Aluminium melted long ago, at about six hundred and sixty. Steel is glowing and starting to soften. The windscreen turns soft like toffee. If our car were real, this is where the story would end: in a long, bright streak across the desert, like a meteor travelling sideways.
+
+@ heat4 | shield | The car is wrapped in a glowing heat shield, a smooth white blunt shape.
+But we promised magic, so let's give the car one more gift: an indestructible heat shield, like the ones on returning spacecraft. Now the only thing that can still go wrong is the person inside.
+
+@ heat5 | plasma_sheath | The shielded car wrapped in a thin violet-orange glow; a radio signal icon flickers and cuts out.
+Even with a shield, the car is now wrapped in a thin skin of glowing gas. Returning spacecraft know this skin well. It's so electrically charged that radio waves can't get through it, so for a few minutes every capsule coming home goes silent. Our driver has just lost the radio, and the phone signal, and the satnav. Not that they'll need directions.
+
+# CHAPTER: The driver
+@ driver1 | cockpit | Side view inside the car: a grey mannequin in the driver's seat, pressed back as a G-meter climbs.
+Speed itself doesn't hurt. Right now, you're moving around the Sun at over one hundred thousand kilometres per hour and you can't feel a thing. What hurts is changing speed. Acceleration.
+
+@ driver2 | gforce | A G-meter with zones: 1 G everyday, 3 G a big roller coaster, 9 G fighter pilot limit, 50+ G fatal.
+We measure it in G. One G is the pull of gravity you feel right now. A big roller coaster gives you about three. Fighter pilots in special suits can handle nine, for a few seconds. Much more than that, for long enough, and blood drains from the brain and the body simply stops working.
+
+@ driver3 | gforce_calc | A timeline: reach 1,000,000 km/h in 10 seconds = 2,832 G. At 1 G it takes 7.9 hours and 3.9 million km.
+So how fast can our driver reach a million kilometres per hour? If we did it in ten seconds, they would feel over two thousand eight hundred G, and they'd be flattened against the seat long before the first second was over. To keep them comfortable at one G, the car would have to accelerate for nearly eight hours. And in that time it would cover almost four million kilometres. Ten times the distance to the Moon. So our road has a problem. The Earth isn't big enough.
+
+# CHAPTER: Running out of planet
+@ curve1 | earth_road | Pull back from the car on the salt flat, up and up, until the curve of the Earth appears.
+The Earth looks flat, but it isn't. Over one kilometre, the ground curves down by about eight centimetres. At normal speeds that doesn't matter. Gravity simply pulls the car back down onto the road.
+
+@ curve2 | orbit_diagram | Earth from space. A car shoots along the surface; its path curves less and less until it circles the planet.
+But as the car goes faster, the ground starts curving away beneath it before gravity can pull it back down. At about twenty-eight thousand kilometres per hour, the car is falling towards the Earth exactly as fast as the Earth curves away. It never lands. It is in orbit. That is all an orbit is: falling, and missing.
+
+@ curve3 | orbit_car | The tiny car circles the glowing Earth like a satellite, passing over the night side and city lights.
+At this speed our car would go all the way around the planet in about eighty-five minutes, a little quicker than the space station. Without our magic heat shield, the air at ground level would turn it into a fireball. Real spacecraft only survive this speed because they do it high above the air.
+
+@ curve4 | escape | The car breaks away from its orbit, spiralling outward, Earth shrinking behind it.
+Push to forty thousand kilometres per hour, and the car reaches escape velocity. Now gravity can't bend its path back around at all. The car leaves the road, leaves the sky, and leaves the Earth behind for good.
+
+# CHAPTER: Faster than anything we've built
+@ fast1 | space_sun | Deep space. The Sun, bright and huge. A tiny spacecraft with a shield dives close to it.
+Our car is now a spacecraft, and it's about to race the fastest machines humanity has ever built. The record belongs to a solar probe that dives so close to the Sun that the Sun's gravity whips it up to more than six hundred and ninety thousand kilometres per hour.
+
+@ fast2 | speed_ladder | A vertical ladder of speeds: bullet 3,600; orbit 28,000; escape 40,000; probe 692,000; our car 1,000,000.
+A rifle bullet flies at about three and a half thousand kilometres per hour. Orbit is twenty-eight thousand. Escape velocity is forty thousand. The solar probe is six hundred and ninety-two thousand. And our car is about to pass one million.
+
+@ fast3 | space_cruise | The car alone in space, stars streaking slightly, the speed counter ticking over 1,000,000 KM/H.
+One million kilometres per hour. Two hundred and seventy-eight kilometres every single second. Fast enough to leave not just the Earth, but the entire solar system. The Sun's gravity could never pull it back.
+
+# CHAPTER: What one million km/h feels like
+@ trip1 | earth_cross | The car streaks across the face of the Earth; a timer shows 46 seconds for the diameter.
+At this speed you could cross the entire Earth, from one side to the other, in forty-six seconds. London to New York would take twenty seconds. A lap of the whole planet, two minutes and twenty-four seconds.
+
+@ trip2 | moon | The car flies past the Moon, the grey surface filling the frame. Timer: 23 MINUTES.
+The Moon, which took the Apollo astronauts three days to reach, would be twenty-three minutes away. Mars, at its closest, a little over two days. The Sun, six days.
+
+@ trip3 | clock | Two clocks side by side, one on Earth and one in the car. After an hour, the car's clock is 1.5 ms behind.
+And something even stranger is happening inside the car. Einstein showed that time runs slower for anything that moves. At one million kilometres per hour, the effect is tiny but real. After an hour of driving, the clock on the dashboard would be one and a half thousandths of a second behind the clocks back home. The driver has, very slightly, travelled into the future.
+
+@ trip4 | stars | Pull back from the car to the whole solar system, then to the stars. Timer to Proxima Centauri: 4,583 YEARS.
+But space is big. Really big. Even at a million kilometres per hour, the nearest star, Proxima Centauri, is four thousand five hundred and eighty years away. If the car had left when the first pyramids were being built, it would only just be arriving now.
+
+# CHAPTER: Could anything really do this?
+@ real1 | rocket_sled | A rocket sled on long steel rails, flame trailing, crossing the desert.
+So is any of this possible on the ground? The fastest thing ever to travel on Earth's surface isn't a car at all. It's a rocket sled, riding on steel rails in the New Mexico desert. In 2003 it reached about ten thousand three hundred kilometres per hour. Eight and a half times the speed of sound.
+
+@ real2 | rocket_sled_close | Close-up of the sled's nose, glowing, sparks flying from the rails.
+It carried no driver. Its rails were lined with helium-filled covers to thin out the air. And it only kept that speed for a fraction of a second before the run was over. That is the real-world limit of going fast on the ground: about one percent of our target. The other ninety-nine percent only exists in space.
+
+# CHAPTER: Back on the ground
+@ ground1 | salt_dawn | Back on the salt flat at dawn, the car sitting quietly at the start line.
+So far we've cheated. We let the car reach this speed slowly, out in space. But the question was about a car. On a road. So let's do the one thing physics really doesn't want us to do. Let's put that same car, at one million kilometres per hour, back down here, in the air we breathe.
+
+@ ground2 | slowmo_approach | Ultra slow motion: the car approaches, the air ahead of it beginning to glow. A clock reads 0.000 s.
+We'll need to slow time down. A lot. At this speed, the car crosses the length of a football field in a third of a thousandth of a second.
+
+@ ground3 | air_wall | The air in front of the car compresses into a blinding white disc. Labels: 750 TONNES OF AIR PER SECOND. MACH 810.
+In that instant, the car hits seven hundred and fifty tonnes of air every second. Five hundred times its own weight. The air can't move aside in time. It's squeezed so hard that its molecules are torn apart into glowing plasma, far hotter than the surface of the Sun.
+
+@ ground4 | breakup | The car's shape flattens and disintegrates into a streak of white-hot vapour.
+The force of that air is over a hundred billion newtons. Seven million times the pull of gravity. No metal, no heat shield, nothing we know how to build can survive that. In about two thousandths of a second, the car is gone. Not crushed. Vaporised.
+
+@ ground5 | blast | A white flash, a hemispherical shock wave tearing across the salt, a column of fire and dust rising.
+And all of its energy, fifty-eight trillion joules, is dumped into the air at once. That's about fourteen kilotons of TNT. Close to the bomb that destroyed Hiroshima. A blinding flash. A shock wave racing outward faster than sound, flattening everything for kilometres. A rising column of fire and dust that could be seen from far across the desert.
+
+@ ground5b | blast_far | View from 10 km away: the flash lights the desert silently; seconds later a dust wall and the boom arrive.
+If you were watching from ten kilometres away, the first thing you'd notice is the silence. The flash reaches you instantly, but the sound needs half a minute to cross the desert. You'd have time to wonder what just happened. And then the shock wave would arrive, a wall of wind and dust, and a bang loud enough to be heard in the next town.
+
+@ ground6 | aftermath | Aerial view: a vast scorched circle on the white salt, dust drifting.
+To give one car this much energy, you'd need to run a large nuclear power plant flat out for sixteen hours. Or burn about one point seven million litres of petrol, in a perfect engine. All of it, packed into a hatchback, and released in the blink of an eye.
+
+# CHAPTER: What it teaches us
+@ end1 | salt_dawn_wide | Wide dawn shot of the empty salt flat, the scorch mark fading back to white.
+So what did our impossible car teach us? That speed itself is harmless. We are all moving at over a hundred thousand kilometres per hour around the Sun right now. What makes speed dangerous is everything else: the air in the way, the heat that air creates, the forces it takes to get there, and the energy it carries.
+
+@ end2 | energy_curve | The kinetic energy curve rising with speed, markers: car at 100 km/h, bullet, meteor, our car.
+Energy grows with the square of speed. Twice as fast means four times the energy. Ten times as fast means a hundred times. That one simple rule is why a meteor the size of a car can flatten a forest, why spacecraft need heat shields, and why the fastest thing on four wheels will probably always be stuck just past the speed of sound.
+
+@ end3 | salt_orbit | Slow orbit around the car again, as at the start, golden light.
+And yet, somewhere out there, a probe the size of a car is falling around the Sun at nearly seven hundred thousand kilometres per hour, right now. We just had to stop trying to do it on a road.
+
+@ end4 | endcard | End card: the question WHAT SHOULD WE PUSH TO THE LIMIT NEXT? and the channel name.
+So here's my question for you. What should we push to its limits next? Tell me in the comments, and I'll run the numbers.
