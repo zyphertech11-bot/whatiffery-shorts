@@ -75,6 +75,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town07 | Whatever anyone says to you, you must say "you too"; Kevin takes Grandma to dinner with $11 | Posted 19 Dec, 6:53 pm NY |
 | town08 | You must hold the door for anyone you can see; Kevin's bus leaves in 30 s and Grandma is 2 miles away | Posted 20 Dec, 12:54 pm NY |
 | town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Posted 20 Dec, 6:53 pm NY |
+| town10 | Wave back at someone who wasn't waving at you and you have to move in with them; Kevin is homeless since town09 and WANTS to | Ready, goes out 21 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -121,6 +122,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - New character: **Linda** speaks for the first time (the townie Linda, voice af_sarah at pitch 1.38 in cast.json). New props: Kevin's house rebuilt from studded wall blocks that can be simulated (`piece()` in town09/shots.js), a pizza box, the duck's rubber stamp and clipboard, a park bench. The Mountain now gets out of bed, hops and carries Kevin on its fist (`mAt()`, `mPose()` in town09/shots.js). Kevin's house is gone since town09.
 - Relatable line: saying "we should hang out sometime" just to end a conversation. Caption asks people to tag the friend they've said it to 9 times.
 - The offline speech check could not hear the Mountain's "I'll come right over" (fine with captions); everything else came through.
+
+### What town10 did (do not repeat)
+- Structure: Greg waves back at TaxEvader9 (who was waving at Linda) and all his furniture, then Greg, flies across the street into TaxEvader9's shop (frame 1, physics) > Kevin: great news for me, a mountain sat on my house (town09 callback) > "So today I'm waving back at EVERYBODY" > Linda: "Hiii, Greg!" (Greg is behind Kevin) > Kevin waves back: "Hi Linda! I'll get my stuff!" (picks up his sleeping bag) > Linda turns the wave into a stretch: "I'm... stretching." (STRETCHING (LIE)) > duck with a megaphone: "Kevin is waving. Hands in pockets!" (the whole street pockets its hands) > Kevin: "Nobody can resist... the WAVE." > Grandma: "Oh no. I love the wave." > a stadium wave runs down the whole street (ROOMMATES counts up to 2,417) > duck: "Everybody waved back... at YOU." > "Yes! So who am I moving in with?" > twist: "Nobody. They ALL move in with YOU." > "I live in a fucking sleeping bag!" (punch-in on the bag: HIS HOUSE) > the whole town and its furniture fly onto Kevin's spot (physics: 32 pieces of furniture and 13 ragdolls) > Toilet on top: "I call the bathroom." > Kevin: "I wanted ONE roommate." > Grandma waves at the duck: "Night night, Officer!" > Kevin waves back by reflex: "Night night! ...Oh, shit." (ILLEGAL WAVE) > loop.
+- HUSS is the town's moving-day chant (sign: MOVING DAY = HUSS!) and the stadium wave.
+- Counter: ROOMMATES (0, 1?, 0, counts to 2,417) vs KEVIN LIVES IN (A BAG, UNDER A PILE, WITH GRANDMA).
+- New props: `furn(kind)` in town10/shots.js (bed, couch, TV, box of STUFF, wardrobe, bathtub, armchair, fridge, table), Kevin's sleeping bag, the duck's megaphone, rubble of Kevin's house. Linda's stretch pose. The line-up of townies down both pavements with a travelling stadium wave (`waveU`).
+- Physics lessons: bodies waiting to be thrown must be parked apart (e.g. y=-100, one every 12 units) and teleported to the launch point at launch, or overlapping colliders explode. A standing ragdoll with gravity 0 still blocks flying objects. For close-ups of a pile, `occl()` hides anything between the camera and the speaker. Add objects to the scene AFTER they are created (the scene-add loop must come after the physics setup).
+- Relatable line: waving back at someone who was waving at the person behind you, and turning it into a stretch. Caption asks: commit to the wave or pretend you were stretching?
+- Kevin now lives under a pile of the whole town's furniture, with the Toilet, Grandma and 2,417 roommates.
 
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
@@ -169,12 +179,16 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - (used in town09) Every "we should hang out sometime" is legally binding.
 - The last person to touch the remote has to watch whatever is on, forever. Grandma hands Kevin the remote.
 - Whoever says "last one there is a rotten egg" turns into one. Kevin is very slow.
-- If you wave back at someone who wasn't waving at you, you have to move in with them.
+- (used in town10) If you wave back at someone who wasn't waving at you, you have to move in with them.
 - The town's group photo is retaken until everyone's eyes are open. Kevin blinks when he is nervous.
 - Whoever leaves the group chat gets exiled to the actual desert. Kevin just got added to Grandma's 'FAMILY 2 (REAL)' chat.
 - Every "one sec" must last exactly one second, or you go to duck jail. Kevin is in the shower.
 - You must laugh at every dad joke within 2 seconds. Kevin's dad is the fridge.
 - The last person to reply "lol" has to pay for everything. Kevin's phone is on 1% again.
+- Whoever says "I'm 5 minutes away" has to arrive in exactly 5 minutes, or the duck tows their house. Kevin is still in bed.
+- Every "no worries" turns into an actual worry that follows you around. Kevin says it 40 times at work.
+- If you walk into a room and forget why, you have to live in that room. Kevin went to the kitchen.
+- Pressing the elevator button twice makes it come faster, and the whole town does it. Kevin is stuck between floors with the Toilet.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
@@ -198,3 +212,8 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - Nobody Is Allowed to Lie (town06, about 24 hours): 1,499 views, 7 likes, 0 shares, 14.8 s average watch.
 - Nobody Leaves Without a Goodbye (town05): 1,508 views, 16 likes, 0 shares, 29.8 s average watch.
 - Hint, not a rule: the everyday-habit premise ("you too" to the waiter) got the most views and likes, so town08 (the little jog) and town09 ("we should hang out sometime") stay with habits everybody has. Shares and comments are still zero on every town video.
+
+## Numbers (20 Dec, 7 pm New York)
+- You Have to Hold the Door (town08, about 6 hours): 1,741 views, 1,225 reach, 32 likes, 0 comments, 0 shares, 1 save, 20.5 s average watch on a 38.3 s video. Most likes of any town video so far, in only 6 hours.
+- You Have to Say You Too (town07, about 24 hours): 1,994 views, 24 likes, 0 shares, 21.8 s average watch.
+- Hint, not a rule: everyday-habit premises (the little jog, "you too") keep winning likes. Shares and comments are still zero; town10 adds a clear either/or in the caption tied to a habit almost everybody has (waving back at a stranger).

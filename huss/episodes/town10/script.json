@@ -1,0 +1,483 @@
+{
+ "number": "town10",
+ "title": "In This Town, If You Wave Back, You Move In",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you wave back at someone who wasn't waving at you... you have to move in with them.",
+   "say": "In this town, if you wave back at someone who was not waving at you, you have to move in with them.",
+   "speed": 0.8,
+   "gap": 0.05
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "n": 2,
+   "crowd": true,
+   "gap": 0.2
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "Great news for me. A mountain sat on my house.",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "So today, I'm waving back at EVERYBODY.",
+   "say": "So today, I am waving back at everybody!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b1",
+   "who": "linda",
+   "text": "Hiii, Greg!",
+   "speed": 0.86,
+   "gap": 0.08
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Hi Linda! I'll get my stuff!",
+   "say": "Hi Linda! I will get my stuff!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b3",
+   "who": "linda",
+   "text": "I'm... stretching.",
+   "say": "I am. Stretching.",
+   "speed": 0.82,
+   "gap": 0.45
+  },
+  {
+   "id": "b5",
+   "who": "duck",
+   "text": "Attention! Kevin is waving. Hands in pockets!",
+   "say": "Attention! Kevin is waving. Hands in pockets!",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Fine. Nobody can resist... the WAVE.",
+   "say": "Fine. Nobody can resist. The wave!",
+   "speed": 0.82,
+   "gap": 0.1
+  },
+  {
+   "id": "c2",
+   "who": "grandma",
+   "text": "Oh no. I love the wave.",
+   "speed": 0.76,
+   "gap": 0.08
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "n": 6,
+   "crowd": true,
+   "gap": 0.3
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "Everybody waved back... at YOU.",
+   "say": "Everybody waved back. At you.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "Yes! So who am I moving in with?",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "c5",
+   "who": "duck",
+   "text": "Nobody. They ALL move in with YOU.",
+   "say": "Nobody. They all move in with you.",
+   "speed": 0.78,
+   "gap": 0.12
+  },
+  {
+   "id": "c6",
+   "who": "kevin",
+   "text": "I live in a fucking sleeping bag!",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 3,
+   "crowd": true,
+   "gap": 1.7
+  },
+  {
+   "id": "d1",
+   "who": "toilet",
+   "text": "I call the bathroom.",
+   "gap": 0.15
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "I wanted ONE roommate.",
+   "say": "I wanted one roommate.",
+   "speed": 0.82,
+   "gap": 0.35
+  },
+  {
+   "id": "e1",
+   "who": "grandma",
+   "text": "Night night, Officer!",
+   "speed": 0.8,
+   "gap": 0.08
+  },
+  {
+   "id": "e2",
+   "who": "kevin",
+   "text": "Night night! ...Oh, shit.",
+   "say": "Night night! Oh, shit.",
+   "speed": 0.84,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.2,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 0.5,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 1.7,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": -0.55,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "crash",
+   "dt": 0.2,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "ding",
+   "dt": -0.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "pop",
+   "dt": -0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "squeak",
+   "dt": -0.4,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b5",
+   "fx": "whistle",
+   "dt": -0.15,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b5",
+   "fx": "rustle",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "riser",
+   "dt": -0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "gasp",
+   "dt": -0.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.63,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.84,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 1.05,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.6,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "ding",
+   "dt": -0.3,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "boom",
+   "dt": -0.35,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "boom",
+   "dt": -0.5,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.55,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.75,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.9,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.05,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.2,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.35,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 1.5,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.65,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "flush",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "ding",
+   "dt": -0.2,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "e2",
+   "fx": "boom",
+   "dt": -0.35,
+   "g": 0.4,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "b3",
+   "b3"
+  ],
+  [
+   "d2",
+   "d2"
+  ]
+ ],
+ "tail": 0.6
+}
