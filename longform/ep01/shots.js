@@ -88,6 +88,35 @@ export async function build(st,TM){
  {const R=rng(4);for(let i=0;i<14;i++){const s=i%2?1:-1,x=-60+i*9+R()*3,z=s*(12+R()*6),w=6+R()*3,h=3.2+R()*1.5,d=6+R()*2;const c=[0xe9d6b8,0xd8c0a0,0xf0e0c8,0xc9b08a][i%4];const hz=G(at(D.mesh(new T.BoxGeometry(w,h,d),D.std(c,{roughness:.9})),0,h/2,0),at(D.mesh(new T.BoxGeometry(w+.6,.4,d+.6),D.std(0x8a5a3a)),0,h+.2,0));
   for(const px of[-w/4,w/4]){const p=D.mesh(new T.BoxGeometry(1.4,1.1,.06),glassM);p.position.set(px,h*.55,-s*(d/2+.04));hz.add(p);panes.push({p,hz,base:p.position.clone()})}hz.position.set(x,0,z);town.add(hz)}}
  const shards=particles(800,{size:.25,seed:12,blend:T.AdditiveBlending});town.add(shards);
+ // ---------- ambient life: floating dust motes near the camera and clouds drifting across the sky
+ const motes=particles(500,{size:.06,seed:21,blend:T.AdditiveBlending});salt.add(motes);
+ function motesAt(t){const c=st.cam.position;motes.set((i,[a,b,c_,d,e])=>{const R=2+a*14;const x=c.x+((b*60+t*(.3+.4*d))%60)-30,y=Math.max(.05,c.y-2+c_*6+.3*sin(t*.7+i)),z=c.z+(e-.5)*40;return[[x,y,z],[1,.95,.85,.35+.4*sin(t*2+i)**2]]});motes.material.size=.05}
+ const cloudTex=D.canvasTex(512,256,(x)=>{const r=rng(3);for(let i=0;i<40;i++){const cx=80+r()*350,cy=110+r()*60,rr=30+r()*60;const g=x.createRadialGradient(cx,cy,0,cx,cy,rr);g.addColorStop(0,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,512,256)}});
+ const clouds=G();salt.add(clouds);for(let i=0;i<14;i++){const r=rng(i*5+2);const m=new T.Sprite(new T.SpriteMaterial({map:cloudTex,transparent:true,depthWrite:false,fog:false,opacity:.55+.3*r(),color:new T.Color(1,.93,.88)}));const a=r()*2*PI,d=2600+r()*1400;m.position.set(cos(a)*d,500+r()*700,sin(a)*d);m.scale.set(1400+r()*1000,500+r()*300,1);m.userData.a=a;m.userData.d=d;m.userData.s=(r()-.5)*.004;clouds.add(m)}
+ function cloudsAt(t){for(const m of clouds.children){const a=m.userData.a+t*m.userData.s;m.position.x=cos(a)*m.userData.d;m.position.z=sin(a)*m.userData.d}}
+ // ---------- camera rigs: every few seconds a new moving angle, plus a handheld drift on everything
+ const R3=(p,q,f)=>[p,q,f];
+ const HOT=[l=>R3([4.8,.9,4.4+l*.05],[.6,.7,0],30),l=>R3([6.8,.45,-1.6+l*.18],[0,.8,0],32),l=>R3([-5.5,1.0,3.2-l*.1],[-.5,.8,0],32),l=>R3([lerp(-3,3,l/6),3.0,5.6],[0,.7,0],32)];
+ const CAMS={
+  salt_dawn:[l=>R3([lerp(-16,-10.5,l/6),lerp(1.2,1.8,l/6),lerp(9,6.8,l/6)],[0,.8,0],26),l=>R3([lerp(6.5,4,l/6),lerp(5,1.3,l/6),lerp(-9,-6,l/6)],[0,.7,0],30),l=>R3([lerp(-3.5,3,l/6),.65,3.3],[lerp(-1.2,1.2,l/6),.7,0],34)],
+  salt_dawn_wide:[l=>R3([lerp(-34,-27,l/6),lerp(3,3.8,l/6),lerp(18,14.5,l/6)],[0,1.2,0],28),l=>R3([lerp(10,14,l/6),lerp(8,4,l/6),lerp(-20,-16,l/6)],[0,1,0],32)],
+  salt_orbit:[l=>{const a=-.9+l*.14;return R3([cos(a)*7.2,1.25+.2*sin(l*.3),sin(a)*7.2],[0,.75,0],30)},l=>{const a=2+l*.12;return R3([cos(a)*5,.45,sin(a)*5],[0,.6,0],32)}],
+  salt_side:[l=>R3([lerp(-2.5,2.5,l/6),1.1,9.5-l*.2],[0,.85,0],28),l=>R3([lerp(8.5,5.8,l/6),1.0,lerp(5.2,3.7,l/6)],[0,.75,0],30),l=>{const a=.6+l*.1;return R3([cos(a)*5,6.5-l*.2,sin(a)*5],[0,.5,0],34)}],
+  salt_aerial:[l=>R3([lerp(-24,-14,l/6),lerp(16,11,l/6),14],[4,0,0],40),l=>R3([lerp(-10,4,l/6),5,-12],[2,.5,0],38)],
+  salt_track:[l=>R3([1.5+sin(l*.4)*.6,.85,5.6],[.2,.7,0],30),l=>R3([6.5,.55,1.6+l*.12],[0,.7,0],30),l=>R3([-6.5,1.2,2.2-l*.15],[0,.7,0],32),l=>R3([2.6,.32,2.3],[1.3,.36,.8],32)],
+  salt_low:[l=>R3([5.5,.35,2.4-l*.1],[0,.6,0],32),l=>R3([lerp(-2,1.5,l/6),.4,4.2],[0,.6,0],30),l=>R3([-5,.3,-2.6+l*.1],[0,.7,0],32)],
+  tyre_close:[l=>R3([2.6,.45,2.5],[1.3,.36,.8],30),l=>R3([3.4,.28,1.0+l*.05],[1.3,.36,.8],30)],
+  vapor_cone:[l=>{const a=.55+l*.06;return R3([cos(a)*7.5,1.0,sin(a)*7.5],[-1,.8,0],32)},l=>R3([lerp(-2.5,1,l/6),.9,5.5],[-.5,.8,0],30),l=>R3([7,.5,1.8+l*.1],[-.5,.8,0],30)],
+  salt_aerial_boom:[l=>R3([-30,34,26],[-18,0,0],38),l=>R3([-14,1.2,7+l*.3],[-6,.6,0],34)],
+  debris:[l=>R3([-6.5,1.4,4.2],[-1.5,.8,0],34),l=>R3([-3,.5,-4.5],[-6,1,0],36)],
+  salt_track_hot:HOT,heat_gauge:HOT,melt:[l=>{const a=.4+l*.05;return R3([cos(a)*7,1.1,sin(a)*7],[-.6,.8,0],32)},...HOT.slice(1)],shield:[l=>{const a=.9+l*.05;return R3([cos(a)*8,1.4,sin(a)*8],[0,.8,0],30)},HOT[1],HOT[3]],plasma_sheath:[l=>R3([6,1.2,5-l*.1],[0,.8,0],30),HOT[2],HOT[1]],
+  cockpit:[l=>R3([0,1.0,4.6-l*.12],[-.1,.85,0],34),l=>R3([1.7,1.05,2.4],[-.25,1.0,.36],38)],
+  airflow:[l=>{const a=-.55+l*.06;return R3([cos(a)*8.5,2.0,sin(a)*8.5+.5],[-.4,.8,0],32)},l=>R3([lerp(9,6,l/6),.6,1.2],[0,.8,0],32),l=>R3([-5,3.5,4-l*.2],[1,.6,0],34)],
+  blast:[l=>R3([-1500+l*12,35,850-l*6],[0,170,0],34),l=>R3([-700,6,1500-l*10],[0,230,0],46),l=>R3([-2600,500+l*10,1200],[0,150,0],34)],
+ };
+ const SEG=5.6;let shk=0;
+ function rig(sh,u,t){const L=CAMS[sh.scene];if(!L)return;const k=Math.floor(u/SEG);const c=L[k%L.length](u-k*SEG);st.look(c[0],c[1],c[2])}
+ function hand(t){const c=st.cam,d=c.position.length()>1e4?0:1;const amp=.005*Math.min(60,c.position.distanceTo(st._tg||V()));c.position.x+=amp*(sin(t*.9)+.5*sin(t*2.3+1));c.position.y+=amp*(sin(t*.7+2)+.5*sin(t*1.9));c.rotation.z+=.003*sin(t*.5)}
  // =============== speed of the car in each shot (km/h)
  const SP={s100:[100,100],lift1:[300,330],tyre1:[280,330],mach1:[800,1235],mach3:[1300,1500],mach4:[1235,1260],mach5:[1300,1700],mach6:[1300,1300],heat1:[2000,3000],heat2:[1235,6000],heat3:[6000,6500],heat4:[6500,8000],heat5:[9000,12000],ground2:[1e6,1e6],ground3:[1e6,1e6],ground4:[1e6,1e6]};
  const kmh=(sh,t)=>{const r=SP[sh.id]||[0,0];return lerp(r[0],r[1],ss((t-sh.start)/dur(sh)))};
@@ -102,14 +131,15 @@ export async function build(st,TM){
  let road=null;
  const drive=(sh,t,cap=90)=>{const v=kmh(sh,t)/3.6;const u=t-sh.start;salt.scroll(u*Math.min(v,cap));car.roll(u*Math.min(v,cap*3));return v};
  const debrisAt=(t0,t)=>{for(const d of DEB){const[a,b,c,e]=d.r;const td=t0+a*1.8;if(t<td){if(extra.includes(d.m))d.m.visible=true;continue}const q=t-td;d.m.visible=true;d.m.position.set(d.p0.x-.5*90*q*q,d.p0.y+q*(2+3*b)-4*q*q,d.p0.z+(d.p0.z>=0?1:-1)*q*(1+2*c));d.m.rotation.set(q*(9+10*a),q*(6+9*b),q*(12+8*c));if(d.m.position.x<-60)d.m.visible=false}};
- const look=(...a)=>st.look(...a);
+ const look=(...a)=>{st._tg=V(...a[1]);st.look(...a)};
+ st.look0=st.look.bind(st);st.look=(p,q,f,r)=>{st._tg=V(...q);st.look0(p,q,f,r)};st.shake0=st.shake.bind(st);st.shake=(a,t)=>{shk=Math.max(shk,a)};
  function spaceSet({sun:sd=V(1,.25,.6),earthOn=true}={}){earth.visible=earthOn;moon.visible=false;sun.visible=false;probe.visible=false;spaceCar.visible=false;planets.visible=false;orbitLines.visible=true;paths.forEach(p=>p.visible=false);const d=sd.clone().normalize();sunL.position.copy(d).multiplyScalar(500);sunL.target.position.set(0,0,0);earth.atm.material.uniforms.sd.value.copy(d);stars.rotation.set(0,0,0);earth.position.set(0,0,0)}
  // =============== scenes: (sh, t, u) -> sets the camera and everything in view
  const scenes={
   salt_dawn(sh,t,u){setWorld('salt');const a=ss(u/dur(sh));look([lerp(-16,-12,a),lerp(1.2,1.6,a),lerp(9,7.5,a)],[0,.8,0],26)},
   salt_dawn_wide(sh,t,u){setWorld('salt');const a=ss(u/dur(sh));look([lerp(-34,-28,a),lerp(3,3.6,a),lerp(18,15,a)],[0,1.2,0],28)},
   salt_orbit(sh,t,u){setWorld('salt');const a=-.9+u*.07;look([cos(a)*7.2,1.25+.2*sin(u*.2),sin(a)*7.2],[0,.75,0],30)},
-  title(sh,t,u){setWorld('salt');const a=1.1+u*.03;look([cos(a)*13,2.2,sin(a)*13],[0,1.3,0],30);st.grade.fade=.2},
+  title(sh,t,u){setWorld('salt');const a=1.1+u*.07;look([cos(a)*13,2.2,sin(a)*13],[0,1.3,0],30);st.grade.fade=.2},
   salt_side(sh,t,u){setWorld('salt');look([0,1.1,9.5-u*.08],[0,.85,0],28)},
   salt_aerial(sh,t,u){setWorld('salt');const a=ss(u/dur(sh));if(!road){road=new T.Mesh(new T.PlaneGeometry(6000,.3),new T.MeshBasicMaterial({color:0x5a4a3a,transparent:true,opacity:.55}));road.rotation.x=-PI/2;road.position.y=.02;salt.add(road)}road.visible=true;look([lerp(-24,-14,a),lerp(16,11,a),14],[4,0,0],40)},
   salt_track(sh,t,u){setWorld('salt');const v=drive(sh,t);const kv=cl(v/300);dustAt(t,.35+.5*kv,v*.15+8,.6+kv);streak(t,cl((v-80)/600),2+v*.02);look([1.5+sin(u*.4)*.6,.85,5.6],[.2,.7,0],30);st.shake(.004+.02*cl(v/400),t)},
@@ -227,8 +257,8 @@ export async function build(st,TM){
  // =============== frame
  return async t=>{let sh=S[0];for(const s of S)if(t>=s.start)sh=s;const u=t-sh.start;
   st.grade.fade=0;st._fl=0;const g=gfx[sh.scene];
-  if(g){setWorld('none');D.gfxBg(st,t);g(sh,t,u)}
-  else{const f=scenes[sh.scene];if(f)f(sh,t,u);else setWorld('none');st.begin(t)}
+  if(g){setWorld('none');D.gfxBg(st,t);const z=1+.05*ss(u/dur(sh)),x=st.x;x.save();x.translate(W/2,H/2);x.scale(z,z);x.rotate(.004*sin(t*.4));x.translate(-W/2,-H/2);g(sh,t,u);x.restore()}
+  else{shk=0;const f=scenes[sh.scene];if(f)f(sh,t,u);else setWorld('none');rig(sh,u,t);if(salt.visible){cloudsAt(t);if(!blastG.visible)motesAt(t);else motes.off()}hand(t);st.shake0(shk,t);st.begin(t)}
   if(st._fl>0)st.flash(st._fl);
   OV[sh.id]?.(sh,t,u);
   if(sh.newchap){const a=ss(u/.5)*(1-ss((u-(sh.vstart-sh.start-.6))/.6));D.chapter(st,sh.ci-1,sh.chapter,a)}
