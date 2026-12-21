@@ -88,6 +88,7 @@ export async function build(st,TM){
  {const R=rng(4);for(let i=0;i<14;i++){const s=i%2?1:-1,x=-60+i*9+R()*3,z=s*(12+R()*6),w=6+R()*3,h=3.2+R()*1.5,d=6+R()*2;const c=[0xe9d6b8,0xd8c0a0,0xf0e0c8,0xc9b08a][i%4];const hz=G(at(D.mesh(new T.BoxGeometry(w,h,d),D.std(c,{roughness:.9})),0,h/2,0),at(D.mesh(new T.BoxGeometry(w+.6,.4,d+.6),D.std(0x8a5a3a)),0,h+.2,0));
   for(const px of[-w/4,w/4]){const p=D.mesh(new T.BoxGeometry(1.4,1.1,.06),glassM);p.position.set(px,h*.55,-s*(d/2+.04));hz.add(p);panes.push({p,hz,base:p.position.clone()})}hz.position.set(x,0,z);town.add(hz)}}
  const shards=particles(800,{size:.25,seed:12,blend:T.AdditiveBlending});town.add(shards);
+ const bcMat=vcMat.clone();bcMat.uniforms={t:{value:0},a:{value:0}};const bcone=new T.Mesh(new T.CylinderGeometry(.3,16,28,64,4,true),bcMat);bcone.rotation.z=PI/2;town.add(bcone);
  // ---------- ambient life: floating dust motes near the camera and clouds drifting across the sky
  const motes=particles(500,{size:.06,seed:21,blend:T.AdditiveBlending});salt.add(motes);
  function motesAt(t){const c=st.cam.position;motes.set((i,[a,b,c_,d,e])=>{const R=2+a*14;const x=c.x+((b*60+t*(.3+.4*d))%60)-30,y=Math.max(.05,c.y-2+c_*6+.3*sin(t*.7+i)),z=c.z+(e-.5)*40;return[[x,y,z],[1,.95,.85,.35+.4*sin(t*2+i)**2]]});motes.material.size=.05}
@@ -107,6 +108,7 @@ export async function build(st,TM){
   salt_low:[l=>R3([5.5,.35,2.4-l*.1],[0,.6,0],32),l=>R3([lerp(-2,1.5,l/6),.4,4.2],[0,.6,0],30),l=>R3([-5,.3,-2.6+l*.1],[0,.7,0],32)],
   tyre_close:[l=>R3([2.6,.45,2.5],[1.3,.36,.8],30),l=>R3([3.4,.28,1.0+l*.05],[1.3,.36,.8],30)],
   vapor_cone:[l=>{const a=.55+l*.06;return R3([cos(a)*7.5,1.0,sin(a)*7.5],[-1,.8,0],32)},l=>R3([lerp(-2.5,1,l/6),.9,5.5],[-.5,.8,0],30),l=>R3([7,.5,1.8+l*.1],[-.5,.8,0],30)],
+  boom_town:[l=>null,l=>{const cx=car.position.x;return R3([cx+13,1.3,3-l*.2],[cx-6,2.2,0],38)},l=>{const cx=car.position.x;return R3([cx-16,1.4,1.5],[cx+4,1.6,0],40)}],
   salt_aerial_boom:[l=>R3([-30,34,26],[-18,0,0],38),l=>R3([-14,1.2,7+l*.3],[-6,.6,0],34)],
   debris:[l=>R3([-6.5,1.4,4.2],[-1.5,.8,0],34),l=>R3([-3,.5,-4.5],[-6,1,0],36)],
   salt_track_hot:HOT,heat_gauge:HOT,melt:[l=>{const a=.4+l*.05;return R3([cos(a)*7,1.1,sin(a)*7],[-.6,.8,0],32)},...HOT.slice(1)],shield:[l=>{const a=.9+l*.05;return R3([cos(a)*8,1.4,sin(a)*8],[0,.8,0],30)},HOT[1],HOT[3]],plasma_sheath:[l=>R3([6,1.2,5-l*.1],[0,.8,0],30),HOT[2],HOT[1]],
@@ -115,7 +117,7 @@ export async function build(st,TM){
   blast:[l=>R3([-1500+l*12,35,850-l*6],[0,170,0],34),l=>R3([-700,6,1500-l*10],[0,230,0],46),l=>R3([-2600,500+l*10,1200],[0,150,0],34)],
  };
  const SEG=5.6;let shk=0;
- function rig(sh,u,t){const L=CAMS[sh.scene];if(!L)return;const k=Math.floor(u/SEG);const c=L[k%L.length](u-k*SEG);st.look(c[0],c[1],c[2])}
+ function rig(sh,u,t){const L=CAMS[sh.scene];if(!L)return;const k=Math.floor(u/SEG);const c=L[k%L.length](u-k*SEG);if(c)st.look(c[0],c[1],c[2])}
  function hand(t){const c=st.cam,d=c.position.length()>1e4?0:1;const amp=.005*Math.min(60,c.position.distanceTo(st._tg||V()));c.position.x+=amp*(sin(t*.9)+.5*sin(t*2.3+1));c.position.y+=amp*(sin(t*.7+2)+.5*sin(t*1.9));c.rotation.z+=.003*sin(t*.5)}
  // =============== speed of the car in each shot (km/h)
  const SP={s100:[100,100],lift1:[300,330],tyre1:[280,330],mach1:[800,1235],mach3:[1300,1500],mach4:[1235,1260],mach5:[1300,1700],mach6:[1300,1300],heat1:[2000,3000],heat2:[1235,6000],heat3:[6000,6500],heat4:[6500,8000],heat5:[9000,12000],ground2:[1e6,1e6],ground3:[1e6,1e6],ground4:[1e6,1e6]};
@@ -149,10 +151,12 @@ export async function build(st,TM){
   vapor_cone(sh,t,u){setWorld('salt');drive(sh,t);dustAt(t,1,60,2.2);streak(t,1,12);vcMat.uniforms.t.value=t;vcMat.uniforms.a.value=.55*ss(u/.6)*(.8+.2*sin(t*23));const a=.55+u*.03;look([cos(a)*7.5,1.0,sin(a)*7.5],[-1,.8,0],32);st.shake(.03,t)},
   salt_aerial_boom(sh,t,u){setWorld('salt');drive(sh,t);streak(t,1,12);dust.material.size=3;dust.set((i,[a,b,c,d,e])=>{const life=3,age=(t*.6+b*life)%life,k=age/life;const s=i%2?1:-1;const bk=age*40+a*4;return[[-3-bk,.2+age*(.5+d*1.2),s*(bk*.42+(c-.5)*2)],[.96,.92,.86,(1-k)*.8]]});look([-30,34,26],[-18,0,0],38)},
   debris(sh,t,u){setWorld('salt');drive(sh,t);dustAt(t,1,60,2);streak(t,1,12);debrisAt(sh.start+.6,t);look([-6.5,1.4,4.2],[-1.5,.8,0],34);st.shake(.03,t)},
-  boom_town(sh,t,u){setWorld('salt');town.visible=true;fx.visible=true;const sp=60;const cx=-80+u*sp;car.position.x=cx;car.roll(u*60);
-   const tb=[];for(const p of panes){const wx=p.hz.position.x+p.base.x;const reached=cx-wx>Math.abs(p.hz.position.z)*1.2;p.p.visible=!reached;if(reached)tb.push([p.hz.position.x+p.base.x,p.base.y,p.hz.position.z+p.base.z,(cx-wx-Math.abs(p.hz.position.z)*1.2)/sp])}
-   if(tb.length)shards.set((i,[a,b,c,d,e])=>{const w=tb[i%tb.length];const q=w[3];if(q>2.5)return null;const s=w[2]>0?-1:1;return[[w[0]+(a-.5)*1.4+(c-.5)*q*6,w[1]+(b-.5)*1+q*(2+d*3)-9*q*q,w[2]+s*q*(3+6*e)],[.8,.95,1,1-q/2.5]]});
-   const a=ss(u/dur(sh));look([lerp(-70,10,a),7,30],[lerp(-60,10,a),2,0],36)},
+  boom_town(sh,t,u){setWorld('salt');town.visible=true;fx.visible=true;const cx=-66+u*5.2;car.position.x=cx;car.roll(u*40);streak(t,1,10);
+   bcone.visible=true;bcone.position.set(cx-14,.6,0);bcMat.uniforms.t.value=t;bcMat.uniforms.a.value=.22;
+   const tb=[];for(const p of panes){const wx=p.hz.position.x+p.base.x;const reach=cx-wx-Math.abs(p.hz.position.z)*1.2;p.p.visible=reach<0;if(reach>=0)tb.push([wx,p.base.y,p.hz.position.z+p.base.z,reach/5.2,p.hz.position.z])}
+   if(tb.length)shards.set((i,[a,b,c,d,e])=>{const w=tb[i%tb.length];const q=w[3];if(q>3)return null;const s=w[2]>0?-1:1;const roof=i%3==0;
+    if(roof)return[[w[0]+(a-.5)*6,4.6+q*(1+d*2),w[4]+(b-.5)*5],[.9,.85,.75,.5*(1-q/3)]];return[[w[0]+(a-.5)*1.4+(c-.5)*q*5,w[1]+(b-.5)*1+q*(2+d*3)-9*q*q,w[2]+s*q*(3+6*e)],[.85,.95,1,1-q/3]]});
+   shards.material.size=.35;st.look([cx-10,14,36],[cx-3,2,0],34)},
   salt_track_hot(sh,t,u){setWorld('salt');drive(sh,t);dustAt(t,1,60,2);streak(t,1,12);heatMat.uniforms.heat.value=.25+.35*ss(u/dur(sh));heatMat.uniforms.t.value=t;look([4.8,.9,4.4],[.6,.7,0],30);st.shake(.03,t)},
   heat_gauge(sh,t,u){setWorld('salt');drive(sh,t);dustAt(t,1,60,2);streak(t,1,12);const p=u/dur(sh);heatMat.uniforms.heat.value=p<.3?.2:p<.6?.5:.85;heatMat.uniforms.t.value=t;look([3.8,.9,5.6],[-.4,.8,0],30);st.shake(.02,t)},
   melt(sh,t,u){setWorld('salt');drive(sh,t);dustAt(t,1,60,2);streak(t,1,12);const k=ss(u/4);heatMat.uniforms.heat.value=.6+.35*k;heatMat.uniforms.t.value=t;sparksAt(t,k,{len:18});car.body.scale.set(1,1-.06*k,1);car.paint.color.lerp(new T.Color(0x3a0a06),k*.7);debrisAt(sh.start+2,t);const a=.4+u*.02;look([cos(a)*7,1.1,sin(a)*7],[-.6,.8,0],32);st.bloom.strength=.45;st.bloom.threshold=.88;st.shake(.03,t)},
