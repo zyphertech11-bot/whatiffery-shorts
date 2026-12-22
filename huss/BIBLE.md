@@ -78,6 +78,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town10 | Wave back at someone who wasn't waving at you and you have to move in with them; Kevin is homeless since town09 and WANTS to | Posted 21 Dec, 12:53 pm NY |
 | town11 | Say "I'm five minutes away" and you must arrive in EXACTLY five minutes (early is also illegal) or the duck tows your house; Kevin says it to Grandma from the bath | Posted 21 Dec, 6:54 pm NY |
 | town12 | Walk into a room and forget why, and you have to live there forever; Grandma's flambe set Kevin's pile on fire and he needs the extinguisher from Linda's kitchen | Posted 22 Dec, 12:53 pm NY |
+| town13 | Don't answer a text in three seconds and your phone explodes; Kevin's first job interview, with the Fridge, who bans phones | Ready, goes out 22 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -152,6 +153,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Kevin now lives in the street, with a LIVES HERE stamp on his hoodie. His pile is still on fire. Steve lives in his closet.
 - Engine lessons: (1) audio.py bunches caption word times on long lines; `fixwords.py` in town12 holds a pocketsphinx alignment of every line (run it after audio.py). (2) To blow ragdolls out through a wall, lift them above whatever they are lying on and pin z in front of the counter in the same step as the blast velocity, or they stay snagged inside. (3) A camera placed inside a closed set can end up staring into a prop: keep exterior cameras on the road side of the facade. (4) Scene-add loop after ALL props, including particles made late in build().
 
+### What town13 did (do not repeat)
+- Structure: Greg2 reads "quick question" from his boss, hesitates, his phone explodes and throws him onto a car while the duck times it (frame 1, physics) > Kevin runs in from his burning pile: "So I need a job. My house burned down." > Fridge, at a desk in the street: "No phones in my interview." > "Sir, I don't even OWN a phone." BZZZT > "Then why is your hoodie buzzing?" / "That's my heart." (types "hi" to Grandma under the desk, 0.1 s left) > "So. Why should I hire you?" / Grandma texts "love you sweetie xx" > Kevin, replying: "Love you, bye!" > "...Did you just 'love you, bye' me?" > "Okay. Thumbs up. Nobody replies to a thumbs up." > Grandma at the pile: "What's the thumb mean? I'll ask the family chat!" (FAMILY 2 (REAL), 2,417 members) > "No! That's the whole fucking TOWN!" > the Fridge's door opens, Baby Fridge: "Daddy! Grandma added you!" > every reply is a new text, six townies' phones pop on the pavements (HUSS, physics) > twist, the phone-hater saves everyone: "Phones in the fridge! No signal in here!" (the town throws its phones into him, SLAM, unread 0) > "You saved us! ...Did I get the job?" > Baby Fridge, inside: "Daddy! I found the wifi!" > the fridge goes off: he backflips into the air, the door, desk, chair, 70 phones and Kevin fly (HUSS, physics) > the Fridge lands upright, scorched, door gone: "...We'll text you." > Kevin in a heap of phones, BZZZT, FROM: BOSS (MR. FRIDGE) "quick question", REPLY IN 3 > "...Oh, fuck." > loop.
+- HUSS is the town's "left on read" chant (sign: LEFT ON READ = HUSS! (3 SECONDS)), shouted whenever a phone goes off.
+- Counter: REPLY IN (Greg's 3.0 countdown, BOOM, then Kevin's countdowns, SENT, GRANDMA CHAT OVER), then UNREAD climbing 2,417 > 48K > 610K > 5.8M > 9.9M+, UNREAD (NO SIGNAL) 0, UNREAD (WIFI) 9.9M+, PHONES LEFT 0, REPLY IN 3.0 again; vs GREG2 IS (READING, AIRBORNE), then KEVIN'S INTERVIEW (GREAT, HE LIED, "HEART", AWKWARD, FIXED, OH NO, FAMILY?!, SAVED!, HIRED??, OH NO, BLEW UP, "TEXT YOU"). Board values must stay under about 9 characters or they run into each other.
+- New set and props: the job interview desk in the middle of the street (desk, blue chair, MR. FRIDGE HEAD OF JOBS nameplate, JOB INTERVIEWS (ONE JOB. THIS ONE.) and NO PHONES (I MEAN IT) signs, FREE WIFI (EVERYWHERE) (FOREVER) sign); the Fridge now has a working door hinged on his right (`door`, dark lit inside), a note on it (EMPLOYEE OF THE MONTH: ME), soot after the blast; phones in hands (`hold()`), the duck's stopwatch, explosion balls (`blast()`), a heap of phones. Baby Fridge stands inside the Fridge (local z .72, scale .42).
+- Relatable lines: "love you, bye" to the wrong person, a thumbs up to end a chat, Grandma asking the family chat what an emoji means, "quick question" from the boss, "we'll text you" after an interview.
+- Kevin applied for the town's only job; whether he got it is a running mystery (his new boss has "a quick question"). The Fridge is scorched with no door; Baby Fridge has found the wifi. Kevin still lives in the street and his pile still burns.
+- Engine lessons: (1) A character placed with `place()` after `rag()` in the same frame needs `reset()` first, or its parts stay where the ragdoll left them. (2) To see Kevin's face across a desk, the camera must go round the fridge's side (x about -4.6), not over it. (3) Head turns can't show a face to a camera behind the character; move the action toward the camera instead (Kevin runs in from his pile toward the lens).
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -214,6 +224,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Whoever says "let me know if you need anything" has to do the next thing you ask. Kevin says it to the Mountain.
 - Every "I'll just rest my eyes for five minutes" puts you to sleep for exactly five years. Grandma says it at dinner.
 - (used in town12) If you walk into a room and forget why, you have to live there.
+- (used in town13) Don't answer a text in three seconds and your phone explodes.
+- Whoever says "quick question" has to ask a quick question: one word, or the duck tows the question. The Fridge has one for Kevin.
+- Everyone must leave a voice note instead of texting, and voice notes play out loud from every phone in town. Grandma's is 11 minutes long.
+- The town's only job is Head of Jobs, and the Fridge won't retire. Kevin tries to get him fired.
+- If you say "I'll do it tomorrow", tomorrow never comes for you: you live the same day forever. Kevin has a dentist appointment.
+- Whoever replies "k" has to wear a giant K costume for a week. Grandma replies "k." with a full stop.
 - Whoever says "I'm not even hungry" has to watch everyone else eat, from a chair on the roof. Kevin smells Grandma's cooking.
 - If you say "after this one" you must stop after that one, or the episode keeps playing in real life. Kevin is on episode 400.
 - Every "I'm almost done" adds an hour to whatever you're doing. Kevin is almost done in the shower.
@@ -257,3 +273,8 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - You Have to Hang Out Sometime (town09, about 24 hours): 1,662 views, 20 likes, 1 share, 1 save, 21.7 s average watch.
 - You Have to Hold the Door (town08, about 30 hours): 1,751 views, 32 likes, 1 save, 20.4 s average watch.
 - Hint, not a rule: town10 opened on a stranger's furniture flying across the street before Kevin's problem was clear; town08 and town09, which got the most likes, opened on a habit in one picture. town12 opens on one picture (a man stamped LIVES HERE NOW in a closet) and Kevin's problem (his pile is on fire) by 5 s.
+
+## Numbers (22 Dec, 1 pm New York)
+- You Have to Be Exactly Five Minutes Away (town11, about 18 hours): 1,879 views, 1,211 reach, 15 likes, 0 comments, 0 shares, 1 save, 23.4 s average watch on a 38 s video. Best watch time since town05.
+- If You Wave Back, You Move In (town10, about 24 hours): 1,637 views, 8 likes, 0 shares, 15.8 s average watch.
+- Hint, not a rule: town11 put the ticking ETA counter on screen right away and kept the habit angle; it held people longest of the recent videos. town13 runs a 3-second REPLY IN countdown from frame 1 and stacks texting habits everybody has ("love you, bye", the thumbs up, Grandma in the family chat). Shares and comments are still zero.

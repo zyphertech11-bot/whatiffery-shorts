@@ -1,0 +1,525 @@
+{
+ "number": "town13",
+ "title": "In This Town, If You Don't Answer in Three Seconds, Your Phone Explodes",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you don't answer a text in three seconds... your phone EXPLODES.",
+   "speed": 0.82,
+   "gap": 0.05,
+   "say": "In this town, if you don't answer a text in three seconds, your phone explodes."
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.2
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "So I need a job. My house burned down.",
+   "speed": 0.84,
+   "gap": 0.1,
+   "say": "So I need a job. My house burned down."
+  },
+  {
+   "id": "a3",
+   "who": "fridge",
+   "text": "No phones in my interview.",
+   "speed": 0.92,
+   "gap": 0.1
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Sir, I don't even OWN a phone.",
+   "speed": 0.84,
+   "gap": 0.5,
+   "say": "Sir, I don't even own a phone."
+  },
+  {
+   "id": "b1",
+   "who": "fridge",
+   "text": "Then why is your hoodie buzzing?",
+   "speed": 0.9,
+   "gap": 0.1
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "That's my heart.",
+   "speed": 0.8,
+   "gap": 0.35,
+   "say": "That's my heart."
+  },
+  {
+   "id": "b3",
+   "who": "fridge",
+   "text": "So. Why should I hire you?",
+   "speed": 0.9,
+   "gap": 0.08,
+   "say": "So. Why should I hire you?"
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "Love you, bye!",
+   "speed": 0.86,
+   "gap": 0.4,
+   "say": "Love you, bye!"
+  },
+  {
+   "id": "b5",
+   "who": "fridge",
+   "text": "...Did you just \"love you, bye\" me?",
+   "speed": 0.88,
+   "gap": 0.12,
+   "say": "Did you just love you bye me?"
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Okay. Thumbs up. Nobody replies to a thumbs up.",
+   "speed": 0.8,
+   "gap": 0.12,
+   "say": "Okay. Thumbs up. Nobody replies to a thumbs up."
+  },
+  {
+   "id": "c2",
+   "who": "grandma",
+   "text": "What's the thumb mean? I'll ask the family chat!",
+   "speed": 0.84,
+   "gap": 0.1,
+   "say": "What's the thumb mean? I'll ask the family chat!"
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "No! That's the whole fucking TOWN!",
+   "speed": 0.86,
+   "gap": 0.1,
+   "say": "No! That's the whole fucking town!"
+  },
+  {
+   "id": "c4",
+   "who": "baby",
+   "text": "Daddy! Grandma added you!",
+   "speed": 0.8,
+   "gap": 0.08,
+   "say": "Daddy! Grandma added you!"
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.25
+  },
+  {
+   "id": "d1",
+   "who": "fridge",
+   "text": "Phones in the fridge! No signal in here!",
+   "speed": 0.9,
+   "gap": 0.9,
+   "say": "Phones in the fridge! No signal in here!"
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "You saved us! ...Did I get the job?",
+   "speed": 0.84,
+   "gap": 0.25,
+   "say": "You saved us! Did I get the job?"
+  },
+  {
+   "id": "d3",
+   "who": "baby",
+   "text": "Daddy! I found the wifi!",
+   "speed": 0.8,
+   "gap": 0.05,
+   "say": "Daddy! I found the wifi!"
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 2.1
+  },
+  {
+   "id": "e1",
+   "who": "fridge",
+   "text": "...We'll text you.",
+   "speed": 0.86,
+   "gap": 0.5,
+   "say": "We'll text you."
+  },
+  {
+   "id": "e2",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "speed": 0.8,
+   "gap": 0.1,
+   "say": "Oh, fuck."
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "buzz",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 1.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 2.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 2.8,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "boom",
+   "dt": -0.05,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "crash",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.9,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "sign",
+   "dt": -0.1,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "buzz",
+   "dt": 0.02,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "buzz",
+   "dt": 0.5,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b2",
+   "fx": "pop",
+   "dt": 0.3,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "buzz",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b4",
+   "fx": "pop",
+   "dt": 0.1,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "b5",
+   "fx": "crickets",
+   "dt": 0.02,
+   "g": 0.22,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "whoosh",
+   "dt": 1.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "ding",
+   "dt": 1.3,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c2",
+   "fx": "pop",
+   "dt": 1.4,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c2",
+   "fx": "buzz",
+   "dt": 0.05,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "buzz",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "buzz",
+   "dt": 0.7,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "buzz",
+   "dt": 1.0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "buzz",
+   "dt": -0.05,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "boom",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.3,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "boom",
+   "dt": 0.45,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.6,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 0.7,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.85,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "whoosh",
+   "dt": 0.0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "whoosh",
+   "dt": 0.25,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": 0.75,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": -0.4,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "buzz",
+   "dt": 0.2,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "riser",
+   "dt": -0.9,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.65,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.05,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.15,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.6,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.3,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.6,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.8,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 2.2,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "e1",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "e2",
+   "fx": "buzz",
+   "dt": -0.55,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "e2",
+   "fx": "buzz",
+   "dt": -0.05,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "e2",
+   "fx": "beep",
+   "dt": 0.15,
+   "g": 0.25,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "b5",
+   "b5"
+  ],
+  [
+   "e1",
+   "e1"
+  ]
+ ],
+ "tail": 0.6
+}
