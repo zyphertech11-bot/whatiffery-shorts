@@ -77,6 +77,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town09 | Say "we should hang out sometime" and you legally have to; Kevin says it to everyone to end conversations and just wants his pizza | Posted 20 Dec, 6:53 pm NY |
 | town10 | Wave back at someone who wasn't waving at you and you have to move in with them; Kevin is homeless since town09 and WANTS to | Posted 21 Dec, 12:53 pm NY |
 | town11 | Say "I'm five minutes away" and you must arrive in EXACTLY five minutes (early is also illegal) or the duck tows your house; Kevin says it to Grandma from the bath | Posted 21 Dec, 6:54 pm NY |
+| town12 | Walk into a room and forget why, and you have to live there forever; Grandma's flambe set Kevin's pile on fire and he needs the extinguisher from Linda's kitchen | Ready, goes out 22 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -142,6 +143,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Relatable lines: texting "five minutes away" from the bath/bed, and sitting outside in the car so you're not early. The caption asks which one you are.
 - Engine lessons: the portrait frame is narrow (at distance 13 only about 5.4 units are visible across), so two-shots need the characters staggered in depth. A camera inside a shop (|x| > 11) shows grey. The engine put a1's caption words in the wrong places; `fixwords.py` in town11 rewrites word times from a pocketsphinx alignment after audio.py.
 
+### What town12 did (do not repeat)
+- Structure: the duck stamps LIVES HERE NOW on BigSteve42's forehead; the last thing left on his towed lot is his closet, and a shelf of towels falls on him (frame 1, physics) > Grandma is cooking at Kevin's pile (town11 callback): "It's flambé, sweetie!" (the whole pile is on fire) > Kevin runs to Linda's chanting "fire extinguisher, fire extinguisher" > Linda: "Steve lives in his closet now!" / "Ha! What a total idiot." (he walks into her kitchen backwards, laughing) > "...Why did I come in here?" with the extinguisher on the wall right behind his head (label: BEHIND YOU) > the duck rises out of the sink: "You tell me." > "It started with F!" / "A fork? A fridge? A fish?" / "...Fuck?" / "That's not a reason. That's a mood." > stamp (HUSS) > "Did ANYONE in here remember why they came in?" (every cupboard bursts open: people living in the pantries, the fridge, the oven, under the sink, the upper cabinets) > duck reads his clipboard: "Fire extinguisher. Fire extinguisher. Fire extinguisher. All of them." > "I remember!" / "So does everybody." > everyone dives at it (HUSS), it goes off like a rocket, pinballs round the kitchen and blows the front wall out with everybody in it (physics) > on the road: "We're free!" > "...Wait. Why did we come outside?" (the burning pile right behind him) > duck: "Welcome home." > loop.
+- HUSS is the duck's LIVES HERE NOW stamp, then the charge at the extinguisher.
+- Counter: PILE ON FIRE (12% climbing to 100%) vs KEVIN CAME FOR (EXTINGUISHER eroding letter by letter while Linda talks: EXTINGUI..., EXTIN..., F..., ???, F???, FUCK?), then KEVIN LIVES IN: THE KITCHEN, EXTINGUISHER! (green), FREE!, ???, KEVIN LIVES IN: THE STREET.
+- New sets and props: Linda's house whose front wall is 53 loose blocks (`blocks` in town12/shots.js) that is also the kitchen's back wall, so it can be blown out; the kitchen (counter and sink, upper cabinets, oven with drop door, fridge, two pantries, all with opening doors); small residents in cupboards (Blocky at scale .42-.5); the fire extinguisher prop that becomes a kinematic rocket on a CatmullRom path with a foam trail; fire (`fire()`, flickering emissive cones) and a smoke column (`smoke()`); Grandma's stove and flaming pan; Steve's lone closet; the LIVES HERE stamp mark (Kevin wears it on his hoodie from now on).
+- Relatable line: walking into a room and forgetting why, and the "say it over and over so you don't forget" chant that one bit of gossip wipes out.
+- Kevin now lives in the street, with a LIVES HERE stamp on his hoodie. His pile is still on fire. Steve lives in his closet.
+- Engine lessons: (1) audio.py bunches caption word times on long lines; `fixwords.py` in town12 holds a pocketsphinx alignment of every line (run it after audio.py). (2) To blow ragdolls out through a wall, lift them above whatever they are lying on and pin z in front of the counter in the same step as the blast velocity, or they stay snagged inside. (3) A camera placed inside a closed set can end up staring into a prop: keep exterior cameras on the road side of the facade. (4) Scene-add loop after ALL props, including particles made late in build().
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -203,6 +213,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Saying "I'm five minutes away" again resets your clock, so the whole town has been five minutes away for a year. The duck finally checks.
 - Whoever says "let me know if you need anything" has to do the next thing you ask. Kevin says it to the Mountain.
 - Every "I'll just rest my eyes for five minutes" puts you to sleep for exactly five years. Grandma says it at dinner.
+- (used in town12) If you walk into a room and forget why, you have to live there.
+- Whoever says "I'm not even hungry" has to watch everyone else eat, from a chair on the roof. Kevin smells Grandma's cooking.
+- If you say "after this one" you must stop after that one, or the episode keeps playing in real life. Kevin is on episode 400.
+- Every "I'm almost done" adds an hour to whatever you're doing. Kevin is almost done in the shower.
+- The person who says "we should do this more often" has to host it every week. Kevin lives in the street.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
@@ -236,3 +251,9 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - You Have to Hang Out Sometime (town09, about 18 hours): 1,662 views, 1,229 reach, 20 likes, 0 comments, 1 share, 1 save, 21.7 s average watch on a 41.4 s video. First share on a town video in days.
 - You Have to Hold the Door (town08, about 24 hours): 1,751 views, 1,227 reach, 32 likes, 0 comments, 0 shares, 1 save, 20.4 s average watch.
 - Hint, not a rule: every-day habit premises hold at 1,600-2,000 views and 20-32 likes; watch time sits at 20-22 s. town11 keeps the habit angle (texting "5 min away" from the bath, waiting in the car so you're not early), opens on a towed house with furniture falling out, and puts a ticking ETA counter on screen from 5 s.
+
+## Numbers (21 Dec, 7 pm New York)
+- If You Wave Back, You Move In (town10, about 6 hours): 1,622 views, 1,234 reach, 8 likes, 0 comments, 0 shares, 0 saves, 15.9 s average watch on a 33.1 s video. Views held but likes and watch time dropped.
+- You Have to Hang Out Sometime (town09, about 24 hours): 1,662 views, 20 likes, 1 share, 1 save, 21.7 s average watch.
+- You Have to Hold the Door (town08, about 30 hours): 1,751 views, 32 likes, 1 save, 20.4 s average watch.
+- Hint, not a rule: town10 opened on a stranger's furniture flying across the street before Kevin's problem was clear; town08 and town09, which got the most likes, opened on a habit in one picture. town12 opens on one picture (a man stamped LIVES HERE NOW in a closet) and Kevin's problem (his pile is on fire) by 5 s.

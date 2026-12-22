@@ -1,0 +1,486 @@
+{
+ "number": "town12",
+ "title": "In This Town, If You Forget Why You Walked In, You Live There",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you walk into a room and forget why... you have to LIVE there. Forever.",
+   "say": "In this town, if you walk into a room and forget why, you have to live there. Forever.",
+   "speed": 0.82,
+   "gap": 0.05
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.2
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "So Grandma's cooking dinner at my place.",
+   "say": "So Grandma is cooking dinner at my place.",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "a3",
+   "who": "grandma",
+   "text": "It's flamb\u00e9, sweetie!",
+   "say": "It's flambay, sweetie!",
+   "speed": 0.74,
+   "gap": 0.1
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "That's my whole fucking HOUSE!",
+   "say": "That is my whole fucking house!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Fire extinguisher. Fire extinguisher. Fire extinguisher.",
+   "say": "Fire extinguisher, fire extinguisher, fire extinguisher.",
+   "speed": 0.92,
+   "gap": 0.1
+  },
+  {
+   "id": "b2",
+   "who": "linda",
+   "text": "Kevin! Did you hear? Steve lives in his closet now!",
+   "speed": 0.88,
+   "gap": 0.1
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "Ha! What a total idiot.",
+   "speed": 0.82,
+   "gap": 0.55,
+   "say": "Ha! What a total idiot."
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "...Why did I come in here?",
+   "say": "Why did I come in here?",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "c2",
+   "who": "duck",
+   "text": "You tell me.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "It started with F!",
+   "say": "It started with an F!",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "A fork? A fridge? A fish?",
+   "say": "A fork? A fridge? A fish?",
+   "speed": 0.74,
+   "gap": 0.25
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "...Fuck?",
+   "say": "Fuck?",
+   "speed": 0.78,
+   "gap": 0.35
+  },
+  {
+   "id": "c6",
+   "who": "duck",
+   "text": "That's not a reason. That's a mood.",
+   "say": "That's not a reason. That's a mood.",
+   "speed": 0.72,
+   "gap": 0.08
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.2
+  },
+  {
+   "id": "d1",
+   "who": "kevin",
+   "text": "Did ANYONE in here remember why they came in?",
+   "say": "Did anyone in here remember why they came in?",
+   "speed": 0.84,
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "who": "duck",
+   "text": "Fire extinguisher. Fire extinguisher. Fire extinguisher. All of them.",
+   "say": "Fire extinguisher. Fire extinguisher. Fire extinguisher. All of them.",
+   "speed": 0.8,
+   "gap": 0.1
+  },
+  {
+   "id": "d3",
+   "who": "kevin",
+   "text": "FIRE EXTINGUISHER! I remember!",
+   "say": "Fire extinguisher! I remember!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "d4",
+   "who": "duck",
+   "text": "So does everybody.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 2.2
+  },
+  {
+   "id": "e1",
+   "who": "kevin",
+   "text": "We remembered! We're free!",
+   "say": "We remembered! We're free!",
+   "speed": 0.84,
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "kevin",
+   "text": "...Wait. Why did we come outside?",
+   "say": "Wait. Why did we come outside?",
+   "speed": 0.84,
+   "gap": 0.4
+  },
+  {
+   "id": "e3",
+   "who": "duck",
+   "text": "Welcome home.",
+   "speed": 0.76,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 0.15,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 0.6,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 1.0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 1.35,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "rumble",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "whoosh",
+   "dt": 1.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "crash",
+   "dt": 0.7,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "gasp",
+   "dt": 1.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c2",
+   "fx": "splash",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "c2",
+   "fx": "plop",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "pop",
+   "dt": 0.12,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "pop",
+   "dt": 0.5,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "pop",
+   "dt": 1.2,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "crash",
+   "dt": 0.08,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "creak",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": 0.2,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "ding",
+   "dt": -0.05,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.21,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.42,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.63,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.3,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.37,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "screech",
+   "dt": 0.4,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.5,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.9,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.42,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.45,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.7,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 2.0,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 2.3,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crickets",
+   "dt": 0.15,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "riser",
+   "dt": -0.6,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "e2",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "e3",
+   "fx": "thud",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "e3",
+   "fx": "pop",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "c5",
+   "c5"
+  ]
+ ],
+ "tail": 0.6
+}
