@@ -80,6 +80,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town12 | Walk into a room and forget why, and you have to live there forever; Grandma's flambe set Kevin's pile on fire and he needs the extinguisher from Linda's kitchen | Posted 22 Dec, 12:53 pm NY |
 | town13 | Don't answer a text in three seconds and your phone explodes; Kevin's first job interview, with the Fridge, who bans phones | Posted 22 Dec, 6:54 pm NY |
 | town14 | Don't laugh at a joke within two seconds and the floor eats you; Kevin asks his new boss for a raise because he lives in a fire | Posted 23 Dec, 12:54 pm NY |
+| town15 | Nobody takes the last slice (one has sat on the town table since 1987); Kevin has not eaten in three days because he lives in a hole | Ready, goes out 23 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -172,6 +173,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - The whole town now lives underground with Kevin (a heap); the Fridge is stuck in a hole in the street with only his face out; Kevin is fired. His pile still burns up above.
 - Engine lessons: (1) To drop dolls through the floor, remove the Sim's ground (`sim.w.removeCollider(sim.ground,false)`) and let them fall below the road; the road plane hides them. Give audience dolls collision groups 0x00020000 so neighbours don't explode. (2) To start a doll facing the stage (-z), mirror every part's position about the doll centre AND rotate each part 180 degrees about y, or the joints snap. (3) Trapdoor pits need an unlit (MeshBasic) black, or they read as grey tiles. (4) A camera above the stage must sit in front of the curtain valance. (5) A held sign must point almost straight up (aim x about 0.06) or it leaves the narrow portrait frame. (6) pocketsphinx cannot hear the Fridge's "fired" in any reading; it is clear with captions and the FIRED punch-in. The duck's "That's a joke" is mush; "That one's a joke" is clear.
 
+### What town15 did (do not repeat)
+- Structure: the whole town at one long table in the street, staring at one mouldy slice under a glass dome (LAST SLICE (SINCE 1987), a fly that lives on it); Steve stands up and reaches, the duck (SLICE SECURITY) slaps his hand and he flies backwards off the table onto the pavement (frame 1, physics) > HUSS (shame) > Kevin rises out of the trapdoor at the head of the table (town14 callback, sign KEVIN'S HOUSE): "I haven't eaten in three days, because I live in a hole" > "So... does anybody want that?" > Grandma lifts the dome: "Oh, you have it, sweetie." > "Thanks!" > the whole table turns and stares (HUSS, shame) > duck: "She said you could have it. Nobody said TAKE it." > "Fine! I'll just take half." (CHOP) > Linda: "Great. Now there's two last slices." > "Then half of that! And that! And THAT!" (counter 4, 8, 16 ... 4,096; the slice becomes a carpet of crumbs) > duck: "Congratulations. Four thousand last slices." > twist: the Fridge, still stuck in his hole (town14): "Order a NEW pizza. Then it's not the last slice." / "Holy shit, you're a genius!" / "I'm stuck in a hole, Kevin. I've had time." > Kevin yells "One large pizza! FAST!" and the duck pops up next to him with the box: "One large pizza." > the lid opens, so the old crumbs are no longer the last slices: the whole town charges (HUSS) over the table and flattens Kevin (physics, 12 ragdolls pile up, the duck and the box fly) > Kevin under the pile: "I didn't get a fucking CRUMB!" > Grandma puts the box down next to his face: "There's one left, sweetie." > the duck lowers the dome over it: "Last slice. Nobody touches it." (LAST SLICE (SINCE TODAY)) > loop.
+- HUSS is the town's shame chant (sign: TOUCH IT = HUSS! (SHAME)) and then the charge.
+- Counter: LAST SLICE (FROM 1987, OFFERED, UNTAKEN), LAST SLICES (2 ... 4,096, 0, 1) vs STEVE IS (REACHING, SHAMED), KEVIN ATE (NOTHING, ALMOST!, NOTHING, ..., A FOOT, 0 CRUMBS, NOTHING), PIZZA IN (30 MIN, 0.4 SEC).
+- New set and props: the town dinner table down the middle of the street (28.6 long, 14 seats with plates, cups and blue chairs), the 1987 slice (`tri()` extruded wedge with mould and pepperoni, two halves, then up to 4,096 instanced crumbs, `setCrumbs()`), the glass dome and plaque, the fly, the pizza box with a hinged lid (PIZZA (NOT 1987)) and a fresh slice, the knife in Kevin's hand, Kevin's FIRED badge (from town14). Signs: TOWN DINNER EVERY NIGHT (SAME PIZZA), DAYS SINCE ANYONE ATE: 14,235.
+- Relatable lines: nobody taking the last slice, "does anybody want that?" while already reaching, "no, YOU have it", cutting the last piece in half again and again. The caption asks: take it, or cut it in half until it's crumbs?
+- Kevin still lives in the hole under the street (KEVIN'S HOUSE); the Fridge is still stuck in his; the duck is now also the pizza delivery guy. Steve is lying on the pavement.
+- Engine lessons: (1) `turn(dolls,cx,cz,angle)` in town15/shots.js rotates a whole ragdoll about its centre (positions and rotations), so dolls can start facing any way, e.g. seated at a table. (2) A lying Kevin is just `K.g.rotation.set(PI/2,PI,0)` (head towards +z, face up) plus a fixed cuboid collider where he lies, so the pile lands on him; `hideNear()` hides any doll near his head or between the camera and his face. (3) Side cameras along the street (x about 8) frame a lying character plus someone standing next to him far better than cameras along z. (4) The duck cannot say "pizza's here" or "your pizza" (comes out as "body"); "One large pizza" is clear. "Nobody touch it" came out as "talked shit"; "Nobody touches it" is clear.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -236,6 +246,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - (used in town12) If you walk into a room and forget why, you have to live there.
 - (used in town13) Don't answer a text in three seconds and your phone explodes.
 - (used in town14) If you don't laugh at a joke within two seconds, the floor eats you.
+- (used in town15) Nobody takes the last slice.
+- Whoever says "I'll just have a bite of yours" has to give a bite of themselves back. Grandma just took a bite of Kevin's sandwich.
+- If you say "I'm not even that tired" you are not allowed to sleep until you prove it. Kevin says it at 3 am.
+- Everyone must split the bill exactly evenly, to the crumb. Kevin only had water.
+- Whoever says "I'll be quick" in the shower has a stopwatch duck in there with them.
 - Everyone underground has to tell one joke to get back up, and the duck judges. Kevin only knows the chicken one.
 - Whoever says "no offence, but" gets launched by their offence. Grandma says it before every sentence.
 - If you say "I'm fine" while not fine, a giant FINE sign follows you around. Kevin is very not fine.
@@ -300,3 +315,9 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - You Have to Be Exactly Five Minutes Away (town11, about 24 hours): 1,879 views, 15 likes, 0 shares, 1 save, 23.4 s average watch.
 - If You Wave Back, You Move In (town10, about 30 hours): 1,637 views, 8 likes, 0 shares, 15.8 s average watch.
 - town13 posted at 6:54 pm NY. town14 keeps a habit everybody has (fake laughing at the boss) and a 2-second countdown in frame 1.
+
+## Numbers (23 Dec, 1 pm New York)
+- If You Don't Answer in Three Seconds (town13, about 18 hours): 1,594 views, 1,223 reach, 20 likes, 0 comments, 1 share, 1 save, 20.9 s average watch.
+- If You Forget Why You Walked In (town12, about 24 hours): 1,371 views, 1,018 reach, 21 likes, 0 comments, 1 share, 18.0 s average watch. It caught up after the slow start seen at 6 hours.
+- If You Wave Back (town10): 1,638 views, 8 likes. Exactly Five Minutes (town11): 1,879 views, 15 likes, 23.4 s.
+- Hint, not a rule: views sit at 1,400-1,900 and likes at 15-30; town12 and town13 each got a share. town15 goes for the most universal food habit (the last slice) with a "tag the friend who says no, YOU have it" caption.

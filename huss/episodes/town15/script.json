@@ -1,0 +1,459 @@
+{
+ "number": "town15",
+ "title": "In This Town, Nobody Takes the Last Slice",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, nobody takes the last slice. That one's been there since 1987.",
+   "say": "In this town, nobody takes the last slice. That one's been there since nineteen eighty-seven.",
+   "speed": 0.84,
+   "gap": 0.05
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I haven't eaten in three days, because I live in a HOLE.",
+   "say": "And I haven't eaten in three days, because I live in a hole.",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "So... does anybody want that?",
+   "say": "So. Does anybody want that?",
+   "speed": 0.82,
+   "gap": 0.15
+  },
+  {
+   "id": "a4",
+   "who": "grandma",
+   "text": "Oh, you have it, sweetie.",
+   "speed": 0.86,
+   "gap": 0.08
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Thanks!",
+   "speed": 0.86,
+   "gap": 0.05
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.35
+  },
+  {
+   "id": "a6",
+   "who": "duck",
+   "text": "She said you could have it. Nobody said TAKE it.",
+   "say": "She said you could have it. Nobody said take it.",
+   "speed": 0.76,
+   "gap": 0.15
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Fine! I'll just take HALF.",
+   "say": "Fine! I'll just take half.",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "b2",
+   "who": "linda",
+   "text": "Great. Now there's TWO last slices.",
+   "say": "Great. Now there's two last slices.",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "Then half of that! And that! And THAT!",
+   "say": "Then half of that! And that! And that!",
+   "speed": 0.9,
+   "gap": 0.35
+  },
+  {
+   "id": "b4",
+   "who": "duck",
+   "text": "Congratulations. Four thousand last slices.",
+   "speed": 0.76,
+   "gap": 0.3
+  },
+  {
+   "id": "c1",
+   "who": "fridge",
+   "text": "Kevin. Order a NEW pizza. Then it's not the last slice.",
+   "say": "Kevin. Order a new pizza. Then it's not the last slice.",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "Holy shit, you're a genius!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "c3",
+   "who": "fridge",
+   "text": "I'm stuck in a hole, Kevin. I've had time.",
+   "speed": 0.88,
+   "gap": 0.15
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "One large pizza! FAST!",
+   "say": "One large pizza! Fast!",
+   "speed": 0.86,
+   "gap": 0.08
+  },
+  {
+   "id": "c5",
+   "who": "duck",
+   "text": "One large pizza.",
+   "speed": 0.78,
+   "gap": 0.25
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 1.3
+  },
+  {
+   "id": "d1",
+   "who": "kevin",
+   "text": "I didn't get a fucking CRUMB!",
+   "say": "I didn't get a fucking crumb!",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "d2",
+   "who": "grandma",
+   "text": "There's one left, sweetie.",
+   "speed": 0.86,
+   "gap": 0.45
+  },
+  {
+   "id": "d3",
+   "who": "duck",
+   "text": "Last slice. Nobody touches it.",
+   "speed": 0.74,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 3.3,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 3.4,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "oof",
+   "dt": 3.45,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 4.15,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "creak",
+   "dt": -0.15,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a2",
+   "fx": "pop",
+   "dt": 0.08,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "thud",
+   "dt": 0.35,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "ding",
+   "dt": 0.25,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "a5",
+   "fx": "gasp",
+   "dt": 0.3,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": 0.55,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "thud",
+   "dt": 0.66,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 0.33,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 0.63,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 0.95,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.1,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.1800000000000002,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.26,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.34,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.4200000000000002,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.5,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.58,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.6600000000000001,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b4",
+   "fx": "ding",
+   "dt": 1.85,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "pop",
+   "dt": -0.08,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "whoosh",
+   "dt": -0.1,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "creak",
+   "dt": 1.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.62,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.62,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.7,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.75,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.9,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.05,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.35,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 1.5,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "d2",
+   "fx": "whoosh",
+   "dt": 1.0,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "ding",
+   "dt": 1.05,
+   "g": 0.2,
+   "edge": "start"
+  }
+ ],
+ "music_off": [
+  [
+   "h2",
+   "a6"
+  ]
+ ],
+ "tail": 0.8
+}
