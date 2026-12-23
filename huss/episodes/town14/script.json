@@ -1,0 +1,468 @@
+{
+ "number": "town14",
+ "title": "In This Town, If You Don't Laugh at a Joke in Two Seconds, the Floor Eats You",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if someone tells a joke, you have to laugh in two seconds... or the floor EATS you.",
+   "say": "In this town, if someone tells a joke, you have to laugh in two seconds. Or the floor eats you.",
+   "speed": 0.82,
+   "gap": 0.05
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.25
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "So I asked my new boss for a raise.",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "Sir, I need more money. I live in a FIRE.",
+   "say": "Sir, I need more money. I live in a fire.",
+   "speed": 0.82,
+   "gap": 0.15
+  },
+  {
+   "id": "a4",
+   "who": "duck",
+   "text": "That one's a joke.",
+   "speed": 0.74,
+   "gap": 0.35
+  },
+  {
+   "id": "a5",
+   "who": "fridge",
+   "text": "Ha. Ha. Ha. Very good.",
+   "say": "Ha. Ha. Ha. Very good.",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "text": "It's not a fucking joke! My grandma cooks on my BED!",
+   "say": "It's not a fucking joke! My grandma cooks on my bed!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.35
+  },
+  {
+   "id": "b1",
+   "who": "fridge",
+   "text": "Kevin, you're hilarious. Forget the raise. You're doing the show.",
+   "speed": 0.92,
+   "gap": 0.1
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "I'm not funny! I'm just POOR!",
+   "say": "I'm not funny! I'm just poor!",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "b3",
+   "who": "fridge",
+   "text": "Exactly.",
+   "speed": 0.86,
+   "gap": 0.35
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Um. Why did the chicken cross the road?",
+   "speed": 0.82,
+   "gap": 0.55
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "...To get to the other side.",
+   "say": "To get to the other side.",
+   "speed": 0.8,
+   "gap": 0.9
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "...Technically, that's a joke.",
+   "say": "Technically, that's a joke.",
+   "speed": 0.78,
+   "gap": 1.7
+  },
+  {
+   "id": "d1",
+   "who": "fridge",
+   "text": "Kevin. ...You're FIRED.",
+   "say": "Kevin. You're fired.",
+   "speed": 0.86,
+   "gap": 0.2
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "Ha! Good one, sir!",
+   "speed": 0.86,
+   "gap": 0.02
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "n": 2,
+   "gap": 0.35
+  },
+  {
+   "id": "d3",
+   "who": "fridge",
+   "text": "That wasn't a joke.",
+   "speed": 0.88,
+   "gap": 0.2
+  },
+  {
+   "id": "d4",
+   "who": "duck",
+   "text": "Your chicken was. And you didn't laugh.",
+   "speed": 0.78,
+   "gap": 0.12
+  },
+  {
+   "id": "e1",
+   "who": "kevin",
+   "text": "...Oh, shit.",
+   "say": "Oh, shit.",
+   "speed": 0.8,
+   "gap": 1.5
+  },
+  {
+   "id": "e2",
+   "who": "linda",
+   "text": "Hey, Kevin. Why don't eggs tell jokes?",
+   "speed": 0.9,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 0.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 1.79,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 2.29,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 2.79,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 3.29,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "plop",
+   "dt": 3.74,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 3.78,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 4.6,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "rustle",
+   "dt": 1.2,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "ding",
+   "dt": 0.25,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "beep",
+   "dt": 0.62,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "beep",
+   "dt": 0.0,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "a5",
+   "fx": "ding",
+   "dt": 0.05,
+   "g": 0.15,
+   "edge": "end"
+  },
+  {
+   "line": "a6",
+   "fx": "whoosh",
+   "dt": 1.0,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "a6",
+   "fx": "sign",
+   "dt": 1.7,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "ding",
+   "dt": 3.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": 2.95,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "thud",
+   "dt": -0.25,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.22,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "beep",
+   "dt": 0.1,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "beep",
+   "dt": 0.6,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "beep",
+   "dt": 1.1,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "beep",
+   "dt": 1.6,
+   "g": 0.22,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "plop",
+   "dt": 0.02,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "boom",
+   "dt": 0.04,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "whoosh",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "crash",
+   "dt": 0.2,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "thud",
+   "dt": 0.25,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "oof",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "thud",
+   "dt": 0.95,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "d3",
+   "fx": "crickets",
+   "dt": 0.05,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "plop",
+   "dt": -0.2,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "d4",
+   "fx": "boing",
+   "dt": 0.0,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "e1",
+   "fx": "plop",
+   "dt": 0.05,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "whoosh",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "thud",
+   "dt": 1.4,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "oof",
+   "dt": 1.45,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "e1",
+   "fx": "thud",
+   "dt": 1.6,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "e2",
+   "fx": "beep",
+   "dt": 0.08,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "e2",
+   "fx": "beep",
+   "dt": 0.58,
+   "g": 0.18,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "c2",
+   "c3"
+  ],
+  [
+   "d3",
+   "d3"
+  ]
+ ],
+ "tail": 0.7
+}

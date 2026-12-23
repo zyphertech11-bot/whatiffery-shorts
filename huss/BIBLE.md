@@ -79,6 +79,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town11 | Say "I'm five minutes away" and you must arrive in EXACTLY five minutes (early is also illegal) or the duck tows your house; Kevin says it to Grandma from the bath | Posted 21 Dec, 6:54 pm NY |
 | town12 | Walk into a room and forget why, and you have to live there forever; Grandma's flambe set Kevin's pile on fire and he needs the extinguisher from Linda's kitchen | Posted 22 Dec, 12:53 pm NY |
 | town13 | Don't answer a text in three seconds and your phone explodes; Kevin's first job interview, with the Fridge, who bans phones | Posted 22 Dec, 6:54 pm NY |
+| town14 | Don't laugh at a joke within two seconds and the floor eats you; Kevin asks his new boss for a raise because he lives in a fire | Ready, goes out 23 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -162,6 +163,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Kevin applied for the town's only job; whether he got it is a running mystery (his new boss has "a quick question"). The Fridge is scorched with no door; Baby Fridge has found the wifi. Kevin still lives in the street and his pile still burns.
 - Engine lessons: (1) A character placed with `place()` after `rag()` in the same frame needs `reset()` first, or its parts stay where the ragdoll left them. (2) To see Kevin's face across a desk, the camera must go round the fridge's side (x about -4.6), not over it. (3) Head turns can't show a face to a camera behind the character; move the action toward the camera instead (Kevin runs in from his pile toward the lens).
 
+### What town14 did (do not repeat)
+- Structure: Linda's egg joke ("Why don't eggs tell jokes? They'd crack up!"), Greg2 doesn't laugh, the LAUGH IN 2.0 countdown runs out and the trapdoor under him swallows him (frame 1, physics) > "So I asked my new boss for a raise" (town13 callback: he got the job, NEW GUY badge) > "Sir, I need more money. I live in a fire." > the duck, as joke judge, raises his JOKE paddle: "That one's a joke." > the Fridge has 2 seconds: "Ha. Ha. Ha. Very good." (dry) > "It's not a fucking joke! My grandma cooks on my bed!" (cut: Grandma frying an egg over Kevin's burning sleeping bag, waving) > the whole street laughs for free (HUSS, label NOBODY MADE THEM) > twist: "Kevin, you're hilarious. Forget the raise. You're doing the show." (poster TONIGHT ONLY: KEVIN! LIVE! (IN A FIRE)) > "I'm not funny! I'm just poor!" / "Exactly." > on stage in front of the whole town: "Um. Why did the chicken cross the road? ...To get to the other side." > silence, crickets, LAUGH IN 2.0 for 2,417 people > the duck in the front row: "...Technically, that's a joke." > GULP: every seat's trapdoor opens and the whole audience drops (physics) > the Fridge is too wide for his hole and stuck up to his face: "Kevin. You're fired." > "Ha! Good one, sir!" (Kevin's fake laugh is the HUSS) > "That wasn't a joke." > the duck pops out of a trapdoor on stage: "Your chicken was. And you didn't laugh." > "...Oh, shit." GULP > underground (DOWN HERE, PEOPLE WHO DID NOT LAUGH), Kevin lands on the heap of the whole town, Greg2 on a crate (DAY 1, EGG JOKE), Linda: "Hey, Kevin. Why don't eggs tell jokes?" LAUGH IN 2.0 > loop.
+- HUSS is the town's laugh: nervous onlookers (h1), the whole street laughing at Kevin's real life (h2), Kevin's fake laugh at his boss (h3). Sign: LAUGH = HUSS! (2 SECONDS).
+- Counter: LAUGH IN (Greg2's 2.0 countdown, GULP; FRIDGE: LAUGH IN, SAFE; FORCED TO LAUGH? NO; the audience countdown, GULP; KEVIN LAUGHED: FAKE, NO; KEVIN: GULP; LAUGH IN 2.0 again) vs GREG2 IS (BORED, EATEN), KEVIN'S RAISE (ASKING, A JOKE, NOPE, A SHOW?), AUDIENCE (2,417, 0), KEVIN IS (FIRED, EATEN), KEVIN LIVES (DOWN HERE).
+- New sets and props: trapdoors everywhere (`trap()` in town14/shots.js: two hinged flaps over an unlit black pit, `open(k)`); the duck's JOKE paddle (green disk on a stick, held in his right arm, `holdPad(u)`); the outdoor comedy stage in the street (red curtains, TONIGHT: KEVIN! banner, LAUGH OR ELSE neon, 2-DRINK MINIMUM (MILK), mic stand, spotlight cone), 20 blue seats on trapdoors plus two back rows; the underground room (DOWN HERE (PEOPLE WHO DID NOT LAUGH), POPULATION: 2,418, Greg2's crate); Kevin's burning sleeping bag (KEVIN'S BED); the RAISES jar on the desk; Kevin's NEW GUY badge.
+- Relatable lines: fake laughing at the boss's jokes, laughing at "you're fired", nobody taking your real problems seriously, the chicken joke bombing. The caption asks: fake laugh at the boss, or stare?
+- The whole town now lives underground with Kevin (a heap); the Fridge is stuck in a hole in the street with only his face out; Kevin is fired. His pile still burns up above.
+- Engine lessons: (1) To drop dolls through the floor, remove the Sim's ground (`sim.w.removeCollider(sim.ground,false)`) and let them fall below the road; the road plane hides them. Give audience dolls collision groups 0x00020000 so neighbours don't explode. (2) To start a doll facing the stage (-z), mirror every part's position about the doll centre AND rotate each part 180 degrees about y, or the joints snap. (3) Trapdoor pits need an unlit (MeshBasic) black, or they read as grey tiles. (4) A camera above the stage must sit in front of the curtain valance. (5) A held sign must point almost straight up (aim x about 0.06) or it leaves the narrow portrait frame. (6) pocketsphinx cannot hear the Fridge's "fired" in any reading; it is clear with captions and the FIRED punch-in. The duck's "That's a joke" is mush; "That one's a joke" is clear.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -225,6 +235,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Every "I'll just rest my eyes for five minutes" puts you to sleep for exactly five years. Grandma says it at dinner.
 - (used in town12) If you walk into a room and forget why, you have to live there.
 - (used in town13) Don't answer a text in three seconds and your phone explodes.
+- (used in town14) If you don't laugh at a joke within two seconds, the floor eats you.
+- Everyone underground has to tell one joke to get back up, and the duck judges. Kevin only knows the chicken one.
+- Whoever says "no offence, but" gets launched by their offence. Grandma says it before every sentence.
+- If you say "I'm fine" while not fine, a giant FINE sign follows you around. Kevin is very not fine.
+- Every "I'll be there in a sec" summons a sec, a small furious creature. The Fridge says it to his son 40 times a day.
+- If you leave someone on "seen", they physically appear behind you. Kevin has 2,417 unread.
 - Whoever says "quick question" has to ask a quick question: one word, or the duck tows the question. The Fridge has one for Kevin.
 - Everyone must leave a voice note instead of texting, and voice notes play out loud from every phone in town. Grandma's is 11 minutes long.
 - The town's only job is Head of Jobs, and the Fridge won't retire. Kevin tries to get him fired.
@@ -278,3 +294,9 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - You Have to Be Exactly Five Minutes Away (town11, about 18 hours): 1,879 views, 1,211 reach, 15 likes, 0 comments, 0 shares, 1 save, 23.4 s average watch on a 38 s video. Best watch time since town05.
 - If You Wave Back, You Move In (town10, about 24 hours): 1,637 views, 8 likes, 0 shares, 15.8 s average watch.
 - Hint, not a rule: town11 put the ticking ETA counter on screen right away and kept the habit angle; it held people longest of the recent videos. town13 runs a 3-second REPLY IN countdown from frame 1 and stacks texting habits everybody has ("love you, bye", the thumbs up, Grandma in the family chat). Shares and comments are still zero.
+
+## Numbers (22 Dec, 7 pm New York)
+- If You Forget Why You Walked In (town12, about 6 hours): 317 views, 240 reach, 2 likes, 0 comments, 0 shares, 0 saves, 17.7 s average watch on a 36 s video. Far below every other town video at 6 hours (1,500-1,750), possibly slow distribution today or Windsor's data lagging; check again tomorrow before reading anything into it.
+- You Have to Be Exactly Five Minutes Away (town11, about 24 hours): 1,879 views, 15 likes, 0 shares, 1 save, 23.4 s average watch.
+- If You Wave Back, You Move In (town10, about 30 hours): 1,637 views, 8 likes, 0 shares, 15.8 s average watch.
+- town13 posted at 6:54 pm NY. town14 keeps a habit everybody has (fake laughing at the boss) and a 2-second countdown in frame 1.
