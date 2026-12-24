@@ -82,6 +82,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town14 | Don't laugh at a joke within two seconds and the floor eats you; Kevin asks his new boss for a raise because he lives in a fire | Posted 23 Dec, 12:54 pm NY |
 | town15 | Nobody takes the last slice (one has sat on the town table since 1987); Kevin has not eaten in three days because he lives in a hole | Posted 23 Dec, 6:53 pm NY |
 | town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Posted 24 Dec, 12:54 pm NY (media 18517410754097604) |
+| town17 | Every argument is settled with rock paper scissors, even in court (rock wins = a rock falls on the loser); the whole town sues Kevin for the sneeze and he only knows rock | Ready, goes out 24 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -192,6 +193,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Kevin still lives in the hole and is still fired; Greg2 was hooked off-stage; Linda lives in a bin now; Grandma sits on the Fridge, who is still stuck. The town photo is on take 41,229.
 - Engine lessons: (1) A freeze-frame "photo" is easy: a shot that draws the scene at a fixed time (`photoScene()`) from a tilted camera, plus a white polaroid border drawn on the 2D canvas; zooming the 3D camera into it works like zooming into the photo. (2) A crook that has to read round a neck must be wider than the head (radius about .95) and sit behind the neck, or it hides behind the torso or covers the face. (3) Bodies standing on dynamic platforms are safe with gravity scale 0 for everything until the blast; give each body its own start time (distance / 45) so the shockwave travels. (4) The duck: "Three... two..." is mush; "Smile in three. Two." is clear. "Okay" is mush; "Ready?" is clear. (5) audio.py bunches words early on long lines; `fixwords.py` in town16 keeps its phrase starts and spreads the words inside each phrase over the voiced frames (no hard-coded times, works for any episode).
 
+### What town17 did (do not repeat)
+- Structure: court in the middle of the street, the duck as judge (white curly wig, gavel); CASE: WHO ATE STEVE'S YOGURT, Steve (scissors) vs Greg2 (rock), "rock, paper, scissors, HUSS!", ROCK WINS: a rock falls on Steve's car and flings Steve (frame 1, physics) > "And today the whole town is suing me. For one sneeze." (town16 callback, bandages, SUE KEVIN signs) > duck: "Kevin versus everybody. One throw." > Grandma, his lawyer: "Judge, my grandson only knows rock." > "Grandma! You're my fucking lawyer!" > "I'm suing you too, sweetie. I landed on a fridge." (her KEVIN'S LAWYER sign flips to SUING KEVIN) > Linda in her bin: "Everybody! Throw paper!" (2,417 flat hands) > Kevin stalls: "Do we go ON huss, or AFTER huss?" > the town splits: Linda "On huss, obviously!" / Grandma "After huss, sweetie!" > duck: "That's an argument. Settle it." > the whole gallery throws at each other (HUSS) > "Rock wins." Rocks rain on the gallery (physics, ragdolls and bleacher segments) > Linda, bin dented: "Best of three!" (HUSS) > giant rocks flatten the bench, the duck and the shops > Kevin pops up from under his table: "Holy shit. No town means I don't owe a town. I won!" > the flattened duck: "Kevin. You started that argument." / "No I didn't!" / "That's an argument." (his wing is flat: PAPER, he is a duck) > Kevin looks at his fist: "...Oh, fuck." A rock falls on him > loop.
+- HUSS is the town's "shoot" (sign: SAY HUSS! (NOT SHOOT)): frame-1 throw, the whole town's throw, best of three.
+- Counter: CASE YOGURT, WINNER ROCK, KEVIN OWES 1 TOWN, PAPER 0-2,417, ARGUMENTS 2 / 1,209, ROCKS 0-2,417, BEST OF 3, ROCKS 9,999+, TOWN 0, ARGUMENTS 1, DUCK PAPER vs STEVE ???/LOST, STEVE'S CAR FLAT, LAWYER GRANDMA/TRAITOR/SUING TOO, KEVIN ROCK/STALLING/HIDING, KEVIN OWES 0 TOWNS, KEVIN GUILTY, KEVIN ROCK.
+- New set and props: the judge's bench in the street (THE HONOURABLE JUDGE DUCK, squashes to a quarter of its height), the COURT (ROCK PAPER SCISSORS DIVISION) banner, the defence table (DEFENDANT (KEVIN)), Grandma's two-sided sign, the duck's wig and gavel, rock/paper/scissors hands (`setHand()`, `rps()` in town17/shots.js: pump three times, then throw), Steve's car as six physics bodies, rocks (`rock()`, flat-shaded icosahedra), bandages and arm casts, signs NO APPEALS (STOP SAYING BEST OF THREE), CASES TODAY: 1 (KEVIN), I LIVE IN A BIN NOW.
+- Relatable lines: "on shoot or after shoot?", "best of three!", always throwing rock, your own lawyer/family turning on you. The caption asks: on shoot or after shoot?
+- The town is flattened by rocks; the duck is flat under a rock; Kevin is under a rock (again); Steve's car is flat. Grandma still sues Kevin.
+- Engine lessons: (1) Gallery ragdolls packed 2.3 apart overlap at the arms: give each doll collider `setCollisionGroups(0x0002FFFD)` so dolls ignore each other but still hit rocks, bleachers and the ground. (2) Trigger each ragdoll when a rock comes within reach (record the time in the sim step) instead of guessing from positions. (3) Characters that aren't called in a shot are invisible: call the duck from `world()` so he is in every shot by default. (4) Grandma's "Your honour" is mush for the speech check; "Judge" is clear. The duck's "Rock wins" comes out as "brock wins" (fine with captions).
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -226,7 +236,6 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Everyone's best friend is a brick. Kevin builds a wall.
 - Everyone must reply "you too". The waiter says enjoy your meal, the duck says you're under arrest.
 - Nobody has ever pressed the red button, and nobody knows what it does. Kevin leans on it.
-- Every argument is settled by rock paper scissors, even court. Kevin only knows rock.
 - The whole town shares one brain cell, on a rota. Today is Kevin's day and he lost it.
 - Nobody is allowed to say "no". Kevin is being asked to help someone move house... the house itself.
 - Every text must be answered within 3 seconds or the phone explodes. Grandma types with one finger.
@@ -258,6 +267,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - (used in town14) If you don't laugh at a joke within two seconds, the floor eats you.
 - (used in town15) Nobody takes the last slice.
 - (used in town16) The town photo is retaken until everybody's eyes are open.
+- (used in town17) Every argument is settled with rock paper scissors, even in court.
 - Nobody is allowed to hang up first ("no, YOU hang up"). Grandma has been on the phone with Kevin for nine days and he needs to go.
 - Whoever says "I'll sleep when I'm dead" doesn't sleep until then. Kevin says it on day one of a new job.
 - Every "sorry, you're breaking up" makes you actually break into pieces. Kevin uses it to escape Grandma's calls.
@@ -280,6 +290,10 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - If you say "after this one" you must stop after that one, or the episode keeps playing in real life. Kevin is on episode 400.
 - Every "I'm almost done" adds an hour to whatever you're doing. Kevin is almost done in the shower.
 - The person who says "we should do this more often" has to host it every week. Kevin lives in the street.
+- Whoever says "I'll split it with you" has to split it with the whole town, to the crumb. Kevin bought one grape.
+- Every "I'm not mad" makes you physically steam. Grandma has been not mad since 1974.
+- If you say "it's not a big deal", it grows into a big deal you have to carry. Kevin broke the duck's mirror.
+- Whoever reads the group chat last has to plan the next party. Kevin's phone is under a rock.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
@@ -342,3 +356,9 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - If You Don't Answer in Three Seconds (town13, about 24 hours): 1,594 views, 1,223 reach, 20 likes, 1 share, 1 save, 20.9 s average watch.
 - If You Forget Why You Walked In (town12, about 30 hours): 1,371 views, 21 likes, 1 share, 18.0 s average watch.
 - town15 (the last slice) posted at 6:53 pm NY. town16 goes for a habit almost everybody has (someone always blinks, "one more!") plus a real fact people tag friends with (sneezing at bright light), and opens on the whole town in one picture with a flash and the hook in the first 2 seconds.
+
+## Numbers (24 Dec, 1 pm New York)
+- Nobody Takes the Last Slice (town15, about 18 hours): 1,608 views, 1,068 reach, 10 likes, 0 comments, 0 shares, 0 saves, 21.3 s average watch.
+- If You Don't Laugh in Two Seconds (town14, about 24 hours): 607 views, 439 reach, 3 likes, 0 shares, 18.8 s average watch. Unlike town12, it did not catch up after the slow start.
+- If You Don't Answer in Three Seconds (town13): 1,594 views, 20 likes, 1 share. Forget Why You Walked In (town12): 1,371 views, 21 likes, 1 share.
+- town16 (the photo retakes) posted at 12:54 pm NY. Hint, not a rule: views hold at 1,400-1,900 for most town videos, watch time 18-23 s, shares and comments stay near zero. town17 goes for a game everybody has played and argued about ("on shoot or after shoot?", "best of three!") and puts that question in the caption, since an either/or that people already fight about in real life may finally pull comments.

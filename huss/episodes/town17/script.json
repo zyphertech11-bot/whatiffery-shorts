@@ -1,0 +1,488 @@
+{
+ "number": "town17",
+ "title": "In This Town, Every Argument Is Settled With Rock Paper Scissors",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, every argument is settled with rock, paper, scissors. Even in court.",
+   "speed": 0.86,
+   "gap": 0.05
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 1.15
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And today, the whole town is suing me. For one SNEEZE.",
+   "say": "And today, the whole town is suing me. For one sneeze.",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a3",
+   "who": "duck",
+   "text": "Kevin versus everybody. One throw.",
+   "speed": 0.78,
+   "gap": 0.12
+  },
+  {
+   "id": "a4",
+   "who": "grandma",
+   "text": "Judge, my grandson only knows ROCK.",
+   "say": "Judge, my grandson only knows rock.",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Grandma! You're my fucking LAWYER!",
+   "say": "Grandma! You're my fucking lawyer!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a6",
+   "who": "grandma",
+   "text": "I'm suing you too, sweetie. I landed on a fridge.",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "a7",
+   "who": "linda",
+   "text": "Everybody! Throw PAPER!",
+   "say": "Everybody! Throw paper!",
+   "speed": 0.88,
+   "gap": 0.15
+  },
+  {
+   "id": "a8",
+   "who": "kevin",
+   "text": "Wait! Do we go ON huss, or AFTER huss?",
+   "say": "Wait! Do we go on huss, or after huss?",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a9",
+   "who": "linda",
+   "text": "ON huss, obviously!",
+   "say": "On huss, obviously!",
+   "speed": 0.88,
+   "gap": 0.04
+  },
+  {
+   "id": "b1",
+   "who": "grandma",
+   "text": "AFTER huss, sweetie!",
+   "say": "After huss, sweetie!",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "who": "duck",
+   "text": "That's an argument. Settle it.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.1
+  },
+  {
+   "id": "b3",
+   "who": "duck",
+   "text": "Rock wins.",
+   "say": "Rock wins.",
+   "speed": 0.76,
+   "gap": 1.35
+  },
+  {
+   "id": "b4",
+   "who": "linda",
+   "text": "Best of THREE!",
+   "say": "Best of three!",
+   "speed": 0.88,
+   "gap": 0.05
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 1.2
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Holy shit. No town means I don't owe a town. I WON!",
+   "say": "Holy shit. No town means I don't owe a town. I won!",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "c2",
+   "who": "duck",
+   "text": "Kevin. You started that argument.",
+   "speed": 0.78,
+   "gap": 0.1
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "No I didn't!",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "That's an argument.",
+   "speed": 0.78,
+   "gap": 0.4
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "say": "Oh, fuck.",
+   "speed": 0.86,
+   "gap": 0.35
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 2.748,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 3.148,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 3.548,
+   "g": 0.18,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "whistle",
+   "dt": 0.05,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "boom",
+   "dt": 0.91,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "crash",
+   "dt": 0.93,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 1.01,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.41,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.71,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "thud",
+   "dt": 1.467,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "gasp",
+   "dt": 1.5,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a6",
+   "fx": "sign",
+   "dt": 0.267,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a7",
+   "fx": "rustle",
+   "dt": 1.0,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "thud",
+   "dt": 0.88,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.42,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "whistle",
+   "dt": -0.6,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "rumble",
+   "dt": 0.2,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "boom",
+   "dt": 0.25,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 0.27,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "boom",
+   "dt": 0.6,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 0.62,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "boom",
+   "dt": 0.95,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 0.97,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "boom",
+   "dt": 1.25,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 1.27,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "boom",
+   "dt": 1.6,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 1.62,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "oof",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "oof",
+   "dt": 0.8,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.0,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whistle",
+   "dt": 0.0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 0.7,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.32,
+   "g": 0.7,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.34,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.77,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.9,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.03,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.16,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.29,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.42,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.0,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "c1",
+   "fx": "ding",
+   "dt": 1.633,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "pop",
+   "dt": 0.567,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "whistle",
+   "dt": 0.55,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "boom",
+   "dt": 1.15,
+   "g": 0.6,
+   "edge": "start"
+  }
+ ],
+ "music_off": [
+  [
+   "c4",
+   "c5"
+  ]
+ ],
+ "tail": 0.5
+}
