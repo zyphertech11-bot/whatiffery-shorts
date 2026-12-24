@@ -1,0 +1,385 @@
+{
+ "number": "town16",
+ "title": "In This Town, We Retake the Photo Until Everybody's Eyes Are Open",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, we retake the town photo until everybody's eyes are open.",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "We're on take 41,000. And camera flashes make me SNEEZE.",
+   "say": "We're on take forty-one thousand. And camera flashes make me sneeze.",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a3",
+   "who": "duck",
+   "text": "Ready? Everybody say HUSS!",
+   "say": "Ready? Everybody say huss!",
+   "speed": 0.78,
+   "gap": 0.02
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.3
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Aaah... aaah...",
+   "say": "Ahhh... ahhh...",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "a5",
+   "who": "linda",
+   "text": "Kevin. Don't you DARE. I haven't blinked since Tuesday.",
+   "say": "Kevin. Don't you dare. I haven't blinked since Tuesday.",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "text": "You can't sneeze with your eyes open! It's SCIENCE!",
+   "say": "You can't sneeze with your eyes open! It's science!",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "a7",
+   "who": "grandma",
+   "text": "Hold your breath, sweetie. That always works.",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "a8",
+   "who": "kevin",
+   "text": "Grandma, I'm turning fucking PURPLE.",
+   "say": "Grandma, I'm turning fucking purple.",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a9",
+   "who": "grandma",
+   "text": "Purple's your colour, sweetie.",
+   "speed": 0.86,
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "who": "duck",
+   "text": "Smile in three... two...",
+   "speed": 0.78,
+   "gap": 0.02,
+   "say": "Smile in three. Two."
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.05
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Aaah... AAAH...",
+   "say": "Ahhh... ahhh...",
+   "speed": 0.74,
+   "gap": 0.02
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "CHOO!",
+   "say": "Choo!",
+   "speed": 0.84,
+   "gap": 1.4
+  },
+  {
+   "id": "c1",
+   "who": "duck",
+   "text": "Everybody's eyes are open.",
+   "speed": 0.76,
+   "gap": 0.12
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "Holy shit! I fixed it!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "c3",
+   "who": "linda",
+   "text": "Finally! I can BLINK!",
+   "say": "Finally! I can blink!",
+   "speed": 0.88,
+   "gap": 0.3
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "All except for one.",
+   "speed": 0.74,
+   "gap": 0.4
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "say": "Oh, fuck.",
+   "speed": 0.86,
+   "gap": 0.25
+  },
+  {
+   "id": "d1",
+   "who": "duck",
+   "text": "Again. Everybody say HUSS!",
+   "say": "Again. Everybody say huss!",
+   "speed": 0.78,
+   "gap": 0.02
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.25
+  },
+  {
+   "id": "d2",
+   "who": "kevin",
+   "text": "Aaah...",
+   "say": "Ahhh...",
+   "speed": 0.8,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 0.07,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 0.9,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "boing",
+   "dt": 1.43,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "oof",
+   "dt": 1.47,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whistle",
+   "dt": 1.55,
+   "g": 0.22,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.38,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "gasp",
+   "dt": 0.05,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a7",
+   "fx": "gasp",
+   "dt": 0.399,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "a8",
+   "fx": "squeak",
+   "dt": 0.15,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "beep",
+   "dt": 0.401,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "b1",
+   "fx": "beep",
+   "dt": 0.676,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.6,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "rumble",
+   "dt": 0.08,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "boom",
+   "dt": 0.08,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "whoosh",
+   "dt": 0.06,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 0.23,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "oof",
+   "dt": 0.3,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "pop",
+   "dt": 0.5,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 0.78,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "crash",
+   "dt": 1.03,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.08,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "oof",
+   "dt": 1.18,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.33,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 1.53,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "ding",
+   "dt": 0.6,
+   "g": 0.15,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "sign",
+   "dt": 0.894,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "c5",
+   "fx": "creak",
+   "dt": -0.2,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.38,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "d2",
+   "fx": "gasp",
+   "dt": 0.02,
+   "g": 0.3,
+   "edge": "start"
+  }
+ ],
+ "music_off": [
+  [
+   "c4",
+   "c5"
+  ]
+ ],
+ "tail": 0.6
+}

@@ -81,6 +81,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town13 | Don't answer a text in three seconds and your phone explodes; Kevin's first job interview, with the Fridge, who bans phones | Posted 22 Dec, 6:54 pm NY |
 | town14 | Don't laugh at a joke within two seconds and the floor eats you; Kevin asks his new boss for a raise because he lives in a fire | Posted 23 Dec, 12:54 pm NY |
 | town15 | Nobody takes the last slice (one has sat on the town table since 1987); Kevin has not eaten in three days because he lives in a hole | Posted 23 Dec, 6:53 pm NY |
+| town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Ready, goes out 24 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -182,6 +183,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Kevin still lives in the hole under the street (KEVIN'S HOUSE); the Fridge is still stuck in his; the duck is now also the pizza delivery guy. Steve is lying on the pavement.
 - Engine lessons: (1) `turn(dolls,cx,cz,angle)` in town15/shots.js rotates a whole ragdoll about its centre (positions and rotations), so dolls can start facing any way, e.g. seated at a table. (2) A lying Kevin is just `K.g.rotation.set(PI/2,PI,0)` (head towards +z, face up) plus a fixed cuboid collider where he lies, so the pile lands on him; `hideNear()` hides any doll near his head or between the camera and his face. (3) Side cameras along the street (x about 8) frame a lying character plus someone standing next to him far better than cameras along z. (4) The duck cannot say "pizza's here" or "your pizza" (comes out as "body"); "One large pizza" is clear. "Nobody touch it" came out as "talked shit"; "Nobody touches it" is clear.
 
+### What town16 did (do not repeat)
+- Structure: the whole town posed on three rows of bleachers for the town photo (TOWN PHOTO 2026 (STARTED IN 2019)), the duck photographer with a box camera and flash bar; FLASH, Greg2 blinks, the blink hook comes in from stage right and yanks him off the top row (frame 1, physics, YOINK!) > Kevin: "We're on take 41,000. And camera flashes make me sneeze." (REAL THING. 1 IN 4 PEOPLE.) > duck: "Ready? Everybody say HUSS!" (HUSS, TEST FLASH) > "Aaah... aaah..." > Linda, pink eyes and dark bags: "Kevin. Don't you DARE. I haven't blinked since Tuesday." > "You can't sneeze with your eyes open! It's SCIENCE!" > Grandma: "Hold your breath, sweetie. That always works." (he swells up, cheeks out, turning purple) > "Grandma, I'm turning fucking PURPLE." / "Purple's your colour, sweetie." > duck: "Smile in three... two..." (HUSS, FLASH) > "Aaah... AAAH... CHOO!": the shockwave blows the whole town, the bleachers, the banner, the duck and the camera away (physics); Linda lands in a bin, Grandma lands sitting on the Fridge's head; the flying camera goes off > the photo (full-screen polaroid, TAKE 41,228): everybody mid-air, eyes wide open > duck: "Everybody's eyes are open." / "Holy shit! I fixed it!" / Linda in the bin: "Finally! I can BLINK!" > duck: "All except for one." (zoom into the photo: Kevin mid-sneeze, eyes shut, red circle) > "...Oh, fuck." (the hook slides in round his neck) > "Again. Everybody say HUSS!" (the wreck says it weakly, FLASH) > "Aaah..." > loop.
+- HUSS is the town's "say cheese" (sign: SAY HUSS! (NOT CHEESE)).
+- Counter: TAKE (41,226, 41,227, 41,228, EYES OPEN: ALL!, ALL - 1, 41,229) vs GREG2 (BLINKED, HOOKED), SNEEZE (5%, 60%, 80%, 90%, 200%, 400%, 500%, 999%, ACHOO), KEVIN (A HERO?, BLINKED, HOOKED), SNEEZE 60% again.
+- New set and props: the photo bleachers (three studded tiers, each in three loose segments that fly), banner on posts, the duck's box camera on a tripod (lens, bellows; becomes a tumbling body in the blast, the legs fall flat), the duck's flash bar (`flashBar` on his left arm, bulb glows on every flash), the blink hook (long pole with a crook, `hook` in town16/shots.js), a TRASH bin, the sneeze shockwave ring and puffs, duck feathers. Kevin's puffed-up purple head (`puff()`: body and head scale, pink cheeks, his skin colour is unique, 0xf2bd8d, so it can be tinted alone). Linda's tired eyes (her eye-white material swapped). Signs: BLINK = THE HOOK, BEST TAKE SO FAR: NONE.
+- Relatable lines: "someone blinked, one more", sneezing at bright light (photic sneeze, about 1 in 4 people), you can't sneeze with your eyes open, holding your breath to stop a sneeze. The caption asks: the one who blinks in every group photo, or the one yelling "one more"?
+- Kevin still lives in the hole and is still fired; Greg2 was hooked off-stage; Linda lives in a bin now; Grandma sits on the Fridge, who is still stuck. The town photo is on take 41,229.
+- Engine lessons: (1) A freeze-frame "photo" is easy: a shot that draws the scene at a fixed time (`photoScene()`) from a tilted camera, plus a white polaroid border drawn on the 2D canvas; zooming the 3D camera into it works like zooming into the photo. (2) A crook that has to read round a neck must be wider than the head (radius about .95) and sit behind the neck, or it hides behind the torso or covers the face. (3) Bodies standing on dynamic platforms are safe with gravity scale 0 for everything until the blast; give each body its own start time (distance / 45) so the shockwave travels. (4) The duck: "Three... two..." is mush; "Smile in three. Two." is clear. "Okay" is mush; "Ready?" is clear. (5) audio.py bunches words early on long lines; `fixwords.py` in town16 keeps its phrase starts and spreads the words inside each phrase over the voiced frames (no hard-coded times, works for any episode).
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -247,6 +257,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - (used in town13) Don't answer a text in three seconds and your phone explodes.
 - (used in town14) If you don't laugh at a joke within two seconds, the floor eats you.
 - (used in town15) Nobody takes the last slice.
+- (used in town16) The town photo is retaken until everybody's eyes are open.
+- Nobody is allowed to hang up first ("no, YOU hang up"). Grandma has been on the phone with Kevin for nine days and he needs to go.
+- Whoever says "I'll sleep when I'm dead" doesn't sleep until then. Kevin says it on day one of a new job.
+- Every "sorry, you're breaking up" makes you actually break into pieces. Kevin uses it to escape Grandma's calls.
+- If you hit snooze, the alarm clock moves in with you and gets louder every day. Kevin has hit it 2,417 times.
 - Whoever says "I'll just have a bite of yours" has to give a bite of themselves back. Grandma just took a bite of Kevin's sandwich.
 - If you say "I'm not even that tired" you are not allowed to sleep until you prove it. Kevin says it at 3 am.
 - Everyone must split the bill exactly evenly, to the crumb. Kevin only had water.
@@ -321,3 +336,9 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - If You Forget Why You Walked In (town12, about 24 hours): 1,371 views, 1,018 reach, 21 likes, 0 comments, 1 share, 18.0 s average watch. It caught up after the slow start seen at 6 hours.
 - If You Wave Back (town10): 1,638 views, 8 likes. Exactly Five Minutes (town11): 1,879 views, 15 likes, 23.4 s.
 - Hint, not a rule: views sit at 1,400-1,900 and likes at 15-30; town12 and town13 each got a share. town15 goes for the most universal food habit (the last slice) with a "tag the friend who says no, YOU have it" caption.
+
+## Numbers (23 Dec, 7 pm New York)
+- If You Don't Laugh in Two Seconds (town14, about 6 hours): 435 views, 319 reach, 2 likes, 0 comments, 0 shares, 0 saves, 17.6 s average watch. Slow at 6 hours, like town12 (317 at 6 hours, which then caught up to 1,371); check again tomorrow.
+- If You Don't Answer in Three Seconds (town13, about 24 hours): 1,594 views, 1,223 reach, 20 likes, 1 share, 1 save, 20.9 s average watch.
+- If You Forget Why You Walked In (town12, about 30 hours): 1,371 views, 21 likes, 1 share, 18.0 s average watch.
+- town15 (the last slice) posted at 6:53 pm NY. town16 goes for a habit almost everybody has (someone always blinks, "one more!") plus a real fact people tag friends with (sneezing at bright light), and opens on the whole town in one picture with a flash and the hook in the first 2 seconds.
