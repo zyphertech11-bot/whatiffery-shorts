@@ -81,7 +81,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town13 | Don't answer a text in three seconds and your phone explodes; Kevin's first job interview, with the Fridge, who bans phones | Posted 22 Dec, 6:54 pm NY |
 | town14 | Don't laugh at a joke within two seconds and the floor eats you; Kevin asks his new boss for a raise because he lives in a fire | Posted 23 Dec, 12:54 pm NY |
 | town15 | Nobody takes the last slice (one has sat on the town table since 1987); Kevin has not eaten in three days because he lives in a hole | Posted 23 Dec, 6:53 pm NY |
-| town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Ready, goes out 24 Dec, 1 pm NY run |
+| town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Posted 24 Dec, 12:54 pm NY (media 18517410754097604) |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
