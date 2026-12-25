@@ -84,6 +84,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Posted 24 Dec, 12:54 pm NY (media 18517410754097604) |
 | town17 | Every argument is settled with rock paper scissors, even in court (rock wins = a rock falls on the loser); the whole town sues Kevin for the sneeze and he only knows rock | Posted 24 Dec, 6:53 pm NY (media 18116606117618503) |
 | town18 | Whatever face you make when you open a present, you're stuck with for a year (a padlock clamps on); Grandma knitted Kevin a sweater of her own face | Posted 25 Dec (Christmas Day), 12:54 pm NY (media 18135346936693949) |
+| town19 | Nobody is allowed to hang up first: whoever does gets HUNG UP (a spring pad fires them onto the washing line over the street, pegged by the hood); Kevin has been on the phone with Grandma for nine days, she is standing right next to him, and he is on 3% | Ready, goes out 25 Dec, 7 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -212,6 +213,21 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Kevin's face is locked in a fake grin for a year; he is buried to the neck in gifts. Greg2 is sad for a year. The Fridge is still in his hole.
 - Engine lessons: (1) `look()` in town18/shots.js hides any character standing between the camera and the shot's target (not the subject itself), which fixes most blocked shots in a crowded street. (2) A character who opens frame 1 at the front must move aside after it (GRP2), or he blocks every later close-up. (3) A tower built as a 3x3 grid coloured by `n%3` gives one face all one colour; colour by (i+j+k)%3. (4) To bury a standing character, move a kinematic box collider down with him; the road plane hides his legs. (5) A locked face that still talks reads well with the mouth frozen (no open mouth), so the captions carry it. Grandma's "hug you all year" was mush; "hug you, all year long" is clear.
 
+### What town19 did (do not repeat)
+- Structure: Greg2 on a call ("OK BYE. BYE. BYE-BYE."), taps the red button, his spring pad fires him onto the washing line over the street and he is pegged by the hood next to six others (frame 1, physics) > HUSS > Kevin: nine days on the phone with Grandma, on three percent (ginger nine-day beard) > Grandma, standing right next to him, still telling the pigeon story > "Grandma, you're RIGHT fucking THERE. I'm on two percent!" > "Then hang up, sweetie!" / "And get HUNG up? No, YOU hang up!" / "No, YOU hang up!" > "Okay. On three, we BOTH hang up." (pull back: the whole street is stuck on calls too, with beards) > Linda in her bin: "On three? Holy shit, that's GENIUS!" > "One. Two. THREE!": the whole town hangs up (*CLICK* x 2,415), Kevin and Grandma don't > "...You still there, sweetie?" / "...Yep." > duck: "Everybody hung up at once. So everybody was FIRST." > HUSS: every pad fires, the whole town is pegged, the lines sag and the posts bend > Kevin, smug: "Grandma and I are the only ones who DIDN'T!" > TWANG: the lines snap and fling everybody across the street, Greg2 knocks Kevin's phone out of his hand (physics) > the duck holds it up: CALL ENDED. "Your phone hung up first." > "...Oh, fuck." > HUSS: Kevin's pad fires, he is pegged to the snapped line > Grandma, free at last, calls Linda: "So, the pigeon looked me right in the eye..." (NEW CALL 0:00:01) > loop.
+- HUSS is the click of being hung up (sign: HUNG UP = HUSS!).
+- Counter: GREG2'S CALL 3 YEARS / HUNG UP, CALL TIME 9 DAYS, ON THREE (ONE, TWO, THREE!), HUNG UP FIRST 2,415, WASHING LINE (FULL, CREAKING, SNAPPED), THE CALL ENDED, KEVIN HUNG UP, NEW CALL 0:00:0x vs PEGGED 6/7, KEVIN'S PHONE 3% 2% 1% SMASHED, KEVIN IS PEGGED, LINDA'S PHONE RINGING / ON A CALL.
+- New set and props: three washing lines across the street on wooden posts that bend (tubes rebuilt every frame through the anchor points, `anchor()`, `sag()`, `lean()` in town19/shots.js), wooden clothes pegs (`peg()`), spring launch pads with a coil (`pad()`, `fire()`, callback to town06's LIAR LAUNCHER), phones in hands with live screens (canvas texture redrawn only when the text changes: caller, timer, battery; `scrTex()`, `inHand()`, `upR()`/`upL()` hold a phone to the ear without the twist that `aim()` gives near straight up), nine-day beards (`beard()`), the PEGS (EXTRA STRONG) crate, the duck's HANG-UP POLICE badge and WHO HUNG UP FIRST clipboard, signs HANG UP FIRST? GET HUNG UP., CALLS IN PROGRESS: 2,417 / LONGEST: LINDA & STEVE (3 YEARS). Snowy street and the tree from town18.
+- Relatable lines: "no, YOU hang up", "okay, on three", nobody hanging up on three, "bye... bye... bye-bye", Grandma's endless story, being on the phone with someone in the same room. The caption asks: hang up on three, or still on the line?
+- Kevin is pegged to a snapped washing line, his phone is smashed. Grandma has started a new call with Linda. The town lies in the street.
+- Engine lessons: (1) A ragdoll standing on the ground with gravity 0 tips over when launched, because its feet drag on the ground: lift every part .35 before setting the launch velocity. (2) To pin a flying ragdoll to a point with a joint, snap all six parts back into their rest pose at the target and zero their velocities in the same step, or the joint yanks it upside down. (3) Kinematic anchors must never jump: ease any change in their path (here the extra sag when a doll is added) over half a second. (4) A raised arm of someone outside the line of sight can still cover a close-up; hide characters near the camera (within 4.5, 6.5 for ragdolls) and widen the line-of-sight test for ragdolls.
+
+## Numbers (25 Dec, 1 pm New York)
+- In This Town Every Argument Is Settled With Rock Paper Scissors (town17, about 18 hours): 1,128 views, 813 reach, 8 likes, 0 comments, 0 shares, 0 saves, 16.1 s average watch. Lowest town video at 18 hours except town14.
+- We Retake the Photo Until Everybody's Eyes Are Open (town16, about 24 hours): 1,565 views, 1,093 reach, 22 likes, 0 shares, 18.0 s average watch.
+- Nobody Takes the Last Slice (town15): 1,608 views, 10 likes, 21.3 s. If You Don't Laugh in Two Seconds (town14): 611 views, 3 likes.
+- town18 (the present face) posted at 12:54 pm NY on Christmas Day. Hint, not a rule: town17's game premise and courtroom set did worse than the everyday-habit ones (town07 "you too" 1,994 views, town08 door 1,751 and 31 likes, town11 five minutes 23.4 s watch). town19 goes back to a pure everyday habit nearly everyone has done ("no, YOU hang up", "okay, on three") with a ticking battery from 3 s and a "tag the person who says no, YOU hang up" caption.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -252,7 +268,6 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - The town only has one chair, and it's musical chairs every time the music plays. Kevin's legs are asleep.
 - Everyone has to wear the same outfit as the mayor. The mayor is the duck.
 - Every group chat message must be read out loud in the town square. Grandma just learned voice notes.
-- Nobody is allowed to be the first to hang up. Kevin's phone call with Grandma has lasted nine days.
 - "Reply all" is the law: whatever you say to one person, you say to everyone. Kevin needs to tell one neighbour he broke their lawnmower.
 - Nobody can leave a shop without buying something. Kevin went in to ask for directions.
 - (used in town09) Every "we should hang out sometime" is legally binding.
@@ -279,7 +294,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - (used in town16) The town photo is retaken until everybody's eyes are open.
 - (used in town17) Every argument is settled with rock paper scissors, even in court.
 - (used in town18) The face you make when you open a present stays on for a year.
-- Nobody is allowed to hang up first ("no, YOU hang up"). Grandma has been on the phone with Kevin for nine days and he needs to go.
+- (used in town19) Nobody is allowed to hang up first (whoever does gets hung up on the washing line).
 - Whoever says "I'll sleep when I'm dead" doesn't sleep until then. Kevin says it on day one of a new job.
 - Every "sorry, you're breaking up" makes you actually break into pieces. Kevin uses it to escape Grandma's calls.
 - If you hit snooze, the alarm clock moves in with you and gets louder every day. Kevin has hit it 2,417 times.
@@ -310,6 +325,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - New Year's resolutions are legally binding. Kevin said "this year I'll say yes to everything".
 - If you put your shopping trolley back, everybody claps, forever. Kevin is in a hurry.
 - Every "happy new year" you say before midnight resets the clock. The whole town is stuck on 11:59.
+- Whoever says "I'm just looking" in a shop has to stay and look forever; the shop assistant is the duck. Kevin came in out of the rain.
+- Every "sorry, can you say that again?" makes the other person say it louder, and it stacks. Kevin asked three times and the whole town is deaf.
+- If you take the last sip and put the carton back in the fridge, the carton moves into your bed. The Fridge keeps count.
+- Whoever says "I'll walk you out" has to walk them all the way home, and then they walk you back. Grandma lives across town.
+- Returns day: anything you return comes back angrier. Kevin returns the sweater of Grandma's face (town18).
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.

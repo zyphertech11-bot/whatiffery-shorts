@@ -1,0 +1,384 @@
+{
+ "number": "town19",
+ "title": "In This Town, Nobody Is Allowed to Hang Up First",
+ "music_off": [
+  [
+   "b3",
+   "b4"
+  ]
+ ],
+ "tail": 0.5,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, nobody's allowed to hang up FIRST.",
+   "say": "In this town, nobody's allowed to hang up first.",
+   "speed": 0.82,
+   "gap": 0.4
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.75
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I've been on the phone with Grandma for NINE DAYS. On three percent.",
+   "say": "And I've been on the phone with Grandma for nine days. On three percent.",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a3",
+   "who": "grandma",
+   "text": "...and THEN the pigeon looked me right in the EYE, sweetie!",
+   "say": "And then, the pigeon looked me right in the eye, sweetie!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Grandma, you're RIGHT fucking THERE. I'm on two percent!",
+   "say": "Grandma, you're right, fucking, there. I'm on two percent!",
+   "speed": 0.86,
+   "gap": 0.08
+  },
+  {
+   "id": "a5",
+   "who": "grandma",
+   "text": "Then hang up, sweetie!",
+   "speed": 0.86,
+   "gap": 0.06
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "text": "And get HUNG up? No, YOU hang up!",
+   "say": "And get hung up? No, you hang up!",
+   "speed": 0.86,
+   "gap": 0.05
+  },
+  {
+   "id": "a7",
+   "who": "grandma",
+   "text": "No, YOU hang up!",
+   "say": "No, you hang up!",
+   "speed": 0.86,
+   "gap": 0.2
+  },
+  {
+   "id": "a8",
+   "who": "kevin",
+   "text": "Okay. On three, we BOTH hang up.",
+   "say": "Okay. On three, we both hang up.",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "b1",
+   "who": "linda",
+   "text": "On three? Holy shit, that's GENIUS!",
+   "say": "On three? Holy shit, that's genius!",
+   "speed": 0.88,
+   "gap": 0.1
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "One. Two. THREE!",
+   "say": "One. Two. Three!",
+   "speed": 0.8,
+   "gap": 0.6
+  },
+  {
+   "id": "b3",
+   "who": "grandma",
+   "text": "...You still there, sweetie?",
+   "say": "You still there, sweetie?",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "...Yep.",
+   "say": "Yep.",
+   "speed": 0.8,
+   "gap": 0.45
+  },
+  {
+   "id": "c1",
+   "who": "duck",
+   "text": "Everybody hung up at once. So everybody was FIRST.",
+   "say": "Everybody hung up at once. So everybody was first.",
+   "speed": 0.78,
+   "gap": 0.05
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.7
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "Ha! Grandma and I are the only ones who DIDN'T!",
+   "say": "Ha! Grandma and I are the only ones who didn't!",
+   "speed": 0.86,
+   "gap": 1.75
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "Your phone hung up first.",
+   "speed": 0.78,
+   "gap": 0.35
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "say": "Oh, fuck.",
+   "speed": 0.8,
+   "gap": 0.1
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.9
+  },
+  {
+   "id": "c5",
+   "who": "grandma",
+   "text": "Linda! So, the pigeon looked me right in the eye...",
+   "say": "Linda! So, the pigeon looked me right in the eye.",
+   "speed": 0.86,
+   "gap": 0.3
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "beep",
+   "dt": 1.3,
+   "g": 0.35
+  },
+  {
+   "line": "a1",
+   "fx": "boing",
+   "dt": 1.62,
+   "g": 0.4
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.66,
+   "g": 0.3
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.5
+  },
+  {
+   "line": "h1",
+   "fx": "creak",
+   "dt": 0.1,
+   "g": 0.3
+  },
+  {
+   "line": "a4",
+   "fx": "beep",
+   "dt": -0.05,
+   "edge": "end",
+   "g": 0.2
+  },
+  {
+   "line": "b2",
+   "fx": "beep",
+   "dt": 0.05,
+   "edge": "end",
+   "g": 0.3
+  },
+  {
+   "line": "b2",
+   "fx": "beep",
+   "dt": 0.12,
+   "edge": "end",
+   "g": 0.25
+  },
+  {
+   "line": "b2",
+   "fx": "beep",
+   "dt": 0.2,
+   "edge": "end",
+   "g": 0.25
+  },
+  {
+   "line": "b2",
+   "fx": "beep",
+   "dt": 0.27,
+   "edge": "end",
+   "g": 0.2
+  },
+  {
+   "line": "b3",
+   "fx": "crickets",
+   "dt": -0.6,
+   "g": 0.25
+  },
+  {
+   "line": "b4",
+   "fx": "crickets",
+   "dt": 0.1,
+   "edge": "end",
+   "g": 0.2
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.21,
+   "g": 0.35
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.42,
+   "g": 0.35
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.1,
+   "g": 0.3
+  },
+  {
+   "line": "h2",
+   "fx": "creak",
+   "dt": 0.75,
+   "g": 0.4
+  },
+  {
+   "line": "c2",
+   "fx": "creak",
+   "dt": 0.4,
+   "g": 0.35
+  },
+  {
+   "line": "c2",
+   "fx": "creak",
+   "dt": 1.3,
+   "g": 0.4
+  },
+  {
+   "line": "c2",
+   "fx": "boing",
+   "dt": 0.15,
+   "edge": "end",
+   "g": 0.55
+  },
+  {
+   "line": "c2",
+   "fx": "whoosh",
+   "dt": 0.2,
+   "edge": "end",
+   "g": 0.4
+  },
+  {
+   "line": "c2",
+   "fx": "whistle",
+   "dt": 0.25,
+   "edge": "end",
+   "g": 0.25
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 1.0,
+   "edge": "end",
+   "g": 0.45
+  },
+  {
+   "line": "c2",
+   "fx": "crash",
+   "dt": 1.0,
+   "edge": "end",
+   "g": 0.4
+  },
+  {
+   "line": "c2",
+   "fx": "oof",
+   "dt": 0.95,
+   "edge": "end",
+   "g": 0.35
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 1.2,
+   "edge": "end",
+   "g": 0.4
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 1.35,
+   "edge": "end",
+   "g": 0.35
+  },
+  {
+   "line": "c2",
+   "fx": "pop",
+   "dt": 1.0,
+   "edge": "end",
+   "g": 0.35
+  },
+  {
+   "line": "c2",
+   "fx": "plop",
+   "dt": 1.55,
+   "edge": "end",
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "boing",
+   "dt": 0,
+   "g": 0.5
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.35
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.6,
+   "g": 0.4
+  },
+  {
+   "line": "c5",
+   "fx": "ring",
+   "dt": 0.5,
+   "g": 0.3
+  }
+ ]
+}
