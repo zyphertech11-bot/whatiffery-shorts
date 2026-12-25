@@ -1,0 +1,382 @@
+{
+ "number": "town18",
+ "title": "In This Town, the Face You Make Opening a Present Stays for a Year",
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, whatever face you make when you open a present, you're stuck with for a YEAR.",
+   "speed": 0.82,
+   "gap": 0.05,
+   "say": "In this town, whatever face you make when you open a present, you're stuck with for a year."
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 1.0
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And Grandma knitted my present herself.",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a3",
+   "who": "grandma",
+   "text": "Open it, sweetie! Everybody's watching!",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Okay. Happy face. Happy face... Happy fucking face.",
+   "speed": 0.8,
+   "gap": 0.45,
+   "say": "Okay. Happy face. Happy face. Happy, fucking, face."
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "It's a sweater... of your FACE.",
+   "speed": 0.86,
+   "gap": 0.12,
+   "say": "It's a sweater... of your face."
+  },
+  {
+   "id": "a6",
+   "who": "grandma",
+   "text": "So I can hug you all year LONG, sweetie!",
+   "speed": 0.86,
+   "gap": 0.1,
+   "say": "So I can hug you, all year long, sweetie!"
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "I... LOVE it!",
+   "speed": 0.72,
+   "gap": 0.05,
+   "say": "I. Love it!"
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.35
+  },
+  {
+   "id": "a8",
+   "who": "grandma",
+   "text": "He loves it! Good thing I made three hundred and sixty-four MORE!",
+   "speed": 0.86,
+   "gap": 0.12,
+   "say": "He loves it! Good thing I made three hundred and sixty four, more!"
+  },
+  {
+   "id": "a9",
+   "who": "kevin",
+   "text": "Grandma, this is my SCARED face!",
+   "speed": 0.86,
+   "gap": 0.4,
+   "say": "Grandma, this is my scared face!"
+  },
+  {
+   "id": "b1",
+   "who": "duck",
+   "text": "Looks happy to me.",
+   "speed": 0.78,
+   "gap": 0.12
+  },
+  {
+   "id": "b2",
+   "who": "linda",
+   "text": "He loves EVERYTHING? Kevin, take my crap!",
+   "speed": 0.88,
+   "gap": 0.08,
+   "say": "He loves everything? Kevin, take my crap!"
+  },
+  {
+   "id": "b3",
+   "who": "fridge",
+   "text": "And my son's drum kit!",
+   "speed": 0.95,
+   "gap": 0.05
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 1.3
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "I can't feel my legs. And I look fucking THRILLED.",
+   "speed": 0.84,
+   "gap": 0.15,
+   "say": "I can't feel my legs. And I look fucking thrilled."
+  },
+  {
+   "id": "c2",
+   "who": "duck",
+   "text": "Still smiling. Still happy.",
+   "speed": 0.78,
+   "gap": 0.12
+  },
+  {
+   "id": "c3",
+   "who": "grandma",
+   "text": "You missed one, sweetie!",
+   "speed": 0.86,
+   "gap": 0.35
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "...Happy face.",
+   "speed": 0.72,
+   "gap": 0.4,
+   "say": "Happy face."
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "rustle",
+   "dt": 1.3,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 1.7,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "boing",
+   "dt": 1.78,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "ding",
+   "dt": 0.03,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "gasp",
+   "dt": 0.15,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a3",
+   "fx": "whoosh",
+   "dt": 1.0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "a4",
+   "fx": "rustle",
+   "dt": 0.08,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "crash",
+   "dt": 0.12,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "pop",
+   "dt": 0.12,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a5",
+   "fx": "gasp",
+   "dt": 0.8,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a6",
+   "fx": "squeak",
+   "dt": 1.0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.6,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "ding",
+   "dt": 0.03,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.12,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a8",
+   "fx": "whoosh",
+   "dt": 0.71,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "a8",
+   "fx": "ding",
+   "dt": 1.01,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.21,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.42,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 0.5,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.6,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.65,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 0.85,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.75,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.05,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.1,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.95,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.3,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "c3",
+   "fx": "ding",
+   "dt": 0.3,
+   "g": 0.2,
+   "edge": "start"
+  },
+  {
+   "line": "c4",
+   "fx": "rustle",
+   "dt": 0.5,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c4",
+   "fx": "pop",
+   "dt": 0.62,
+   "g": 0.35,
+   "edge": "end"
+  }
+ ],
+ "music_off": [
+  [
+   "c4",
+   "c4"
+  ]
+ ],
+ "tail": 0.5
+}

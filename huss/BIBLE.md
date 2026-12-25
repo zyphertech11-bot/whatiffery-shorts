@@ -83,6 +83,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town15 | Nobody takes the last slice (one has sat on the town table since 1987); Kevin has not eaten in three days because he lives in a hole | Posted 23 Dec, 6:53 pm NY |
 | town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Posted 24 Dec, 12:54 pm NY (media 18517410754097604) |
 | town17 | Every argument is settled with rock paper scissors, even in court (rock wins = a rock falls on the loser); the whole town sues Kevin for the sneeze and he only knows rock | Posted 24 Dec, 6:53 pm NY (media 18116606117618503) |
+| town18 | Whatever face you make when you open a present, you're stuck with for a year (a padlock clamps on); Grandma knitted Kevin a sweater of her own face | Ready, goes out 25 Dec (Christmas Day), 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -202,6 +203,15 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - The town is flattened by rocks; the duck is flat under a rock; Kevin is under a rock (again); Steve's car is flat. Grandma still sues Kevin.
 - Engine lessons: (1) Gallery ragdolls packed 2.3 apart overlap at the arms: give each doll collider `setCollisionGroups(0x0002FFFD)` so dolls ignore each other but still hit rocks, bleachers and the ground. (2) Trigger each ragdoll when a rock comes within reach (record the time in the sim step) instead of guessing from positions. (3) Characters that aren't called in a shot are invisible: call the duck from `world()` so he is in every shot by default. (4) Grandma's "Your honour" is mush for the speech check; "Judge" is clear. The duck's "Rock wins" comes out as "brock wins" (fine with captions).
 
+### What town18 did (do not repeat)
+- Structure: Christmas Day in the snowy street (TOWN PRESENT OPENING (EVERYBODY WATCHES)), the whole town lined up with padlocks on their locked faces; Greg2 opens a present, the lid flies, a sock springs out, his disgusted face locks (HUSS, padlock, FACE LOCKED (TILL NEXT CHRISTMAS)), he pushes his cheeks up and can't smile (frame 1) > "And Grandma knitted my present herself." (lumpy) > Grandma: "Open it, sweetie! Everybody's watching!" (pull back: the locked crowd) > Kevin practises: "Okay. Happy face. Happy face... Happy fucking face." RIP: the box bursts (physics A, five panels) > "It's a sweater... of your FACE." > Grandma: "So I can hug you all year long, sweetie!" (the sleeves hug him) > "I... LOVE it!" (maximal fake grin) > HUSS: his fake grin locks (FACE LOCKED (HAPPY. FAKE.)) > Grandma: "He loves it! Good thing I made 364 more!" (the sheet comes off a tower of presents, 364 MORE (ALL SWEATERS)) > through the locked grin: "Grandma, this is my SCARED face!" > the duck, FACE INSPECTOR: "Looks happy to me." > Linda in her bin: "He loves EVERYTHING? Kevin, take my crap!" (FRUITCAKE (2009)) > the Fridge in his hole: "And my son's drum kit!" > HUSS: the whole town dumps its unwanted gifts on him and the tower topples (physics B, about 110 bodies) and hammers him into the ground > buried to the neck, grinning: "I can't feel my legs. And I look fucking THRILLED." > duck: "Still smiling. Still happy." > Grandma: "You missed one, sweetie!" > "...Happy face." (rip, flash) > loop.
+- HUSS is the click of a face locking (sign: FACE LOCKED = HUSS!), then the town's throw.
+- Counter: FACES LOCKED (2,416, 2,417, 2,418), GRANDMA'S GIFT (LUMPY, HER FACE), SWEATERS LEFT 364, GIFTS ON KEVIN (0 to 9,999+), GIFTS LEFT 1 vs GREG2 (OPENING, A SOCK, SAD (1 YR)), KEVIN'S FACE (FREE, FAKING, HORROR, FAKING, LOCKED), KEVIN FEELS SCARED, KEVIN LOOKS HAPPY / THRILLED, KEVIN'S LEGS ???.
+- New set and props: snow (white stud ground, snow on shop roofs and trees, falling snow), the town Christmas tree (stud tiers, baubles, a bow on top), string lights across the street, padlocks on faces (`padlock()`, `lockOn()` in town18/shots.js, clamped to the side of the head), wrapped presents (`gift()`), Grandma's lumpy present that bursts into five physics panels, the sweater of Grandma's face (canvas texture, sleeves that hug), the 63-present tower under a sheet, the fruitcake, Baby Fridge's drum kit, the duck's FACE INSPECTOR badge and FACE CHECK clipboard, the court rocks from town17 wearing knitted sweaters (callback), signs NO RECEIPTS NO REFUNDS NO NEW FACES.
+- Relatable lines: faking the smile at a bad present, Grandma giving you the same thing every year because you said you liked it once, everyone dumping their unwanted gifts on somebody, the fruitcake that has been regifted since 2009. The caption asks: fake the smile, or does your face tell the truth?
+- Kevin's face is locked in a fake grin for a year; he is buried to the neck in gifts. Greg2 is sad for a year. The Fridge is still in his hole.
+- Engine lessons: (1) `look()` in town18/shots.js hides any character standing between the camera and the shot's target (not the subject itself), which fixes most blocked shots in a crowded street. (2) A character who opens frame 1 at the front must move aside after it (GRP2), or he blocks every later close-up. (3) A tower built as a 3x3 grid coloured by `n%3` gives one face all one colour; colour by (i+j+k)%3. (4) To bury a standing character, move a kinematic box collider down with him; the road plane hides his legs. (5) A locked face that still talks reads well with the mouth frozen (no open mouth), so the captions carry it. Grandma's "hug you all year" was mush; "hug you, all year long" is clear.
+
 ## Numbers (17 Dec, 7 pm New York)
 - Is Your Fridge Running (16 Dec): 1,378 views, 71 likes, 31 shares, 9 saves, 15.5 s average watch. Still the most shared reel on the account: an everyday object with a point about YOUR habits.
 - The King Is a Toilet (17 Dec, 9:20 am NY): 1,661 views, 15 likes, 3 shares, 20.1 s average watch.
@@ -268,6 +278,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - (used in town15) Nobody takes the last slice.
 - (used in town16) The town photo is retaken until everybody's eyes are open.
 - (used in town17) Every argument is settled with rock paper scissors, even in court.
+- (used in town18) The face you make when you open a present stays on for a year.
 - Nobody is allowed to hang up first ("no, YOU hang up"). Grandma has been on the phone with Kevin for nine days and he needs to go.
 - Whoever says "I'll sleep when I'm dead" doesn't sleep until then. Kevin says it on day one of a new job.
 - Every "sorry, you're breaking up" makes you actually break into pieces. Kevin uses it to escape Grandma's calls.
@@ -294,6 +305,11 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Every "I'm not mad" makes you physically steam. Grandma has been not mad since 1974.
 - If you say "it's not a big deal", it grows into a big deal you have to carry. Kevin broke the duck's mirror.
 - Whoever reads the group chat last has to plan the next party. Kevin's phone is under a rock.
+- Every present must be re-gifted within a day, so the same fruitcake has gone round the town since 2009. Kevin finally gets it back.
+- Whoever says "I'm full" has to prove it with a stamp from the duck, or eat another plate. Grandma is cooking.
+- New Year's resolutions are legally binding. Kevin said "this year I'll say yes to everything".
+- If you put your shopping trolley back, everybody claps, forever. Kevin is in a hurry.
+- Every "happy new year" you say before midnight resets the clock. The whole town is stuck on 11:59.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
@@ -362,3 +378,8 @@ Blocky-town tools (world.js, see episodes/town01): `Blocky` avatars, `townies(n)
 - If You Don't Laugh in Two Seconds (town14, about 24 hours): 607 views, 439 reach, 3 likes, 0 shares, 18.8 s average watch. Unlike town12, it did not catch up after the slow start.
 - If You Don't Answer in Three Seconds (town13): 1,594 views, 20 likes, 1 share. Forget Why You Walked In (town12): 1,371 views, 21 likes, 1 share.
 - town16 (the photo retakes) posted at 12:54 pm NY. Hint, not a rule: views hold at 1,400-1,900 for most town videos, watch time 18-23 s, shares and comments stay near zero. town17 goes for a game everybody has played and argued about ("on shoot or after shoot?", "best of three!") and puts that question in the caption, since an either/or that people already fight about in real life may finally pull comments.
+
+## Numbers (24 Dec, 7 pm New York)
+- We Retake the Photo Until Everybody's Eyes Are Open (town16, about 6 hours): 1,520 views, 1,061 reach, 21 likes, 0 comments, 0 shares, 0 saves, 18.1 s average watch. Same range as the other town videos at 6 hours.
+- Nobody Takes the Last Slice (town15, about 24 hours): 1,608 views, 10 likes, 0 shares, 21.3 s. If You Don't Laugh in Two Seconds (town14): 611 views, 3 likes.
+- town17 (rock paper scissors court) posted at 6:53 pm NY. town18 goes out on Christmas Day, so it is a Christmas habit nearly everybody shares (faking the smile at a bad present, Grandma's same gift every year) with a "tag the friend whose grandma..." caption; a holiday that everyone is living that day may finally pull shares.
