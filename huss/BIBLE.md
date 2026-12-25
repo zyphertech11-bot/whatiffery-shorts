@@ -84,7 +84,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town16 | The town photo is retaken until everybody's eyes are open (take 41,228); camera flashes make Kevin sneeze, and you can't sneeze with your eyes open | Posted 24 Dec, 12:54 pm NY (media 18517410754097604) |
 | town17 | Every argument is settled with rock paper scissors, even in court (rock wins = a rock falls on the loser); the whole town sues Kevin for the sneeze and he only knows rock | Posted 24 Dec, 6:53 pm NY (media 18116606117618503) |
 | town18 | Whatever face you make when you open a present, you're stuck with for a year (a padlock clamps on); Grandma knitted Kevin a sweater of her own face | Posted 25 Dec (Christmas Day), 12:54 pm NY (media 18135346936693949) |
-| town19 | Nobody is allowed to hang up first: whoever does gets HUNG UP (a spring pad fires them onto the washing line over the street, pegged by the hood); Kevin has been on the phone with Grandma for nine days, she is standing right next to him, and he is on 3% | Ready, goes out 25 Dec, 7 pm NY run |
+| town19 | Nobody is allowed to hang up first: whoever does gets HUNG UP (a spring pad fires them onto the washing line over the street, pegged by the hood); Kevin has been on the phone with Grandma for nine days, she is standing right next to him, and he is on 3% | Posted 25 Dec (Christmas Day), 6:53 pm NY (media 17891022591587471) |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
