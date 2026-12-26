@@ -85,6 +85,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town17 | Every argument is settled with rock paper scissors, even in court (rock wins = a rock falls on the loser); the whole town sues Kevin for the sneeze and he only knows rock | Posted 24 Dec, 6:53 pm NY (media 18116606117618503) |
 | town18 | Whatever face you make when you open a present, you're stuck with for a year (a padlock clamps on); Grandma knitted Kevin a sweater of her own face | Posted 25 Dec (Christmas Day), 12:54 pm NY (media 18135346936693949) |
 | town19 | Nobody is allowed to hang up first: whoever does gets HUNG UP (a spring pad fires them onto the washing line over the street, pegged by the hood); Kevin has been on the phone with Grandma for nine days, she is standing right next to him, and he is on 3% | Posted 25 Dec (Christmas Day), 6:53 pm NY (media 17891022591587471) |
+| town20 | Every time you hit snooze, your alarm clock doubles in size; Kevin finally falls asleep after the nine-day call and set fourteen alarms, five minutes apart | Ready, goes out 26 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -222,6 +223,20 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Kevin is pegged to a snapped washing line, his phone is smashed. Grandma has started a new call with Linda. The town lies in the street.
 - Engine lessons: (1) A ragdoll standing on the ground with gravity 0 tips over when launched, because its feet drag on the ground: lift every part .35 before setting the launch velocity. (2) To pin a flying ragdoll to a point with a joint, snap all six parts back into their rest pose at the target and zero their velocities in the same step, or the joint yanks it upside down. (3) Kinematic anchors must never jump: ease any change in their path (here the extra sag when a doll is added) over half a second. (4) A raised arm of someone outside the line of sight can still cover a close-up; hide characters near the camera (within 4.5, 6.5 for ragdolls) and widen the line-of-sight test for ragdolls.
 
+### What town20 did (do not repeat)
+- Structure: the whole town asleep in beds in the snowy street; Greg2 slaps snooze, his clock doubles (FRIDGE > GARAGE), BRRRING, it hops and flings him out of bed across the road (frame 1, physics) > HUSS (the town hushing the alarm) > Kevin: first sleep in nine days (town19 callback) > "Nine. More. Minutes." (mug > toaster) > Grandma: "That's how Steve ended up under there" (Steve's legs out from under a house-size clock, STEVE (41 SNOOZES)) > "Relax. I set fourteen alarms. Five minutes apart." / "That's fourteen snoozes." > HUSS x4: slap, double, slap, double (dog, car, bus, building) > Kevin sits up: "The bigger the clock... the bigger the snooze button." > lies down on it: "Goodnight... forever." (holding snooze = it never stops growing; the hands spin all day; it passes the Mountain, crushes the shops) > Linda: "Get off the fucking button!" / "Nine more minutes..." (flip: now HE snoozes the town) > Grandma: "Breakfast, sweetie! BREAKFAST!" > "BREAKFAST?!" (he jumps up, the button pops) > the biggest alarm in history: HUSS, it hops twice, every bed in town flies, Kevin is flung off the top, TIMBER (it falls flat) > Kevin lands in his broken bed: "I'm awake! I'm fucking AWAKE!" > duck at night: "Good. It's bedtime." (9:00 PM, slept 15 hours) > Grandma: "Night night, sweetie. There was no breakfast." (new tiny clock) > 6:00 AM BRRRING > "Nine. More. Minutes." > loop.
+- HUSS is the town hushing any alarm (sign: ALARM? = HUSS! (WE ARE SLEEPING)).
+- Counter: GREG2'S SNOOZES 37/38, KEVIN'S SNOOZES 0, 1, 5, 9, 12, 15, counting up to 100 while he holds the button, ALARM RINGING!, KEVIN IS AWAKE, TIME 9:00 PM, NEXT ALARM 6:00 AM vs GREG2'S CLOCK FRIDGE/GARAGE, KEVIN'S CLOCK A MUG > TOASTER > A DOG > A CAR > A BUS > BUILDING > A HILL > MOUNTAIN > MOUNTAIN+ > HOPPING > TIMBER!, KEVIN'S BED BROKEN, KEVIN SLEPT 15 HOURS, NEW CLOCK A MUG > TOASTER.
+- New set and props: beds in the street (`bed()` in town20/shots.js: frame, mattress, pillow, blanket, headboard; a bed is one physics box and its sleeper rides in it), alarm clocks (`clock()`: twin bells, hammer that rings, face with moving hands, a SNOOZE bar on top that presses, `ring()`, `press()`, `setTime()`), Kevin's giant clock on a pivot rig that grows, hops and topples (`placeM()`, `Mstate()`), the night sky with moon and stars (swap the bigTown sky material), Grandma's tea mug and frying pan, the duck's SNOOZE POLICE badge and SNOOZE LOG, shops squashed (scale y) when the giant grows over them.
+- Relatable lines: "nine more minutes", setting fourteen alarms five minutes apart, "the snooze is the best bit", "breakfast!" as the only thing that gets you up, oversleeping and then being wide awake at bedtime.
+- Kevin is wide awake in a broken bed with a new tiny clock; his giant clock lies flat across the far end of the street; the shops near it are crushed; the town's beds are scattered.
+- Engine lessons: (1) `Sim` already has `this.k` (kinematic list) and `this.b`, so never use `S.k`/`S.b` as one-shot flags: the launch silently never fires. Use names like `S.kk`. (2) `bedPose(c,k,hip)` lays a character in bed (head to -z, face up) and sits them up about the hip with the legs staying under the blanket. (3) A face-up character is shot from above with camera roll (st.look's 4th argument, PI/2 gives image-up = +x) so the face reads upright. (4) The portrait frame is narrow: a bedside table must be within about 2 units of the head for both to fit in a close-up.
+
+## Numbers (25 Dec, 7 pm New York)
+- The Face You Make Opening a Present (town18, about 6 hours, Christmas Day): 1,587 views, 1,146 reach, 16 likes, 0 comments, 0 shares, 0 saves, 20.6 s average watch. Same range as the other town videos at 6 hours; Christmas Day did not pull shares.
+- Every Argument Is Settled With Rock Paper Scissors (town17, about 24 hours): 1,231 views, 890 reach, 11 likes, 0 shares, 15.9 s average watch. Still the weakest recent one except town14.
+- town19 (hang up first) posted at 6:53 pm NY on Christmas Day (media 17891022591587471). town20 stays with a habit nearly everybody has (snooze, many alarms, "nine more minutes") and asks "first alarm, or 14 of them?" in the caption.
+
 ## Numbers (25 Dec, 1 pm New York)
 - In This Town Every Argument Is Settled With Rock Paper Scissors (town17, about 18 hours): 1,128 views, 813 reach, 8 likes, 0 comments, 0 shares, 0 saves, 16.1 s average watch. Lowest town video at 18 hours except town14.
 - We Retake the Photo Until Everybody's Eyes Are Open (town16, about 24 hours): 1,565 views, 1,093 reach, 22 likes, 0 shares, 18.0 s average watch.
@@ -330,6 +345,12 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - If you take the last sip and put the carton back in the fridge, the carton moves into your bed. The Fridge keeps count.
 - Whoever says "I'll walk you out" has to walk them all the way home, and then they walk you back. Grandma lives across town.
 - Returns day: anything you return comes back angrier. Kevin returns the sweater of Grandma's face (town18).
+
+- (used in town20) Every time you hit snooze, your alarm clock doubles in size.
+- Whoever says "I'm up!" while still in bed has to get up and do a lap of the whole town. Grandma hears Kevin say it.
+- If you say "I'll go to bed early tonight", the bed comes to collect you at 8 pm. Kevin is out for dinner.
+- Every "I'll just check my phone for a second" freezes you for an hour; the town is full of frozen people. Kevin needs to cross the road.
+- Whoever leaves one sock in the washer has to marry the other sock. The Washer runs the ceremony.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.

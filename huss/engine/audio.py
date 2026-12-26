@@ -79,6 +79,10 @@ FX=dict(
  oof=lambda: np.sin(2*np.pi*np.cumsum(330-190*(q(.22)/.22))/SR)*np.sin(np.pi*q(.22)/.22)**.5*(1+.5*np.sin(2*np.pi*660*q(.22))),
  crickets=lambda: np.sin(2*np.pi*4300*q(1.1))*(np.sin(2*np.pi*28*q(1.1))>0)*((q(1.1)%.42)<.2)*.35,
  snail=lambda: resample_poly(snd('huss_a'),10,17)*.7,
+ alarm=lambda: (np.sin(2*np.pi*2350*q(.9))+.7*np.sin(2*np.pi*3120*q(.9)))*(.55+.45*np.sign(np.sin(2*np.pi*24*q(.9))))*np.clip((.9-q(.9))/.05,0,1)*.32,
+ bigalarm=lambda: np.tanh(2.2*(np.sin(2*np.pi*620*q(2.4))+.8*np.sin(2*np.pi*785*q(2.4))+.4*np.sin(2*np.pi*1240*q(2.4)))*(.5+.5*np.sign(np.sin(2*np.pi*13*q(2.4)))))*np.clip((2.4-q(2.4))/.3,0,1)*.5,
+ slap=lambda: nrm(bp(rng.normal(size=int(.09*SR)),600,5000))*np.exp(-q(.09)*45)*.9,
+ tick=lambda: nrm(bp(rng.normal(size=int(.03*SR)),2000,7000))*np.exp(-q(.03)*120)*.6,
  horn=lambda: sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
 idx={x['id']:x for x in L}; fx=np.zeros(N)
 for s in ep.get('sfx',[]):

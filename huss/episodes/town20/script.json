@@ -1,0 +1,410 @@
+{
+ "number": "town20",
+ "title": "In This Town, Every Snooze Doubles Your Alarm Clock",
+ "tail": 0.5,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, every time you hit snooze, your alarm clock DOUBLES in size.",
+   "speed": 0.84,
+   "gap": 0.35,
+   "say": "In this town, every time you hit snooze, your alarm clock doubles in size."
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.7
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I just fell asleep for the first time in NINE DAYS.",
+   "speed": 0.86,
+   "gap": 0.4,
+   "say": "And I just fell asleep for the first time in nine days."
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "Nine. More. Minutes.",
+   "speed": 0.7,
+   "gap": 0.4,
+   "say": "Nine more minutes."
+  },
+  {
+   "id": "a4",
+   "who": "grandma",
+   "text": "Sweetie, don't! That's how Steve ended up under THERE.",
+   "speed": 0.88,
+   "gap": 0.12,
+   "say": "Sweetie, don't! That's how Steve ended up under there."
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Relax. I set FOURTEEN alarms. Five minutes apart.",
+   "speed": 0.86,
+   "gap": 0.1,
+   "say": "Relax. I set fourteen alarms. Five minutes apart."
+  },
+  {
+   "id": "a6",
+   "who": "grandma",
+   "text": "Oh, sweetie. That's FOURTEEN snoozes.",
+   "speed": 0.88,
+   "gap": 0.3,
+   "say": "Oh, sweetie. That's fourteen snoozes."
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 0.55
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Wait. The bigger the clock... the bigger the SNOOZE BUTTON.",
+   "speed": 0.86,
+   "gap": 0.12,
+   "say": "Wait. The bigger the clock, the bigger the snooze button."
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Goodnight... FOREVER.",
+   "speed": 0.74,
+   "gap": 1.3,
+   "say": "Goodnight, forever."
+  },
+  {
+   "id": "c1",
+   "who": "linda",
+   "text": "Kevin! Get off the fucking BUTTON!",
+   "speed": 0.88,
+   "gap": 0.1,
+   "say": "Kevin! Get off the fucking button!"
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "Nine more minutes...",
+   "speed": 0.68,
+   "gap": 0.15,
+   "say": "Nine more minutes."
+  },
+  {
+   "id": "c3",
+   "who": "grandma",
+   "text": "Breakfast, sweetie! BREAKFAST!",
+   "speed": 0.88,
+   "gap": 0.1,
+   "say": "Breakfast, sweetie! Breakfast!"
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "BREAKFAST?!",
+   "speed": 0.8,
+   "gap": 0.25,
+   "say": "Breakfast?"
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 2.3
+  },
+  {
+   "id": "d1",
+   "who": "kevin",
+   "text": "I'm awake! I'm fucking AWAKE!",
+   "speed": 0.86,
+   "gap": 0.1,
+   "say": "I'm awake! I'm fucking awake!"
+  },
+  {
+   "id": "d2",
+   "who": "duck",
+   "text": "Good. It's bedtime.",
+   "speed": 0.78,
+   "gap": 0.4
+  },
+  {
+   "id": "d3",
+   "who": "grandma",
+   "text": "Night night, sweetie. There was no breakfast.",
+   "speed": 0.88,
+   "gap": 0.55
+  },
+  {
+   "id": "d4",
+   "who": "kevin",
+   "text": "Nine. More. Minutes.",
+   "speed": 0.7,
+   "gap": 0.1,
+   "say": "Nine more minutes."
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "slap",
+   "dt": 2.25,
+   "g": 0.5
+  },
+  {
+   "line": "a1",
+   "fx": "pop",
+   "dt": 2.92,
+   "g": 0.4
+  },
+  {
+   "line": "a1",
+   "fx": "alarm",
+   "dt": 3.05,
+   "g": 0.35
+  },
+  {
+   "line": "a1",
+   "fx": "boing",
+   "dt": 3.35,
+   "g": 0.4
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 3.4,
+   "g": 0.3
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 4.25,
+   "g": 0.45
+  },
+  {
+   "line": "a2",
+   "fx": "alarm",
+   "dt": 0.05,
+   "g": 0.32,
+   "edge": "end"
+  },
+  {
+   "line": "a3",
+   "fx": "slap",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a3",
+   "fx": "pop",
+   "dt": 0.1,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "alarm",
+   "dt": -0.3,
+   "g": 0.33
+  },
+  {
+   "line": "h2",
+   "fx": "alarm",
+   "dt": 0.25,
+   "g": 0.3
+  },
+  {
+   "line": "h2",
+   "fx": "alarm",
+   "dt": 0.55,
+   "g": 0.28
+  },
+  {
+   "line": "h2",
+   "fx": "slap",
+   "dt": 0.0,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.05,
+   "g": 0.35
+  },
+  {
+   "line": "h2",
+   "fx": "slap",
+   "dt": 0.21,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.26,
+   "g": 0.35
+  },
+  {
+   "line": "h2",
+   "fx": "slap",
+   "dt": 0.42,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.47,
+   "g": 0.35
+  },
+  {
+   "line": "h2",
+   "fx": "slap",
+   "dt": 0.63,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.68,
+   "g": 0.35
+  },
+  {
+   "line": "b2",
+   "fx": "riser",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b2",
+   "fx": "creak",
+   "dt": 0.5,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "pop",
+   "dt": 0.0,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c4",
+   "fx": "bigalarm",
+   "dt": 0.05,
+   "g": 0.65,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.35,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.4,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "whistle",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.95,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "creak",
+   "dt": 1.2,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.75,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 2.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 2.0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "crickets",
+   "dt": -0.2,
+   "g": 0.22
+  },
+  {
+   "line": "d3",
+   "fx": "crickets",
+   "dt": 0.1,
+   "g": 0.2
+  },
+  {
+   "line": "d3",
+   "fx": "alarm",
+   "dt": 0.15,
+   "g": 0.32,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "slap",
+   "dt": 0.03,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d4",
+   "fx": "pop",
+   "dt": 0.08,
+   "g": 0.4,
+   "edge": "end"
+  }
+ ]
+}
