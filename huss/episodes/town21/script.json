@@ -1,0 +1,367 @@
+{
+ "number": "town21",
+ "title": "In This Town, You Wait Thirty Minutes After Eating",
+ "tail": 0.5,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, you have to wait THIRTY MINUTES after eating before you go in the water.",
+   "say": "In this town, you have to wait thirty minutes after eating before you go in the water.",
+   "speed": 0.86,
+   "gap": 0.3
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.6
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And Grandma's barbecue just set my pants on FIRE.",
+   "say": "And Grandma's barbecue just set my pants on fire.",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "Water! WATER!",
+   "say": "Water! Water!",
+   "speed": 0.82,
+   "gap": 0.1
+  },
+  {
+   "id": "a4",
+   "who": "grandma",
+   "text": "Sweetie, no! You just ATE!",
+   "say": "Sweetie, no! You just ate!",
+   "speed": 0.88,
+   "gap": 0.1
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "It was ONE tiny pea!",
+   "say": "It was one tiny pea!",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "a6",
+   "who": "duck",
+   "text": "Wait thirty minutes.",
+   "speed": 0.78,
+   "gap": 0.15
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "In thirty minutes, I'll be a fucking BARBECUE!",
+   "say": "In thirty minutes, I'll be a fucking barbecue!",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a8",
+   "who": "grandma",
+   "text": "Ooh, barbecue! Burger, sweetie?",
+   "say": "Ooh, barbecue! Burger, sweetie?",
+   "speed": 0.88,
+   "gap": 0.5
+  },
+  {
+   "id": "a9",
+   "who": "kevin",
+   "text": "Grandma! Every bite RESETS it!",
+   "say": "Grandma! Every bite resets it!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a10",
+   "who": "grandma",
+   "text": "Then eat FASTER, sweetie. You're so thin.",
+   "say": "Then eat faster, sweetie. You're so thin.",
+   "speed": 0.88,
+   "gap": 0.55
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Wait. The whole town ate at TWELVE...",
+   "say": "Wait. The whole town ate at twelve.",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Holy shit, it's twelve THIRTY! Everybody IN!",
+   "say": "Holy shit, it's twelve thirty! Everybody in!",
+   "speed": 0.88,
+   "gap": 0.15
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 2.2
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Ha! The fire is OUT! And I never went IN the water!",
+   "say": "Ha! The fire is out! And I never went in the water!",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "c2",
+   "who": "duck",
+   "text": "You're standing in it.",
+   "speed": 0.78,
+   "gap": 0.12
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "And you ate a hot dog two minutes ago.",
+   "speed": 0.8,
+   "gap": 0.3
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "say": "Oh, fuck.",
+   "speed": 0.8,
+   "gap": 0.2
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 1.7
+  },
+  {
+   "id": "d1",
+   "who": "grandma",
+   "text": "Oh, sweetie, you're on fire AGAIN! Have a sausage.",
+   "say": "Oh, sweetie, you're on fire again! Have a sausage.",
+   "speed": 0.88,
+   "gap": 0.25
+  },
+  {
+   "id": "d2",
+   "who": "duck",
+   "text": "Wait thirty minutes.",
+   "speed": 0.78,
+   "gap": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.6,
+   "g": 0.3
+  },
+  {
+   "line": "a1",
+   "fx": "splash",
+   "dt": 2.1,
+   "g": 0.45
+  },
+  {
+   "line": "a1",
+   "fx": "whistle",
+   "dt": 2.6,
+   "g": 0.3
+  },
+  {
+   "line": "a1",
+   "fx": "rumble",
+   "dt": 3.0,
+   "g": 0.35
+  },
+  {
+   "line": "a1",
+   "fx": "splash",
+   "dt": 3.5,
+   "g": 0.5
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 3.55,
+   "g": 0.3
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 4.6,
+   "g": 0.45
+  },
+  {
+   "line": "a2",
+   "fx": "whoosh",
+   "dt": 1.85,
+   "g": 0.4
+  },
+  {
+   "line": "a8",
+   "fx": "plop",
+   "dt": 0.1,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a8",
+   "fx": "ding",
+   "dt": 0.2,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a10",
+   "fx": "plop",
+   "dt": 0.1,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a10",
+   "fx": "ding",
+   "dt": 0.2,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a10",
+   "fx": "whoosh",
+   "dt": 0.25,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.15,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "splash",
+   "dt": 0.25,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "boom",
+   "dt": 0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whistle",
+   "dt": 0.75,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "splash",
+   "dt": 1.6,
+   "g": 0.65,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "rumble",
+   "dt": 1.62,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "rustle",
+   "dt": -0.35,
+   "g": 0.25
+  },
+  {
+   "line": "c4",
+   "fx": "rumble",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "splash",
+   "dt": 0.0,
+   "g": 0.55
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.1,
+   "g": 0.35
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.1,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.1500000000000001,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 1.1500000000000001,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "d2",
+   "fx": "tick",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b2",
+   "fx": "ding",
+   "dt": 0.72,
+   "g": 0.35
+  },
+  {
+   "line": "a2",
+   "fx": "crash",
+   "dt": 1.9,
+   "g": 0.15
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.15,
+   "g": 0.25,
+   "edge": "end"
+  }
+ ]
+}
