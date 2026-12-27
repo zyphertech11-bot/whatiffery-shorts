@@ -1,0 +1,445 @@
+{
+ "number": "town23",
+ "title": "In This Town, You Only Get Two Whats",
+ "tail": 0.7,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, you only get two WHATS. The third time, you have to say YES.",
+   "speed": 0.78,
+   "gap": 0.25,
+   "say": "In this town, you only get two whats. The third time, you have to say yes."
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.6
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And Baby Fridge got a DRUM KIT for Christmas.",
+   "speed": 0.84,
+   "gap": 0.15,
+   "say": "And Baby Fridge got a drum kit for Christmas."
+  },
+  {
+   "id": "a3",
+   "who": "fridge",
+   "text": "Sixty hours, Kevin. I'd leave, but I'm STUCK in a HOLE.",
+   "speed": 0.88,
+   "gap": 0.15,
+   "say": "Sixty hours, Kevin. I'd leave, but I'm stuck in a hole."
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Relax. He can NOT hear me. So after two whats... he HAS to say yes!",
+   "speed": 0.84,
+   "gap": 0.15,
+   "say": "Relax. He can not hear me. So after two whats, he has to say yes!"
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Buddy! Can you STOP?",
+   "speed": 0.84,
+   "gap": 0.1,
+   "say": "Buddy! Can you stop?"
+  },
+  {
+   "id": "a6",
+   "who": "baby",
+   "text": "What?",
+   "speed": 0.85,
+   "gap": 0.1
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "STOP!",
+   "speed": 0.84,
+   "gap": 0.1,
+   "say": "Stop!"
+  },
+  {
+   "id": "a8",
+   "who": "baby",
+   "text": "WHAT?!",
+   "speed": 0.85,
+   "gap": 0.15,
+   "say": "What?!"
+  },
+  {
+   "id": "a9",
+   "who": "kevin",
+   "text": "Gotcha. Say YES!",
+   "speed": 0.84,
+   "gap": 0.3,
+   "say": "Gotcha. Say yes!"
+  },
+  {
+   "id": "b1",
+   "who": "baby",
+   "text": "...Fine. Yes.",
+   "speed": 0.8,
+   "gap": 0.55,
+   "say": "Fine. Yes."
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Ahh. Peace and fucking quiet.",
+   "speed": 0.82,
+   "gap": 0.45
+  },
+  {
+   "id": "b3",
+   "who": "baby",
+   "text": "Kevin? Can I have a BIGGER drum?",
+   "speed": 0.85,
+   "gap": 0.12,
+   "say": "Kevin? Can I have a bigger drum?"
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "What?",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b5",
+   "who": "duck",
+   "text": "Careful, Kevin. That's ONE what.",
+   "speed": 0.8,
+   "gap": 0.12,
+   "say": "Careful, Kevin. That's one what."
+  },
+  {
+   "id": "b6",
+   "who": "baby",
+   "text": "Can I play the whole STREET?",
+   "speed": 0.85,
+   "gap": 0.12,
+   "say": "Can I play the whole street?"
+  },
+  {
+   "id": "b7",
+   "who": "kevin",
+   "text": "WHAT?",
+   "speed": 0.84,
+   "gap": 0.4,
+   "say": "What?"
+  },
+  {
+   "id": "b8",
+   "who": "kevin",
+   "text": "...Haha. Yeah! Totally!",
+   "speed": 0.84,
+   "gap": 0.1,
+   "say": "Haha. Yeah! Totally!"
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "c1",
+   "who": "fridge",
+   "text": "Kevin. He's my son. RUN.",
+   "speed": 0.86,
+   "gap": 0.12,
+   "say": "Kevin. He's my son. Run."
+  },
+  {
+   "id": "c2",
+   "who": "baby",
+   "text": "One, two, three, FOUR!",
+   "speed": 0.74,
+   "gap": 1.6,
+   "say": "One, two, three, four!"
+  },
+  {
+   "id": "c3",
+   "who": "fridge",
+   "text": "I'm OUT! I'm FREE!",
+   "speed": 0.86,
+   "gap": 0.9,
+   "say": "I'm out! I'm free!"
+  },
+  {
+   "id": "c4",
+   "who": "fridge",
+   "text": "...Nope.",
+   "speed": 0.86,
+   "gap": 0.4,
+   "say": "Nope."
+  },
+  {
+   "id": "c5",
+   "who": "grandma",
+   "text": "Sweetie! Are you okay?",
+   "speed": 0.88,
+   "gap": 0.15
+  },
+  {
+   "id": "c6",
+   "who": "kevin",
+   "text": "What?",
+   "speed": 0.84,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": -0.05,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 1.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 3.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 5.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 7.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 9.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 11.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 13.95,
+   "g": 0.09
+  },
+  {
+   "line": "a1",
+   "fx": "drums",
+   "dt": 15.95,
+   "g": 0.09,
+   "dur": 0.583
+  },
+  {
+   "line": "h1",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.6
+  },
+  {
+   "line": "h1",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.35
+  },
+  {
+   "line": "h1",
+   "fx": "oof",
+   "dt": 0.14,
+   "g": 0.3
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 1.15,
+   "g": 0.45
+  },
+  {
+   "line": "b1",
+   "fx": "tick",
+   "dt": 0.55,
+   "g": 0.4
+  },
+  {
+   "line": "b1",
+   "fx": "tick",
+   "dt": 0.7,
+   "g": 0.35
+  },
+  {
+   "line": "b2",
+   "fx": "eee",
+   "dt": -0.45,
+   "g": 0.07
+  },
+  {
+   "line": "b4",
+   "fx": "eee",
+   "dt": -0.25,
+   "g": 0.05
+  },
+  {
+   "line": "b7",
+   "fx": "eee",
+   "dt": -0.25,
+   "g": 0.05
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0,
+   "g": 0.5
+  },
+  {
+   "line": "c1",
+   "fx": "creak",
+   "dt": 0.706000000000001,
+   "g": 0.35
+  },
+  {
+   "line": "c1",
+   "fx": "pop",
+   "dt": 1.056000000000001,
+   "g": 0.4
+  },
+  {
+   "line": "c1",
+   "fx": "creak",
+   "dt": 1.570000000000001,
+   "g": 0.35
+  },
+  {
+   "line": "c1",
+   "fx": "pop",
+   "dt": 1.920000000000001,
+   "g": 0.4
+  },
+  {
+   "line": "c2",
+   "fx": "slap",
+   "dt": -0.03,
+   "g": 0.5
+  },
+  {
+   "line": "c2",
+   "fx": "slap",
+   "dt": 0.18999999999999886,
+   "g": 0.5
+  },
+  {
+   "line": "c2",
+   "fx": "slap",
+   "dt": 0.3609999999999982,
+   "g": 0.5
+  },
+  {
+   "line": "c2",
+   "fx": "slap",
+   "dt": 0.5430000000000004,
+   "g": 0.5
+  },
+  {
+   "line": "c2",
+   "fx": "boom",
+   "dt": 0.1,
+   "g": 0.75,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "crash",
+   "dt": 0.12,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "rumble",
+   "dt": 0.1,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "crash",
+   "dt": 0.5,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 1.5,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "oof",
+   "dt": 1.55,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 1.8,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "whoosh",
+   "dt": -0.2,
+   "g": 0.3
+  },
+  {
+   "line": "c4",
+   "fx": "thud",
+   "dt": -0.2,
+   "g": 0.6
+  },
+  {
+   "line": "c4",
+   "fx": "plop",
+   "dt": -0.15,
+   "g": 0.3
+  }
+ ],
+ "music_off": [
+  [
+   "a1",
+   "b2"
+  ]
+ ]
+}

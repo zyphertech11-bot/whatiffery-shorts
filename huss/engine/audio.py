@@ -52,7 +52,28 @@ for at,a in parts: add(voice,a,at)
 q=lambda d: np.arange(int(d*SR))/SR
 bp=lambda x,lo,hi: sosfilt(butter(2,[lo,hi],'band',fs=SR,output='sos'),x)
 nrm=lambda x: x/abs(x).max()
+def _drums(D=2.0):
+    o=np.zeros(int(D*SR));r=np.random.default_rng(23)
+    def hit(at,x):
+        i=int(at*SR);n=min(len(x),len(o)-i)
+        if n>0:o[i:i+n]+=x[:n]
+    kick=lambda: np.sin(2*np.pi*(52*q(.3)+90*(1-np.exp(-q(.3)*30))/30))*np.exp(-q(.3)*9)
+    snare=lambda: nrm(bp(r.normal(size=int(.22*SR)),900,6500))*np.exp(-q(.22)*17)*.7+np.sin(2*np.pi*190*q(.22))*np.exp(-q(.22)*22)*.5
+    tom=lambda f: np.sin(2*np.pi*np.cumsum(f*(1-.3*q(.35)/.35))/SR)*np.exp(-q(.35)*9)*.8
+    crash=lambda: nrm(bp(r.normal(size=int(1.2*SR)),3000,11000))*np.exp(-q(1.2)*3)*.45
+    hat=lambda: nrm(bp(r.normal(size=int(.05*SR)),6000,12000))*np.exp(-q(.05)*70)*.3
+    for k in range(16):
+        at=k*D/16
+        hit(at,hat())
+        if k%4==0:hit(at,kick())
+        if k%4==2:hit(at,snare())
+        if k in(10,11,13,14,15):hit(at,tom([300,250,200,170,140][[10,11,13,14,15].index(k)]))
+        if k==0:hit(at,crash())
+        if k in(7,9):hit(at,kick()*.8)
+    return np.tanh(o*1.2)
 FX=dict(
+ drums=_drums,
+ eee=lambda: np.sin(2*np.pi*4200*q(2.6))*np.clip(q(2.6)/.08,0,1)*np.exp(-q(2.6)*1.1)*.5,
  buzz=lambda: np.tanh(2.5*np.sin(2*np.pi*165*q(.42))+np.sin(2*np.pi*330*q(.42)))*np.clip(np.minimum(q(.42),.42-q(.42))/.01,0,1)*.5,
  beep=lambda: np.sin(2*np.pi*np.where(q(.3)<.15,980,740)*q(.3))*np.clip((.3-q(.3))/.02,0,1)*.4,
  hic=lambda: np.tanh(2*sum(np.sin(2*np.pi*k*np.cumsum(420+900*(q(.13)/.13)**1.5)/SR)/k for k in(1,2,3)))*np.sin(np.pi*np.clip(q(.13)/.13,0,1))**.5*.6,
@@ -86,7 +107,7 @@ FX=dict(
  horn=lambda: sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
 idx={x['id']:x for x in L}; fx=np.zeros(N)
 for s in ep.get('sfx',[]):
-    x=idx[s['line']]; add(fx,FX[s['fx']](),(x['start'] if s.get('edge','start')=='start' else x['end'])+s.get('dt',0),s.get('g',.3))
+    x=idx[s['line']]; a_=FX[s['fx']](); a_=a_[:int(s['dur']*SR)]*np.clip((s['dur']-np.arange(min(len(a_),int(s['dur']*SR)))/SR)/.03,0,1) if s.get('dur') else a_; add(fx,a_,(x['start'] if s.get('edge','start')=='start' else x['end'])+s.get('dt',0),s.get('g',.3))
 # quiet sneaky pizzicato bed
 mus=np.zeros(N); st=.21; bass=[40,None,47,None,43,None,47,None,45,None,52,None,47,None,46,None]; mel=[None,64,None,67,None,None,71,None,None,69,None,64,None,66,None,None]
 pl=lambda m,d,k: np.sin(2*np.pi*440*2**((m-69)/12)*q(d))*np.exp(-q(d)*k)+.35*np.sin(4*np.pi*440*2**((m-69)/12)*q(d))*np.exp(-q(d)*k*1.6)
