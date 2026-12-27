@@ -87,7 +87,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town19 | Nobody is allowed to hang up first: whoever does gets HUNG UP (a spring pad fires them onto the washing line over the street, pegged by the hood); Kevin has been on the phone with Grandma for nine days, she is standing right next to him, and he is on 3% | Posted 25 Dec (Christmas Day), 6:53 pm NY (media 17891022591587471) |
 | town20 | Every time you hit snooze, your alarm clock doubles in size; Kevin finally falls asleep after the nine-day call and set fourteen alarms, five minutes apart | Posted 26 Dec, 12:54 pm NY (media 18221734282362898) |
 | town21 | You have to wait thirty minutes after eating before you go in the water (the water spits you out); Grandma's barbecue sets Kevin's pants on fire, and every bite she feeds him resets his thirty minutes | Posted 26 Dec, 6:54 pm NY (media 18025810787952066) |
-| town22 | If you push a door that says PULL, the door pushes back; Grandma is coming with another sweater of her face, Kevin hides in the shoe shop (where the whole town is already hiding) | Ready, goes out 27 Dec, 1 pm NY run |
+| town22 | If you push a door that says PULL, the door pushes back; Grandma is coming with another sweater of her face, Kevin hides in the shoe shop (where the whole town is already hiding) | Posted 27 Dec, 12:53 pm NY (media 18108912512641457) |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
