@@ -1,0 +1,354 @@
+{
+ "number": "town22",
+ "title": "In This Town, the Door Pushes Back",
+ "tail": 0.75,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you push a door that says PULL... the door pushes BACK.",
+   "say": "In this town, if you push a door that says pull, the door pushes back.",
+   "speed": 0.74,
+   "gap": 0.3
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 0.55
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And Grandma's coming with ANOTHER sweater of her face.",
+   "say": "And Grandma's coming with another sweater of her face.",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "a3",
+   "who": "grandma",
+   "text": "Sweetie! This one has my face on BOTH sides!",
+   "say": "Sweetie! This one has my face on both sides!",
+   "speed": 0.88,
+   "gap": 0.15
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Shit. I have to HIDE!",
+   "say": "Shit. I have to hide!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Pull. Pull. PULL.",
+   "say": "Pull. Pull. Pull.",
+   "speed": 0.72,
+   "gap": 1.15
+  },
+  {
+   "id": "a6",
+   "who": "linda",
+   "text": "Kevin! You read it OUT LOUD!",
+   "say": "Kevin! You read it out loud!",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "My hands don't listen to my EYES!",
+   "say": "My hands don't listen to my eyes!",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "a8",
+   "who": "grandma",
+   "text": "Hold still, sweetie! I need to measure your neck!",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "a9",
+   "who": "kevin",
+   "text": "Okay. Eyes shut. And... PULL!",
+   "say": "Okay. Eyes shut. And... pull!",
+   "speed": 0.84,
+   "gap": 0.45
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Ha! I'm IN!",
+   "say": "Ha! I'm in!",
+   "speed": 0.84,
+   "gap": 0.45
+  },
+  {
+   "id": "b2",
+   "who": "duck",
+   "text": "Shh! She made one for EVERYBODY.",
+   "say": "Shh! She made one for everybody.",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "So you all hide in a SHOE shop?",
+   "say": "So you all hide in a shoe shop?",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "b4",
+   "who": "duck",
+   "text": "Safest place in town. Nobody can open the door.",
+   "speed": 0.8,
+   "gap": 0.4
+  },
+  {
+   "id": "b5",
+   "who": "kevin",
+   "text": "...I just did.",
+   "say": "I just did.",
+   "speed": 0.82,
+   "gap": 0.4
+  },
+  {
+   "id": "b6",
+   "who": "grandma",
+   "text": "Ooh, it's a PULL door! Thank you, sweetie!",
+   "say": "Ooh, it's a pull door! Thank you, sweetie!",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 2.1
+  },
+  {
+   "id": "c1",
+   "who": "grandma",
+   "text": "Oh good! More for you!",
+   "speed": 0.88,
+   "gap": 0.12,
+   "say": "Oh good! More for you!"
+  },
+  {
+   "id": "c2",
+   "who": "grandma",
+   "text": "Don't push it, sweetie. It's a PULLover!",
+   "say": "Don't push it, sweetie. It's a pullover!",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "I'm not wearing your fucking FACE!",
+   "say": "I'm not wearing your fucking face!",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 2,
+   "gap": 1.7
+  },
+  {
+   "id": "d1",
+   "who": "kevin",
+   "text": "Pull... pull...",
+   "say": "Pull. Pull.",
+   "speed": 0.8,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "squeak",
+   "dt": 1.0,
+   "g": 0.2
+  },
+  {
+   "line": "a1",
+   "fx": "boing",
+   "dt": 2.76,
+   "g": 0.5
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 2.8,
+   "g": 0.35
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": -0.1,
+   "g": 0.5
+  },
+  {
+   "line": "a3",
+   "fx": "whoosh",
+   "dt": 1.75,
+   "g": 0.25
+  },
+  {
+   "line": "a5",
+   "fx": "squeak",
+   "dt": 0.7,
+   "g": 0.2
+  },
+  {
+   "line": "a5",
+   "fx": "boing",
+   "dt": 0.08,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a5",
+   "fx": "whoosh",
+   "dt": 0.12,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "a5",
+   "fx": "thud",
+   "dt": 0.95,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a6",
+   "fx": "pop",
+   "dt": -0.22,
+   "g": 0.35
+  },
+  {
+   "line": "a9",
+   "fx": "creak",
+   "dt": 1.08,
+   "g": 0.45
+  },
+  {
+   "line": "a9",
+   "fx": "whoosh",
+   "dt": 1.3,
+   "g": 0.2
+  },
+  {
+   "line": "b5",
+   "fx": "crickets",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "rumble",
+   "dt": -0.05,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.48,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "boom",
+   "dt": 0.5,
+   "g": 0.55
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 0.55,
+   "g": 0.5
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 0.75,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 1.2,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "oof",
+   "dt": 1.25,
+   "g": 0.3
+  },
+  {
+   "line": "c1",
+   "fx": "creak",
+   "dt": -0.5,
+   "g": 0.35
+  },
+  {
+   "line": "c3",
+   "fx": "pop",
+   "dt": 0.9,
+   "g": 0.3
+  },
+  {
+   "line": "h3",
+   "fx": "boing",
+   "dt": 0,
+   "g": 0.5
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.35,
+   "g": 0.5
+  },
+  {
+   "line": "d1",
+   "fx": "squeak",
+   "dt": 0.3,
+   "g": 0.2
+  },
+  {
+   "line": "d1",
+   "fx": "boing",
+   "dt": 0.08,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "d1",
+   "fx": "whoosh",
+   "dt": 0.12,
+   "g": 0.35,
+   "edge": "end"
+  }
+ ]
+}
