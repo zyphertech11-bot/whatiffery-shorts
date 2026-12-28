@@ -1,0 +1,544 @@
+{
+ "number": "town24",
+ "title": "In This Town, the More You Press a Button, the Faster It Works",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, the more times you press a button, the FASTER it works.",
+   "speed": 0.8,
+   "gap": 0.1,
+   "say": "In this town, the more times you press a button, the faster it works."
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 1.1
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I'm FREEZING. The soup van closes in ONE minute.",
+   "speed": 0.84,
+   "gap": 0.2,
+   "say": "And I'm freezing. The soup van closes in one minute."
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "Okay. One press.",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "a4",
+   "who": "duck",
+   "text": "One press? That's a FORTY-minute wait.",
+   "speed": 0.8,
+   "gap": 0.15,
+   "say": "One press? That's a forty minute wait."
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Then I'll press it a HUNDRED fucking times!",
+   "speed": 0.8,
+   "gap": 0.35,
+   "say": "Then I'll press it a hundred fucking times!"
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "text": "It said WALK for a MILLISECOND!",
+   "speed": 0.84,
+   "gap": 0.15,
+   "say": "It said walk for a millisecond!"
+  },
+  {
+   "id": "a7",
+   "who": "duck",
+   "text": "Everybody presses it a hundred times.",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "a8",
+   "who": "duck",
+   "text": "Nobody's crossed since 2019.",
+   "speed": 0.8,
+   "gap": 0.4,
+   "say": "Nobody's crossed since twenty nineteen."
+  },
+  {
+   "id": "a9",
+   "who": "grandma",
+   "text": "You don't need a button, sweetie.",
+   "speed": 0.88,
+   "gap": 0.1
+  },
+  {
+   "id": "b1",
+   "who": "grandma",
+   "text": "You are my little BUTTON!",
+   "speed": 0.88,
+   "gap": 0.45,
+   "say": "You are my little button!"
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "...Holy shit. I'm a button.",
+   "speed": 0.82,
+   "gap": 0.45,
+   "say": "Holy shit. I'm a button."
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "Grandma! Press me! A LOT!",
+   "speed": 0.86,
+   "gap": 0.1,
+   "say": "Grandma! Press me! A lot!"
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 0.05
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "Too FAAAST!",
+   "speed": 0.8,
+   "gap": 1.25,
+   "say": "Too fast!"
+  },
+  {
+   "id": "b5",
+   "who": "toaster",
+   "text": "You went THROUGH my van!",
+   "speed": 0.84,
+   "gap": 0.12,
+   "say": "You went through my van!"
+  },
+  {
+   "id": "b6",
+   "who": "kevin",
+   "text": "But I'm ACROSS!",
+   "speed": 0.84,
+   "gap": 0.3,
+   "say": "But I'm across!"
+  },
+  {
+   "id": "b7",
+   "who": "grandma",
+   "text": "Sweetie! The soup landed over HERE!",
+   "speed": 0.84,
+   "gap": 0.4,
+   "say": "Sweetie! The soup landed over here!"
+  },
+  {
+   "id": "b8",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "speed": 0.82,
+   "gap": 0.35,
+   "say": "Oh, fuck."
+  },
+  {
+   "id": "b9",
+   "who": "kevin",
+   "text": "One press.",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "c1",
+   "who": "duck",
+   "text": "Forty minutes.",
+   "speed": 0.8,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 0.3,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 0.48,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 0.66,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 0.84,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 1.02,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 1.2,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 1.38,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 1.56,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 1.74,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 1.92,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 2.1,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 2.28,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 2.46,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 2.64,
+   "g": 0.32
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 2.82,
+   "g": 0.32
+  },
+  {
+   "line": "h1",
+   "fx": "tick",
+   "dt": 0.0,
+   "g": 0.4
+  },
+  {
+   "line": "h1",
+   "fx": "tick",
+   "dt": 0.21,
+   "g": 0.4
+  },
+  {
+   "line": "h1",
+   "fx": "tick",
+   "dt": 0.42,
+   "g": 0.4
+  },
+  {
+   "line": "h1",
+   "fx": "beep",
+   "dt": 0.05,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "screech",
+   "dt": 0.12,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "crash",
+   "dt": 0.62,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.95,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a3",
+   "fx": "beep",
+   "dt": 0.45,
+   "g": 0.35
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.38,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.455,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.53,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.605,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.68,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.755,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.83,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.905,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.98,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.055,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.13,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.205,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.28,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.355,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.43,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.505,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.58,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.655,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.73,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.805,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 1.88,
+   "g": 0.26
+  },
+  {
+   "line": "a5",
+   "fx": "beep",
+   "dt": 0.22,
+   "g": 0.3,
+   "dur": 0.08,
+   "edge": "end"
+  },
+  {
+   "line": "b1",
+   "fx": "squeak",
+   "dt": 0.99,
+   "g": 0.45
+  },
+  {
+   "line": "b1",
+   "fx": "whoosh",
+   "dt": 1.0,
+   "g": 0.22
+  },
+  {
+   "line": "h2",
+   "fx": "squeak",
+   "dt": 0.0,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "squeak",
+   "dt": 0.21,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "squeak",
+   "dt": 0.42,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "squeak",
+   "dt": 0.63,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "boom",
+   "dt": 0,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "crash",
+   "dt": 0.12,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "boom",
+   "dt": 0.1,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "splash",
+   "dt": 0.18,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "rumble",
+   "dt": 0.12,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "thud",
+   "dt": 0.55,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "plop",
+   "dt": 1.1,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b9",
+   "fx": "beep",
+   "dt": 0.3,
+   "g": 0.35
+  }
+ ]
+}

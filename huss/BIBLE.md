@@ -89,6 +89,7 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 | town21 | You have to wait thirty minutes after eating before you go in the water (the water spits you out); Grandma's barbecue sets Kevin's pants on fire, and every bite she feeds him resets his thirty minutes | Posted 26 Dec, 6:54 pm NY (media 18025810787952066) |
 | town22 | If you push a door that says PULL, the door pushes back; Grandma is coming with another sweater of her face, Kevin hides in the shoe shop (where the whole town is already hiding) | Posted 27 Dec, 12:53 pm NY (media 18108912512641457) |
 | town23 | You only get two "whats"; the third time you have to say yes. Baby Fridge got a drum kit for Christmas and has drummed for 60 hours; Kevin uses the rule to make him stop, then he is the deaf one | Posted 27 Dec, 6:53 pm NY (media 17890622394510977) |
+| town24 | The more times you press a button, the faster it works; Kevin is freezing and the soup van across the road closes in one minute, but everybody mashes the crossing button so WALK lasts a millisecond. Grandma: "You are my little button!" | Ready, goes out 28 Dec, 1 pm NY run |
 
 ### What town03 did (do not repeat)
 - Structure: hiccup > cure by scaring > grandma's "I've seen your search history" > he screams > twist: the whispering is what kept the mountain awake > the mountain catches the hiccups > the same line scares him into pretending to be asleep > loop.
@@ -263,6 +264,20 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Mr. Fridge is still stuck in his hole (got out for three seconds). The whole town lies in the snow after the bounce; Kevin is deaf, sitting in the snow, still wearing the sweater of Grandma's face. Baby Fridge now drums with lampposts.
 - Engine lessons: (1) `-(x)**2` is a syntax error in JS (unary minus before **) and the page just times out: write `-1*(x)**2`. (2) The Fridge flips about his feet unless you lift the group by half his height and move the body down by the same amount. (3) The Fridge close-up needs the camera about 9 units away or his face fills the frame; hide townies on that side of the street. (4) The drums sit at sfx gain 0.09 so speech over them stays clear for the speech check.
 
+### What town24 did (do not repeat)
+- Structure: Greg2 mashes the crossing button (PRESS x41), WALK comes on instantly and two cars stop so hard they flip over the crossing while he strolls across (frame 1, physics) > HUSS (the town's press chant) > Kevin: "I'm freezing. The soup van closes in one minute." (the van is parked on the crossing at the far kerb) > "Okay. One press." > the duck, CROSSING GUARD with a lollipop STOP sign: "One press? That's a forty-minute wait." > "Then I'll press it a hundred fucking times!" > WALK lights for one frame: "It said WALK for a millisecond!" > duck: "Everybody presses it a hundred times." (pull back: the whole kerb mashing their own buttons) "Nobody's crossed since 2019." (tents, beards, WAITING TO CROSS SINCE 2019, DAY 2,417) > Grandma: "You don't need a button, sweetie. You are my little BUTTON!" BOOP: Kevin jolts forward > "...Holy shit. I'm a button." > "Grandma! Press me! A LOT!" > HUSS: she boops him 2,417 times, he vibrates > "Too FAAAST!": he rockets across the road and straight through the soup van (physics: about 50 loose van blocks, pots, bowls, the chassis and soup splash) into the shop wall > the Toaster (chef, town07) in the wreck: "You went THROUGH my van!" > Kevin, pot on his head: "But I'm ACROSS!" > Grandma, on the side he left, caught a flying bowl: "Sweetie! The soup landed over HERE!" > "...Oh, fuck." > at the button on this side: "One press." > the duck: "Forty minutes." (loop)
+- HUSS is the town's press chant (sign: PRESS = HUSS! (MORE = FASTER)): Greg2's last presses, Grandma's boops.
+- Counter: WALK SIGN WAIT/WALK!, VAN CLOSES IN 0:60 counting down to 0:01, SOUP VAN GONE, KEVIN'S SOUP OVER THERE vs GREG2 PRESSED 0-41, GREG2 IS ACROSS, KEVIN IS FREEZING, KEVIN PRESSED 1, KEVIN WAITS 40 MIN, KEVIN PRESSED 1-100, WALK LASTED 0.001 S, TOWN WAITING SINCE 2019, KEVIN IS A BUTTON, KEVIN PRESSED 1/9/99/999/2,417, KEVIN'S SPEED MACH 2, KEVIN IS ACROSS!, KEVIN PRESSED 1, KEVIN WAITS 40 MIN.
+- New set and props: a zebra crossing with stop lines, crossing poles (`pole()` in town24/shots.js: post, pedestrian signal head with WAIT/WALK canvas faces, yellow PRESS box with a red button that moves on every press), a row of townies each mashing their own pole along the kerb (`reach()` points any arm at a world point), tents, beards, the soup van built from loose blocks with a hatch, HOT SOUP roof sign, CLOSING IN 1 MIN and SOUP OF THE DAY: SOUP boards, pots and bowls (all weightless until Kevin's torso reaches the van, then blasted outward; collision group 0x0004FFF9 so they ignore Kevin and each other), cars driven along a path and then flipped with an angular velocity (group 0x0008FFF7), soup splash particles, the bowl that arcs back into Grandma's hands, a soup pot Kevin wears on his head, the duck's CROSSING GUARD vest and lollipop STOP sign.
+- Relatable lines: mashing the crossing button (and the elevator button) because more presses must mean faster, the walk light that lasts no time at all, "cute as a button". The caption asks: press it once, or 40 times?
+- Kevin is on the far side with a soup pot on his head, waiting 40 minutes to cross back; the soup van is gone; Grandma has the soup. The two flipped cars lie on the crossing.
+- Engine lessons: (1) A second character standing within about 1.5 units beside the speaker puts her hanging arm across his chest in close-ups: keep her at least 1.4 units back and behind. (2) Anything placed from a character's hands must be computed after that character is placed in the frame (clear() resets everyone to the origin). (3) The street lamp at x=+-8.2, z=5.2 sits in the line of sight of cameras looking at the pavement from the road; check the line before choosing a spot. (4) pocketsphinx hears Grandma (bf_isabella) badly on almost every line, even without the pitch shift; "You are my little button" came through best.
+
+## Numbers (27 Dec, 7 pm New York)
+- The Door Pushes Back (town22, about 6 hours): 1,107 views, 897 reach, 11 likes, 0 comments, 0 shares, 1 save, 14.8 s average watch. Below the other town videos at 6 hours (usually about 1,500 views, 18-21 s).
+- Wait Thirty Minutes After Eating (town21, about 24 hours): 1,540 views, 12 likes, 0 shares, 1 save, 20.9 s. Every Snooze Doubles the Clock (town20): 1,506 views, 26 likes, 1 save, 20.4 s.
+- town23 (two whats) posted at 6:53 pm NY (media 17890622394510977, https://www.instagram.com/reel/DheJwT8hyP3/). Hint, not a rule: views hold around 1,100-1,700, shares and comments stay at zero. town24 goes for a habit almost everybody has and argues about (mashing the crossing / elevator button) and asks "once, or 40 times?" in the caption.
+
 ## Numbers (27 Dec, 1 pm New York)
 - Every Snooze Doubles the Clock (town20, about 24 hours): 1,505 views, 1,068 reach, 26 likes, 0 comments, 0 shares, 1 save, 20.4 s average watch.
 - Wait Thirty Minutes After Eating (town21, about 18 hours): 1,536 views, 1,083 reach, 12 likes, 0 comments, 0 shares, 1 save, 20.9 s average watch.
@@ -405,15 +420,20 @@ Fast, stupid, sweary blocky 3D cartoons about Kevin. **The format the owner love
 - Whoever says "I'm not even cold" has to prove it in the town pool, which is now empty (town21). Kevin is in shorts.
 - New Year's countdown: whoever is off by one second has to start the year again. Kevin's watch is two seconds slow.
 - (used in town22) If you push a door that says PULL, the door pushes back.
-- Whoever presses the elevator button twice makes it come twice as fast; the whole town has pressed it 2,417 times. Kevin is inside.
+- (close to town24, skip) Whoever presses the elevator button twice makes it come twice as fast.
 - Every "I'm just looking" in a shop locks you in until you buy something. The shop assistant is the duck; Kevin only has a coupon.
 - If you say "we're almost there" and you're not, the road gets longer. Grandma is navigating.
 - Whoever puts an empty box back in the fridge has to live in the box. The Fridge keeps count.
 - (used in town23) You only get two "whats"; the third time you have to say yes.
+- (used in town24) The more times you press a button, the faster it works.
 - Whoever says "I'll be right back" has to be back in exactly one minute, or the duck rents out their spot. Kevin is in the queue for the only toilet.
 - Every "no offence" is weighed by the duck; over a kilo and it lands on you. Grandma reviews Kevin's cooking.
 - If you say "I'm not even that full", Grandma gets to fill you until you are. The duck holds the scale.
 - The town gym: whoever says "new year, new me" is replaced by a new them, and the old one has to move out. Kevin says it on 1 January.
+- Whoever says "I'm on my way" while still in bed is teleported halfway, in whatever they are wearing. Kevin is in the bath again.
+- Every time you say "it's fine" about a mess, the mess doubles. Grandma spilt tea on Kevin's sleeping bag.
+- Whoever hits "reply all" has to say it out loud to the whole town through the duck's megaphone. Kevin meant to reply to Grandma only.
+- If you tap your pockets for keys, phone and wallet and one is missing, you have to go back for it, wherever you are. Kevin is on a plane.
 
 ## How to build an episode
 The duck is hard to understand on short words with hard consonants: "Take a ticket" came out as mush, "Take a number" was clear. Run the speech check BEFORE the long render.
