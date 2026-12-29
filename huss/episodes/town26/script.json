@@ -1,0 +1,505 @@
+{
+ "number": "town26",
+ "title": "In This Town, If You Pat Your Pockets and Something's Missing, You Have to Go Back for It",
+ "tail": 0.7,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you pat your pockets and something's MISSING, you have to go BACK for it.",
+   "say": "In this town, if you pat your pockets and something's missing, you have to go back for it.",
+   "speed": 0.84,
+   "gap": 0.1
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.55
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And my plane to CANCUN leaves in two minutes.",
+   "say": "And my plane to Cancun leaves in two minutes.",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "a3",
+   "who": "duck",
+   "text": "Passport, please.",
+   "speed": 0.8,
+   "gap": 0.15
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "It's in a pocket. I just don't know WHICH pocket.",
+   "say": "It's in a pocket. I just don't know which pocket.",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "a5",
+   "who": "duck",
+   "text": "Then you'll have to PAT.",
+   "say": "Then you'll have to pat.",
+   "speed": 0.8,
+   "gap": 0.25
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "text": "Okay. I'll pat really... QUIETLY.",
+   "say": "Okay. I'll pat really... quietly.",
+   "speed": 0.84,
+   "gap": 0.35
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 1.0
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "Found it! It was in the CHILI.",
+   "say": "Found it! It was in the chili.",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "a8",
+   "who": "grandma",
+   "text": "Sweetie! Have you got EVERYTHING?",
+   "say": "Sweetie! Have you got everything?",
+   "speed": 0.86,
+   "gap": 0.1
+  },
+  {
+   "id": "a9",
+   "who": "kevin",
+   "text": "Grandma, don't make me PAT!",
+   "say": "Grandma, don't make me pat!",
+   "speed": 0.8,
+   "gap": 1.35
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "My wallet fell on the plane... Holy shit. It's a free TELEPORT!",
+   "say": "My wallet fell on the plane... Holy shit. It's a free teleport!",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "b2",
+   "who": "duck",
+   "text": "Doors closing. Enjoy Cancun.",
+   "speed": 0.8,
+   "gap": 0.2
+  },
+  {
+   "id": "b3",
+   "who": "linda",
+   "text": "He TELEPORTED! Everybody, throw your wallet on the plane!",
+   "say": "He teleported! Everybody, throw your wallet on the plane!",
+   "speed": 0.88,
+   "gap": 0.08
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 2.6
+  },
+  {
+   "id": "b4",
+   "who": "duck",
+   "text": "Ladies and gentlemen. We are too HEAVY to fly.",
+   "say": "Ladies and gentlemen. We are too heavy to fly.",
+   "speed": 0.8,
+   "gap": 0.25
+  },
+  {
+   "id": "b5",
+   "who": "kevin",
+   "text": "I was ONE pat from fucking CANCUN!",
+   "say": "I was one pat from fucking Cancun!",
+   "speed": 0.8,
+   "gap": 0.35
+  },
+  {
+   "id": "b6",
+   "who": "grandma",
+   "text": "Sweetie! Have you got everything?",
+   "speed": 0.86,
+   "gap": 0.2
+  },
+  {
+   "id": "b7",
+   "who": "kevin",
+   "text": "...Oh, FUCK.",
+   "say": "Oh... fuck.",
+   "speed": 0.8,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "slap",
+   "dt": 0.35,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "slap",
+   "dt": 0.6,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "gasp",
+   "dt": 1.0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.25,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 1.85,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 2.25,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "sign",
+   "dt": 0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "a6",
+   "fx": "slap",
+   "dt": 0.25,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a6",
+   "fx": "whoosh",
+   "dt": 0.35,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 0.65,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "splash",
+   "dt": 0.7,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.7,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a9",
+   "fx": "slap",
+   "dt": 0.1,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a9",
+   "fx": "slap",
+   "dt": 0.3,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a9",
+   "fx": "whoosh",
+   "dt": 0.45,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a9",
+   "fx": "plop",
+   "dt": 0.75,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a9",
+   "fx": "thud",
+   "dt": 1.2,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "b2",
+   "fx": "creak",
+   "dt": 1.2,
+   "g": 0.35,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "thud",
+   "dt": 1.7,
+   "g": 0.4,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.0,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.08,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.16,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.24,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.32,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.4,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.48,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.56,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.64,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.72,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.02,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.07,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.12000000000000001,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.17,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.22,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.27,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.32000000000000006,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0.37000000000000005,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.5,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.3,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.45,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "creak",
+   "dt": 1.55,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.82,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.85,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 1.9,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "slap",
+   "dt": 0.2,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "slap",
+   "dt": 0.35,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "whoosh",
+   "dt": 0.15,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "crash",
+   "dt": 0.3,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "thud",
+   "dt": 0.55,
+   "g": 0.5,
+   "edge": "end"
+  }
+ ]
+}
