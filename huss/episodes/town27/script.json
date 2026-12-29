@@ -1,0 +1,354 @@
+{
+ "number": "town27",
+ "title": "In This Town, Whoever Smelt It, Dealt It",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, whoever SMELT it, DEALT it.",
+   "say": "In this town, whoever smelt it, dealt it.",
+   "speed": 0.84,
+   "gap": 0.4
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.7
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And Grandma just fed me her CHILI. On a PACKED bus.",
+   "say": "And Grandma just fed me her chili. On a packed bus.",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "a3",
+   "who": "grandma",
+   "text": "Ten out of ten, sweetie! Have another SPOON!",
+   "say": "Ten out of ten, sweetie! Have another spoon!",
+   "speed": 0.86,
+   "gap": 0.45
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Easy. I let it go... and I just don't SMELL it.",
+   "say": "Easy. I let it go... and I just don't smell it.",
+   "speed": 0.84,
+   "gap": 1.15
+  },
+  {
+   "id": "a5",
+   "who": "linda",
+   "text": "Nobody. Smell. ANYTHING.",
+   "say": "Nobody. Smell. Anything.",
+   "speed": 0.88,
+   "gap": 0.2
+  },
+  {
+   "id": "a6",
+   "who": "duck",
+   "text": "Somebody... DEALT it.",
+   "say": "Somebody... dealt it.",
+   "speed": 0.8,
+   "gap": 0.15
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "Well, it wasn't ME!",
+   "say": "Well, it wasn't me!",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "a8",
+   "who": "duck",
+   "text": "Whoever denied it... SUPPLIED it.",
+   "say": "Whoever denied it... supplied it.",
+   "speed": 0.8,
+   "gap": 0.3
+  },
+  {
+   "id": "a9",
+   "who": "kevin",
+   "text": "No, wait! Whoever said the rhyme... did the CRIME!",
+   "say": "No, wait! Whoever said the rhyme... did the crime!",
+   "speed": 0.84,
+   "gap": 0.5
+  },
+  {
+   "id": "b1",
+   "who": "duck",
+   "text": "...Fair enough.",
+   "say": "Fair enough.",
+   "speed": 0.8,
+   "gap": 0.08
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.6
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Wait. Then who's driving the fucking BUS?!",
+   "say": "Wait. Then who's driving the fucking bus?!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b3",
+   "who": "grandma",
+   "text": "Nobody, sweetie! Hold on TIGHT!",
+   "say": "Nobody, sweetie! Hold on tight!",
+   "speed": 0.86,
+   "gap": 0.55
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "Oh no. Here comes the REST.",
+   "say": "Oh no. Here comes the rest.",
+   "speed": 0.84,
+   "gap": 0.25
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 2.3
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Ha! Nobody smells their OWN!",
+   "say": "Ha! Nobody smells their own!",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "c2",
+   "who": "linda",
+   "text": "Is that even the LAW?!",
+   "say": "Is that even the law?!",
+   "speed": 0.88,
+   "gap": 0.35
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "Yes. Not guilty.",
+   "speed": 0.8,
+   "gap": 0.3
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "...Ew. Who farted?",
+   "say": "Ew. Who farted?",
+   "speed": 0.74,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "gasp",
+   "dt": 0.55,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "slap",
+   "dt": 1.5,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "a1",
+   "fx": "slap",
+   "dt": 1.7,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h1",
+   "fx": "crash",
+   "dt": 0.55,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.6,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a2",
+   "fx": "rumble",
+   "dt": 0.2,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a3",
+   "fx": "plop",
+   "dt": 0.15,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a3",
+   "fx": "rumble",
+   "dt": 0.25,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "fart",
+   "dt": 0.12,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "gasp",
+   "dt": 0.75,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a9",
+   "fx": "crickets",
+   "dt": 0.0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "start"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.5,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "b2",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "start"
+  },
+  {
+   "line": "b2",
+   "fx": "screech",
+   "dt": 0.3,
+   "g": 0.25,
+   "edge": "start"
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": 0.12,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "boing",
+   "dt": 0.15,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b3",
+   "fx": "rumble",
+   "dt": 0.3,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "bigfart",
+   "dt": 0.05,
+   "g": 0.75,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 0.0,
+   "g": 0.55,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.05,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.2,
+   "g": 0.45,
+   "edge": "start"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.2,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.5,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 1.7,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "end"
+  }
+ ]
+}

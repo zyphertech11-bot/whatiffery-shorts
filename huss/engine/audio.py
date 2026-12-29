@@ -104,7 +104,9 @@ FX=dict(
  bigalarm=lambda: np.tanh(2.2*(np.sin(2*np.pi*620*q(2.4))+.8*np.sin(2*np.pi*785*q(2.4))+.4*np.sin(2*np.pi*1240*q(2.4)))*(.5+.5*np.sign(np.sin(2*np.pi*13*q(2.4)))))*np.clip((2.4-q(2.4))/.3,0,1)*.5,
  slap=lambda: nrm(bp(rng.normal(size=int(.09*SR)),600,5000))*np.exp(-q(.09)*45)*.9,
  tick=lambda: nrm(bp(rng.normal(size=int(.03*SR)),2000,7000))*np.exp(-q(.03)*120)*.6,
- horn=lambda: sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
+ fart=lambda: (lambda d: np.tanh(3.2*np.sin(2*np.pi*np.cumsum(95+45*np.sin(2*np.pi*7*q(d))-40*q(d)/d)/SR)+.5*bp(rng.normal(size=int(d*SR)),80,900)/.25)*(.55+.45*np.sign(np.sin(2*np.pi*23*q(d))))*np.clip(q(d)/.02,0,1)*np.clip((d-q(d))/.08,0,1)*.6)(.62),
+ bigfart=lambda: (lambda d: np.tanh(3.5*np.sin(2*np.pi*np.cumsum(130-85*q(d)/d+30*np.sin(2*np.pi*5*q(d)))/SR)+.7*bp(rng.normal(size=int(d*SR)),60,1200)/.25)*(.6+.4*np.sign(np.sin(2*np.pi*(17+8*q(d)/d)*q(d))))*np.clip(q(d)/.03,0,1)*np.clip((d-q(d))/.3,0,1)*.7)(2.4),
+ horn=lambda:sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
 idx={x['id']:x for x in L}; fx=np.zeros(N)
 for s in ep.get('sfx',[]):
     x=idx[s['line']]; a_=FX[s['fx']](); a_=a_[:int(s['dur']*SR)]*np.clip((s['dur']-np.arange(min(len(a_),int(s['dur']*SR)))/SR)/.03,0,1) if s.get('dur') else a_; add(fx,a_,(x['start'] if s.get('edge','start')=='start' else x['end'])+s.get('dt',0),s.get('g',.3))
