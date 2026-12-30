@@ -1,0 +1,417 @@
+{
+ "number": "town28",
+ "title": "In This Town, You Have Five Seconds to Eat It",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you drop food, you have FIVE seconds to eat it.",
+   "say": "In this town, if you drop food, you have five seconds to eat it.",
+   "speed": 0.84,
+   "gap": 0.3
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.7
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I'm starving. And BROKE.",
+   "say": "And I'm starving. And broke.",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "a3",
+   "who": "toaster",
+   "text": "No money, no doughnut.",
+   "say": "No money, no doughnut.",
+   "speed": 0.84,
+   "gap": 0.3
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Oops. Butterfingers.",
+   "say": "Oops. Butterfingers.",
+   "speed": 0.84,
+   "gap": 0.25
+  },
+  {
+   "id": "a5",
+   "who": "duck",
+   "text": "You have five seconds.",
+   "say": "You have five seconds.",
+   "speed": 0.8,
+   "gap": 0.15
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "text": "Sorry, chef! It's the fucking LAW!",
+   "say": "Sorry, chef! It's the fucking law!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "a7",
+   "who": "toaster",
+   "text": "You did that on PURPOSE!",
+   "say": "You did that on purpose!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "a8",
+   "who": "kevin",
+   "text": "Prove it.",
+   "say": "Prove it.",
+   "speed": 0.84,
+   "gap": 1.0
+  },
+  {
+   "id": "b1",
+   "who": "grandma",
+   "text": "Sweetie! Eating off the FLOOR? Have some of my New Year CAKE!",
+   "say": "Sweetie! Eating off the floor? Have some of my New Year cake!",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Grandma. Can I hold it?",
+   "say": "Grandma. Can I hold it?",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "b3",
+   "who": "grandma",
+   "text": "Of course, sweetie!",
+   "say": "Of course, sweetie!",
+   "speed": 0.86,
+   "gap": 0.3
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "...Butterfingers.",
+   "say": "Butterfingers.",
+   "speed": 0.84,
+   "gap": 0.25
+  },
+  {
+   "id": "b5",
+   "who": "duck",
+   "text": "That's two thousand slices. Five seconds.",
+   "say": "That's two thousand slices. Five seconds.",
+   "speed": 0.8,
+   "gap": 0.08
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 0.5
+  },
+  {
+   "id": "b6",
+   "who": "kevin",
+   "text": "Totally... worth it.",
+   "say": "Totally... worth it.",
+   "speed": 0.84,
+   "gap": 0.45
+  },
+  {
+   "id": "b7",
+   "who": "linda",
+   "text": "Where's the CAKE?!",
+   "say": "Where's the cake?!",
+   "speed": 0.88,
+   "gap": 0.12
+  },
+  {
+   "id": "b8",
+   "who": "duck",
+   "text": "He's ninety percent cake.",
+   "say": "He's ninety percent cake.",
+   "speed": 0.8,
+   "gap": 0.25
+  },
+  {
+   "id": "b9",
+   "who": "kevin",
+   "text": "Don't you fucking DARE.",
+   "say": "Don't you fucking dare.",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "b10",
+   "who": "linda",
+   "text": "Oops. Butterfingers.",
+   "say": "Oops. Butterfingers.",
+   "speed": 0.88,
+   "gap": 0.08
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 1.9
+  },
+  {
+   "id": "c1",
+   "who": "kevin",
+   "text": "Ha! Five seconds are OVER!",
+   "say": "Ha! Five seconds are over!",
+   "speed": 0.84,
+   "gap": 0.2
+  },
+  {
+   "id": "c2",
+   "who": "grandma",
+   "text": "You look so THIN, sweetie! Eat this doughnut!",
+   "say": "You look so thin, sweetie! Eat this doughnut!",
+   "speed": 0.86,
+   "gap": 0.35
+  },
+  {
+   "id": "c3",
+   "who": "duck",
+   "text": "Five seconds, Kevin.",
+   "say": "Five seconds, Kevin.",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "I can't REACH it!",
+   "say": "I can't reach it!",
+   "speed": 0.84,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.3,
+   "g": 0.3
+  },
+  {
+   "line": "a1",
+   "fx": "plop",
+   "dt": 1.9,
+   "g": 0.4
+  },
+  {
+   "line": "h1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.45
+  },
+  {
+   "line": "h1",
+   "fx": "thud",
+   "dt": 0.25,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h1",
+   "fx": "splash",
+   "dt": 0.3,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "a2",
+   "fx": "rumble",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "slap",
+   "dt": 0.0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "plop",
+   "dt": 0.25,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a5",
+   "fx": "tick",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a8",
+   "fx": "crash",
+   "dt": 0.05,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a8",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "a8",
+   "fx": "thud",
+   "dt": 0.6,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b1",
+   "fx": "ding",
+   "dt": 0.0,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "creak",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "thud",
+   "dt": 0.25,
+   "g": 0.6,
+   "edge": "end"
+  },
+  {
+   "line": "b4",
+   "fx": "splash",
+   "dt": 0.3,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b5",
+   "fx": "tick",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.5
+  },
+  {
+   "line": "h2",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.3
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.1,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "crickets",
+   "dt": -0.1,
+   "g": 0.0,
+   "edge": "start"
+  },
+  {
+   "line": "b10",
+   "fx": "boing",
+   "dt": 0.0,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 0.55,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.6,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.3,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "ding",
+   "dt": 0.7,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "plop",
+   "dt": 0.25,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "tick",
+   "dt": 0.05,
+   "g": 0.4,
+   "edge": "end"
+  }
+ ]
+}
