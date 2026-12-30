@@ -1,0 +1,420 @@
+{
+ "number": "town29",
+ "title": "In This Town, If You Say the Same Thing at the Same Time, It's a Jinx",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if two people say the same thing at the same time, it's a JINX.",
+   "say": "In this town, if two people say the same thing at the same time, it's a jinx.",
+   "speed": 0.86,
+   "gap": 0.2
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.35
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "Your mouth zips shut. Till somebody says your NAME.",
+   "say": "Your mouth zips shut. Till somebody says your name.",
+   "speed": 0.86,
+   "gap": 0.3
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "And I just built the biggest snowball in HISTORY.",
+   "say": "And I just built the biggest snowball in history.",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Good girl. Stay.",
+   "say": "Good girl. Stay.",
+   "speed": 0.84,
+   "gap": 0.55
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "...Oh, shit.",
+   "say": "Oh, shit.",
+   "speed": 0.84,
+   "gap": 0.35
+  },
+  {
+   "id": "a6",
+   "who": "kevin",
+   "also": [
+    "linda"
+   ],
+   "also_g": 0.85,
+   "text": "LOOK OUT!",
+   "say": "Look out!",
+   "speed": 0.84,
+   "gap": 0.08
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.35
+  },
+  {
+   "id": "a7",
+   "who": "kevin",
+   "text": "No problem. Everybody knows my name.",
+   "say": "No problem. Everybody knows my name.",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "b1",
+   "who": "grandma",
+   "text": "Sweetie! What's wrong, sweetie?",
+   "say": "Sweetie! What's wrong, sweetie?",
+   "speed": 0.86,
+   "gap": 0.12
+  },
+  {
+   "id": "b2",
+   "who": "grandma",
+   "text": "Honey-bun? Sugar-plum? PUMPKIN?",
+   "say": "Honey bun? Sugar plum? Pumpkin?",
+   "speed": 0.86,
+   "gap": 0.3
+  },
+  {
+   "id": "b3",
+   "who": "kevin",
+   "text": "She has NEVER once said my name.",
+   "say": "She has never once said my name.",
+   "speed": 0.86,
+   "gap": 0.15
+  },
+  {
+   "id": "b4",
+   "who": "duck",
+   "text": "Does anybody know his name?",
+   "say": "Does anybody know his name?",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "b5",
+   "who": "fridge",
+   "text": "Keith?",
+   "say": "Keith?",
+   "gap": 0.1
+  },
+  {
+   "id": "b6",
+   "who": "toaster",
+   "text": "Gavin?",
+   "say": "Gavin?",
+   "speed": 0.84,
+   "gap": 0.9
+  },
+  {
+   "id": "b7",
+   "who": "duck",
+   "text": "His name's Kebab.",
+   "say": "His name's kebab.",
+   "speed": 0.8,
+   "gap": 1.25
+  },
+  {
+   "id": "c1",
+   "who": "grandma",
+   "text": "Oh, I KNOW your name's Kevin, sweetie. I just like you QUIET.",
+   "say": "Oh, I know your name's Kevin, sweetie. I just like you quiet.",
+   "speed": 0.86,
+   "gap": 0.3
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "You fucking KNEW?!",
+   "say": "You fucking knew?!",
+   "speed": 0.84,
+   "gap": 0.15
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "Everybody! LOOK!",
+   "say": "Everybody! Look!",
+   "speed": 0.84,
+   "gap": 0.12
+  },
+  {
+   "id": "c4",
+   "who": "barber",
+   "also": [
+    "waiter",
+    "baby",
+    "washer",
+    "fridge"
+   ],
+   "also_g": 0.75,
+   "text": "SNOWBALL!",
+   "say": "Snowball!",
+   "speed": 0.88,
+   "gap": 0.05
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 0.35
+  },
+  {
+   "id": "c5",
+   "who": "duck",
+   "text": "Kevin. Unjinx them. Say their names.",
+   "say": "Kevin. Unjinx them. Say their names.",
+   "speed": 0.8,
+   "gap": 0.12
+  },
+  {
+   "id": "c6",
+   "who": "kevin",
+   "text": "Easy! Uh... you. Hat guy. ...Trash lady?",
+   "say": "Easy! Uh... you. Hat guy. Trash lady?",
+   "speed": 0.86,
+   "gap": 1.7
+  },
+  {
+   "id": "c7",
+   "who": "kevin",
+   "also": [
+    "grandma"
+   ],
+   "also_g": 0.9,
+   "text": "...Brr.",
+   "say": "Brr.",
+   "speed": 0.84,
+   "gap": 0.4
+  },
+  {
+   "id": "c8",
+   "who": "duck",
+   "text": "Jinx. Kebab.",
+   "say": "Jinx. Kebab.",
+   "speed": 0.8,
+   "gap": 0.05
+  }
+ ],
+ "sfx": [
+  {
+   "line": "h1",
+   "fx": "zip",
+   "dt": 0.0,
+   "g": 0.5
+  },
+  {
+   "line": "h1",
+   "fx": "zip",
+   "dt": 0.12,
+   "g": 0.4
+  },
+  {
+   "line": "a2",
+   "fx": "mmf",
+   "dt": 0.2,
+   "g": 0.35
+  },
+  {
+   "line": "a4",
+   "fx": "slap",
+   "dt": 0.1,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "a4",
+   "fx": "rumble",
+   "dt": 0.25,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "a6",
+   "fx": "zip",
+   "dt": 0.1,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "a6",
+   "fx": "zip",
+   "dt": 0.2,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "a7",
+   "fx": "mmf",
+   "dt": -0.05,
+   "g": 0.35
+  },
+  {
+   "line": "b3",
+   "fx": "rumble",
+   "dt": 0.0,
+   "g": 0.25
+  },
+  {
+   "line": "b6",
+   "fx": "rumble",
+   "dt": 0.0,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "crash",
+   "dt": 0.3,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "oof",
+   "dt": 0.4,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "b6",
+   "fx": "thud",
+   "dt": 0.75,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "rustle",
+   "dt": 0.15,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "b7",
+   "fx": "rustle",
+   "dt": 0.6,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c1",
+   "fx": "unzip",
+   "dt": 0.0,
+   "g": 0.5,
+   "word": 5
+  },
+  {
+   "line": "c4",
+   "fx": "rumble",
+   "dt": 0.0,
+   "g": 0.3
+  },
+  {
+   "line": "h3",
+   "fx": "zip",
+   "dt": 0.0,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "zip",
+   "dt": 0.21,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "zip",
+   "dt": 0.42,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "zip",
+   "dt": 0.63,
+   "g": 0.4
+  },
+  {
+   "line": "c6",
+   "fx": "crickets",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "rumble",
+   "dt": 0.0,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "crash",
+   "dt": 0.45,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "oof",
+   "dt": 0.55,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "thud",
+   "dt": 1.1,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "thud",
+   "dt": 1.4,
+   "g": 0.4,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "zip",
+   "dt": 0.1,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "zip",
+   "dt": 0.2,
+   "g": 0.45,
+   "edge": "end"
+  }
+ ]
+}

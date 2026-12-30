@@ -38,7 +38,11 @@ for l in ep['lines']:
         for i in range(n): H.append(round(t+i*.21,3)); parts.append((t+i*.21,snd(('crowd_' if crowd else 'huss_')+('abcd' if crowd else 'ab')[i%(4 if crowd else 2)])*1.0))
         d=n*.21; L.append(dict(id=l['id'],who='huss',start=t,end=t+d,words=[],hits=H)); hits+=H
     else:
-        a=tts(l); d=len(a)/SR; parts.append((t,a))
+        a=tts(l)
+        for o in l.get('also',[]):  # town29: other characters say the same words at the same time (a jinx)
+            b=tts({**{k:v for k,v in l.items() if k!='speed'},'who':o})*l.get('also_g',.8); n_=max(len(a),len(b)); a=np.pad(a,(0,n_-len(a)))+np.pad(b,(0,n_-len(b)))
+        if l.get('also'): a=np.tanh(a*1.1)/1.1
+        d=len(a)/SR; parts.append((t,a))
         if l.get('echo'):  # last word bounces off the hills
             for i in range(1,5): parts.append((t+d+.42*i-.42,sosfilt(butter(2,[300,2600],'band',fs=SR,output='sos'),a[-int(.42*SR):])*.8*.62**i))
         e=[round(float(min(1,np.sqrt((a[int(i*SR/30):int((i+1)*SR/30)]**2).mean())/.22)),2) for i in range(int(d*30)+1) if int(i*SR/30)<len(a)]
@@ -106,10 +110,13 @@ FX=dict(
  tick=lambda: nrm(bp(rng.normal(size=int(.03*SR)),2000,7000))*np.exp(-q(.03)*120)*.6,
  fart=lambda: (lambda d: np.tanh(3.2*np.sin(2*np.pi*np.cumsum(95+45*np.sin(2*np.pi*7*q(d))-40*q(d)/d)/SR)+.5*bp(rng.normal(size=int(d*SR)),80,900)/.25)*(.55+.45*np.sign(np.sin(2*np.pi*23*q(d))))*np.clip(q(d)/.02,0,1)*np.clip((d-q(d))/.08,0,1)*.6)(.62),
  bigfart=lambda: (lambda d: np.tanh(3.5*np.sin(2*np.pi*np.cumsum(130-85*q(d)/d+30*np.sin(2*np.pi*5*q(d)))/SR)+.7*bp(rng.normal(size=int(d*SR)),60,1200)/.25)*(.6+.4*np.sign(np.sin(2*np.pi*(17+8*q(d)/d)*q(d))))*np.clip(q(d)/.03,0,1)*np.clip((d-q(d))/.3,0,1)*.7)(2.4),
+ zip=lambda: nrm(bp(rng.normal(size=int(.26*SR)),2500,9000)*(np.sin(2*np.pi*np.cumsum(60+380*q(.26)/.26)/SR)>.6))*np.sin(np.pi*q(.26)/.26)**.4*.7,
+ unzip=lambda: nrm(bp(rng.normal(size=int(.3*SR)),2200,8000)*(np.sin(2*np.pi*np.cumsum(420-330*q(.3)/.3)/SR)>.6))*np.sin(np.pi*q(.3)/.3)**.4*.7+np.sin(2*np.pi*(500*q(.3)+900*q(.3)**2))*np.exp(-np.clip(q(.3)-.24,0,1)*80)*(q(.3)>.24)*.5,
+ mmf=lambda: sosfilt(butter(2,600,fs=SR,output='sos'),np.tanh(2*np.sin(2*np.pi*np.cumsum(170+40*np.sin(2*np.pi*3*q(.8)))/SR)))*(np.sin(np.pi*np.clip(q(.8)/.38,0,1))**.7*(q(.8)<.38)+np.sin(np.pi*np.clip((q(.8)-.42)/.38,0,1))**.7*(q(.8)>=.42))*.9,
  horn=lambda:sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
 idx={x['id']:x for x in L}; fx=np.zeros(N)
 for s in ep.get('sfx',[]):
-    x=idx[s['line']]; a_=FX[s['fx']](); a_=a_[:int(s['dur']*SR)]*np.clip((s['dur']-np.arange(min(len(a_),int(s['dur']*SR)))/SR)/.03,0,1) if s.get('dur') else a_; add(fx,a_,(x['start'] if s.get('edge','start')=='start' else x['end'])+s.get('dt',0),s.get('g',.3))
+    x=idx[s['line']]; a_=FX[s['fx']](); a_=a_[:int(s['dur']*SR)]*np.clip((s['dur']-np.arange(min(len(a_),int(s['dur']*SR)))/SR)/.03,0,1) if s.get('dur') else a_; add(fx,a_,(x['words'][s['word']][1] if 'word' in s else x['start'] if s.get('edge','start')=='start' else x['end'])+s.get('dt',0),s.get('g',.3))
 # quiet sneaky pizzicato bed
 mus=np.zeros(N); st=.21; bass=[40,None,47,None,43,None,47,None,45,None,52,None,47,None,46,None]; mel=[None,64,None,67,None,None,71,None,None,69,None,64,None,66,None,None]
 pl=lambda m,d,k: np.sin(2*np.pi*440*2**((m-69)/12)*q(d))*np.exp(-q(d)*k)+.35*np.sin(4*np.pi*440*2**((m-69)/12)*q(d))*np.exp(-q(d)*k*1.6)
