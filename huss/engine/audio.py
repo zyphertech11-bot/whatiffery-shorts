@@ -113,6 +113,9 @@ FX=dict(
  zip=lambda: nrm(bp(rng.normal(size=int(.26*SR)),2500,9000)*(np.sin(2*np.pi*np.cumsum(60+380*q(.26)/.26)/SR)>.6))*np.sin(np.pi*q(.26)/.26)**.4*.7,
  unzip=lambda: nrm(bp(rng.normal(size=int(.3*SR)),2200,8000)*(np.sin(2*np.pi*np.cumsum(420-330*q(.3)/.3)/SR)>.6))*np.sin(np.pi*q(.3)/.3)**.4*.7+np.sin(2*np.pi*(500*q(.3)+900*q(.3)**2))*np.exp(-np.clip(q(.3)-.24,0,1)*80)*(q(.3)>.24)*.5,
  mmf=lambda: sosfilt(butter(2,600,fs=SR,output='sos'),np.tanh(2*np.sin(2*np.pi*np.cumsum(170+40*np.sin(2*np.pi*3*q(.8)))/SR)))*(np.sin(np.pi*np.clip(q(.8)/.38,0,1))**.7*(q(.8)<.38)+np.sin(np.pi*np.clip((q(.8)-.42)/.38,0,1))**.7*(q(.8)>=.42))*.9,
+ cuckoo=lambda: np.concatenate([(lambda f,d:(np.sin(2*np.pi*f*q(d))+.3*np.sin(4*np.pi*f*q(d)))*np.clip(q(d)/.015,0,1)*np.clip((d-q(d))/.04,0,1))(720,.17),np.zeros(int(.05*SR)),(lambda f,d:(np.sin(2*np.pi*f*q(d))+.3*np.sin(4*np.pi*f*q(d)))*np.clip(q(d)/.015,0,1)*np.exp(-q(d)*5))(576,.34)])*.45,  # town30
+ bong=lambda: np.tanh(1.4*sum(a*np.sin(2*np.pi*196*r*q(2.6))*np.exp(-q(2.6)*k) for r,a,k in[(1,1,1.3),(2,.6,2.0),(2.4,.45,2.6),(3,.35,3.2),(4.2,.25,4.5),(.5,.4,1.0)]))*np.clip(q(2.6)/.004,0,1)*.6,
+ fizz=lambda: nrm(bp(rng.normal(size=int(1.4*SR)),2500,9000))*(rng.random(int(1.4*SR))>.7)*np.clip(q(1.4)/.05,0,1)*np.clip((1.4-q(1.4))/.2,0,1)*.6,
  horn=lambda:sum(np.sign(np.sin(2*np.pi*f*q(.5))) for f in(233,277))*.18*np.exp(-q(.5)*1.5))
 idx={x['id']:x for x in L}; fx=np.zeros(N)
 for s in ep.get('sfx',[]):

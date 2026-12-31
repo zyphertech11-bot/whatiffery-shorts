@@ -1,0 +1,425 @@
+{
+ "number": "town30",
+ "title": "In This Town, If You Say Happy New Year Too Early, the Clock Goes Back an Hour",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you say Happy New Year too EARLY, the clock goes back an HOUR.",
+   "say": "In this town, if you say happy new year too early, the clock goes back an hour.",
+   "gap": 0.12,
+   "speed": 0.86
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.35
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "And I NEED 2026 to be over.",
+   "say": "And I need twenty twenty-six to be over.",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "This year I lived in a hole, a fire, AND a milk carton.",
+   "say": "This year I lived in a hole, a fire, and a milk carton.",
+   "gap": 0.3,
+   "speed": 0.84
+  },
+  {
+   "id": "a4",
+   "who": "duck",
+   "text": "One minute to midnight. Nobody say it.",
+   "say": "One minute to midnight. Nobody say it.",
+   "gap": 0.15,
+   "speed": 0.8
+  },
+  {
+   "id": "b1",
+   "who": "grandma",
+   "text": "Ooh, it's way past my bedtime. Happy New...",
+   "say": "Ooh, it's way past my bedtime. Happy new",
+   "gap": 0.0,
+   "speed": 0.86
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "NOPE!",
+   "say": "Nope!",
+   "gap": 1.0,
+   "speed": 0.84
+  },
+  {
+   "id": "b3",
+   "who": "duck",
+   "text": "That still counts, Kevin.",
+   "say": "That still counts, Kevin.",
+   "gap": 0.08,
+   "speed": 0.8
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.3
+  },
+  {
+   "id": "b4",
+   "who": "grandma",
+   "text": "Wheee! Do it AGAIN!",
+   "say": "Wheee! Do it again!",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "b5",
+   "who": "kevin",
+   "text": "Another HOUR of this fucking year? No way.",
+   "say": "Another hour of this fucking year? No way.",
+   "gap": 0.25,
+   "speed": 0.86
+  },
+  {
+   "id": "c1",
+   "who": "linda",
+   "text": "Kevin! That's CHEATING!",
+   "say": "Kevin! That's cheating!",
+   "gap": 0.1,
+   "speed": 0.9
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "It's not cheating! It's daylight SAVING!",
+   "say": "It's not cheating! It's daylight saving!",
+   "gap": 0.5,
+   "speed": 0.86
+  },
+  {
+   "id": "c3",
+   "who": "barber",
+   "text": "HAPPY NEW YEAR!",
+   "say": "Happy new year!",
+   "gap": 0.12,
+   "speed": 0.88,
+   "also": [
+    "waiter",
+    "baby",
+    "washer",
+    "fridge",
+    "linda",
+    "toaster"
+   ],
+   "also_g": 0.75
+  },
+  {
+   "id": "c4",
+   "who": "kevin",
+   "text": "Bye-bye, 2026!",
+   "say": "Bye bye, twenty twenty six!",
+   "gap": 0.15,
+   "speed": 0.82
+  },
+  {
+   "id": "c5",
+   "who": "duck",
+   "text": "Kebab. My watch says eleven fifty-nine.",
+   "say": "Kebab. My watch says eleven fifty-nine.",
+   "gap": 0.5,
+   "speed": 0.8
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 1.6
+  },
+  {
+   "id": "c6",
+   "who": "kevin",
+   "text": "Wait. Why are there LEAVES?",
+   "say": "Wait. Why are there leaves?",
+   "gap": 0.12,
+   "speed": 0.86
+  },
+  {
+   "id": "c7",
+   "who": "duck",
+   "text": "Everybody said it early. It's September.",
+   "say": "Everybody said it early. It's September.",
+   "gap": 0.15,
+   "speed": 0.8
+  },
+  {
+   "id": "c8",
+   "who": "kevin",
+   "text": "I made 2026 a hundred fucking days LONGER.",
+   "say": "I made twenty twenty-six a hundred fucking days longer.",
+   "gap": 0.35,
+   "speed": 0.86
+  },
+  {
+   "id": "c9",
+   "who": "grandma",
+   "text": "Ooh, September! Happy New Year, sweetie!",
+   "say": "Ooh, September! Happy new year, sweetie!",
+   "gap": 0.05,
+   "speed": 0.86
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "cuckoo",
+   "dt": 0,
+   "g": 0.45,
+   "word": 8
+  },
+  {
+   "line": "a1",
+   "fx": "boing",
+   "dt": 0.05,
+   "g": 0.4,
+   "word": 8
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 0.15,
+   "g": 0.35,
+   "word": 8
+  },
+  {
+   "line": "a1",
+   "fx": "thud",
+   "dt": 0.95,
+   "g": 0.4,
+   "word": 8
+  },
+  {
+   "line": "a1",
+   "fx": "creak",
+   "dt": 0,
+   "g": 0.35,
+   "word": 12
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 0.1,
+   "g": 0.3,
+   "word": 12
+  },
+  {
+   "line": "a1",
+   "fx": "tick",
+   "dt": 0.25,
+   "g": 0.3,
+   "word": 12
+  },
+  {
+   "line": "a2",
+   "fx": "tick",
+   "dt": 0,
+   "g": 0.15
+  },
+  {
+   "line": "a3",
+   "fx": "tick",
+   "dt": 0,
+   "g": 0.15
+  },
+  {
+   "line": "b2",
+   "fx": "slap",
+   "dt": -0.05,
+   "g": 0.35
+  },
+  {
+   "line": "b2",
+   "fx": "mmf",
+   "dt": 0.15,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "cuckoo",
+   "dt": -0.05,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.1,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "creak",
+   "dt": 0.2,
+   "g": 0.3
+  },
+  {
+   "line": "b4",
+   "fx": "thud",
+   "dt": -0.25,
+   "g": 0.35
+  },
+  {
+   "line": "c1",
+   "fx": "creak",
+   "dt": 0,
+   "g": 0.3
+  },
+  {
+   "line": "c2",
+   "fx": "creak",
+   "dt": 0,
+   "g": 0.35
+  },
+  {
+   "line": "c2",
+   "fx": "whoosh",
+   "dt": 0.6,
+   "g": 0.3
+  },
+  {
+   "line": "c2",
+   "fx": "bong",
+   "dt": 0.05,
+   "g": 0.5,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "bong",
+   "dt": 0.6,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "fizz",
+   "dt": 0.0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c5",
+   "fx": "crickets",
+   "dt": 0.1,
+   "g": 0.25,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "cuckoo",
+   "dt": 0,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "cuckoo",
+   "dt": 0.21,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "cuckoo",
+   "dt": 0.42,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "cuckoo",
+   "dt": 0.63,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "riser",
+   "dt": 0.0,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.5
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.7,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "oof",
+   "dt": 0.9,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "rumble",
+   "dt": 0.2,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "whistle",
+   "dt": 0.9,
+   "g": 0.3
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 1.5,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 1.6,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "rustle",
+   "dt": 1.7,
+   "g": 0.4
+  },
+  {
+   "line": "c9",
+   "fx": "cuckoo",
+   "dt": 0.1,
+   "g": 0.45,
+   "edge": "end"
+  },
+  {
+   "line": "c9",
+   "fx": "creak",
+   "dt": 0.15,
+   "g": 0.3,
+   "edge": "end"
+  }
+ ]
+}
