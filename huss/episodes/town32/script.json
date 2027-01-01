@@ -1,0 +1,360 @@
+{
+ "number": "town32",
+ "title": "In This Town, If You Write the Wrong Year, You Go Back to It",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, if you write the wrong year... you go BACK to it.",
+   "say": "In this town, if you write the wrong year, you go back to it.",
+   "gap": 0.08,
+   "speed": 0.86
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "One second later, he's back. With a BEARD.",
+   "say": "One second later, he's back. With a beard.",
+   "gap": 0.25,
+   "speed": 0.86
+  },
+  {
+   "id": "a3",
+   "who": "kevin",
+   "text": "And today, I'm buying my first HOUSE.",
+   "say": "And today, I'm buying my first house.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "a4",
+   "who": "toaster",
+   "text": "Sign here. Write the DATE. Or NO HOUSE.",
+   "say": "Sign here. Write the date. Or no house.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "I am NOT doing 2026 again. I lived in a CARTON.",
+   "say": "I am not doing twenty twenty-six again. I lived in a carton.",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "Two...",
+   "say": "Two.",
+   "gap": 0.3,
+   "speed": 0.8
+  },
+  {
+   "id": "b1b",
+   "who": "kevin",
+   "text": "Zero...",
+   "say": "Zero.",
+   "gap": 0.3,
+   "speed": 0.8
+  },
+  {
+   "id": "b1c",
+   "who": "kevin",
+   "text": "Two...",
+   "say": "Two.",
+   "gap": 0.2,
+   "speed": 0.8
+  },
+  {
+   "id": "b2",
+   "who": "grandma",
+   "text": "Happy New Year, sweetie!",
+   "say": "Happy New Year, sweetie!",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "b3",
+   "who": "duck",
+   "text": "Looks like a six to me.",
+   "say": "Looks like a six to me.",
+   "gap": 0.1,
+   "speed": 0.8
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "That's a SEVEN! With a wobble!",
+   "say": "That's a seven! With a wobble!",
+   "gap": 0.05,
+   "speed": 0.86
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.9
+  },
+  {
+   "id": "b5",
+   "who": "kevin",
+   "text": "Same year. Same fucking CARTON.",
+   "say": "Same year. Same fucking carton.",
+   "gap": 0.35,
+   "speed": 0.86
+  },
+  {
+   "id": "c1",
+   "who": "grandma",
+   "text": "Ooh, lucky you! I LOVED 2026!",
+   "say": "Ooh, lucky you! I loved twenty twenty-six!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "Grandma! Give me the PEN!",
+   "say": "Grandma! Give me the pen!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c3",
+   "who": "grandma",
+   "text": "One more time, everybody!",
+   "say": "One more time, everybody!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "That counts for the whole town.",
+   "say": "That counts for the whole town.",
+   "gap": 0.05,
+   "speed": 0.8
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 2.3
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "Finders keepers. It's MY house now.",
+   "say": "Finders keepers. It's my house now.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c6",
+   "who": "toaster",
+   "text": "You never wrote the DATE!",
+   "say": "You never wrote the date!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c7",
+   "who": "grandma",
+   "text": "Ooh, I'll write the date, sweetie! 2026!",
+   "say": "Ooh, I'll write the date, sweetie! Twenty twenty-six!",
+   "gap": 0.05,
+   "speed": 0.86
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.25
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 0.3,
+   "g": 0.3
+  },
+  {
+   "line": "h1",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.4
+  },
+  {
+   "line": "h1",
+   "fx": "pop",
+   "dt": 0.62,
+   "g": 0.45
+  },
+  {
+   "line": "a2",
+   "fx": "whistle",
+   "dt": 0.0,
+   "g": 0.3,
+   "word": 3
+  },
+  {
+   "line": "a2",
+   "fx": "thud",
+   "dt": 0.55,
+   "g": 0.5,
+   "word": 3
+  },
+  {
+   "line": "b2",
+   "fx": "squeak",
+   "dt": 0,
+   "g": 0.4,
+   "word": 2
+  },
+  {
+   "line": "b3",
+   "fx": "ding",
+   "dt": -0.05,
+   "g": 0.15
+  },
+  {
+   "line": "b4",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.3
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "pop",
+   "dt": 0.6,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "whistle",
+   "dt": 0.15,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 0.7,
+   "g": 0.55,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "squeak",
+   "dt": -0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c4",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.35
+  },
+  {
+   "line": "c4",
+   "fx": "rumble",
+   "dt": 0.3,
+   "g": 0.35
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0,
+   "g": 0.5
+  },
+  {
+   "line": "h3",
+   "fx": "whoosh",
+   "dt": 0.4,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 1.1,
+   "g": 0.5
+  },
+  {
+   "line": "h3",
+   "fx": "whistle",
+   "dt": 1.5,
+   "g": 0.35
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 2.1,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "thud",
+   "dt": 2.0,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "boom",
+   "dt": 2.55,
+   "g": 0.55
+  },
+  {
+   "line": "h3",
+   "fx": "crash",
+   "dt": 2.6,
+   "g": 0.4
+  },
+  {
+   "line": "c6",
+   "fx": "crickets",
+   "dt": -0.1,
+   "g": 0.18,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "squeak",
+   "dt": 0,
+   "g": 0.35,
+   "word": 5
+  },
+  {
+   "line": "c7",
+   "fx": "riser",
+   "dt": -0.4,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c7",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.35,
+   "edge": "end"
+  }
+ ]
+}
