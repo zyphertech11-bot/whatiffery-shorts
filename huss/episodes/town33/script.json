@@ -1,0 +1,338 @@
+{
+ "number": "town33",
+ "title": "In This Town, Your New Year's Resolution Follows You Around",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, your New Year's resolution follows you around... and MAKES you keep it.",
+   "say": "In this town, your New Year's resolution follows you around, and makes you keep it.",
+   "gap": 0.08,
+   "speed": 0.88
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "My resolution? No more SWEARING.",
+   "say": "My resolution? No more swearing.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "a3",
+   "who": "rez",
+   "text": "One swear, and you get the SOAP.",
+   "say": "One swear, and you get the soap.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "a4",
+   "who": "kevin",
+   "text": "Easy. I'm a GENTLEMAN now.",
+   "say": "Easy. I'm a gentleman now.",
+   "gap": 0.55,
+   "speed": 0.86
+  },
+  {
+   "id": "b1",
+   "who": "kevin",
+   "text": "SHH... SUGAR! That's HOT!",
+   "say": "Sh. Sugar! That's hot!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "b2",
+   "who": "rez",
+   "text": "Close one.",
+   "say": "Close one.",
+   "gap": 0.2,
+   "speed": 0.86
+  },
+  {
+   "id": "b3",
+   "who": "linda",
+   "text": "Kevin, nobody KEEPS them. Mine lasted four minutes.",
+   "say": "Kevin, nobody keeps them. Mine lasted four minutes.",
+   "gap": 0.1,
+   "speed": 0.88
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "Ha! Because I'm BETTER than you people.",
+   "say": "Ha! Because I'm better than you people.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "b5",
+   "who": "duck",
+   "text": "Congratulations. You're the LAST one still keeping his.",
+   "say": "Congratulations. You're the last one still keeping his.",
+   "gap": 0.1,
+   "speed": 0.8
+  },
+  {
+   "id": "c1",
+   "who": "linda",
+   "text": "Uh-oh. So the rest are out of WORK.",
+   "say": "Uh-oh. So the rest are out of work.",
+   "gap": 0.35,
+   "speed": 0.88
+  },
+  {
+   "id": "c2",
+   "who": "kevin",
+   "text": "...Oh. Mother of PEARL.",
+   "say": "Oh. Mother of pearl.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 1.5
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "I only made ONE!",
+   "say": "I only made one!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c4",
+   "who": "grandma",
+   "text": "Sweetie! You're keeping ALL of them! I'm so PROUD!",
+   "say": "Sweetie! You're keeping all of them! I'm so proud!",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "Oh, FUCK this.",
+   "say": "Oh, fuck this.",
+   "gap": 0.4,
+   "speed": 0.86
+  },
+  {
+   "id": "c6",
+   "who": "rez",
+   "text": "Open WIDE.",
+   "say": "Open wide.",
+   "gap": 0.05,
+   "speed": 0.86
+  },
+  {
+   "id": "h3",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.9
+  },
+  {
+   "id": "c7",
+   "who": "kevin",
+   "text": "Totally... worth it.",
+   "say": "Totally. Worth it.",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "c8",
+   "who": "grandma",
+   "text": "Language, sweetie! Make a resolution: no more swearing!",
+   "say": "Language, sweetie! Make a resolution. No more swearing!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c9",
+   "who": "rez",
+   "text": "One swear, and you get the SOAP.",
+   "say": "One swear, and you get the soap.",
+   "gap": 0.05,
+   "speed": 0.86
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.2
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.58,
+   "g": 0.35
+  },
+  {
+   "line": "a1",
+   "fx": "crash",
+   "dt": 2.12,
+   "g": 0.35
+  },
+  {
+   "line": "h1",
+   "fx": "whistle",
+   "dt": 0,
+   "g": 0.3
+  },
+  {
+   "line": "a3",
+   "fx": "squeak",
+   "dt": 0,
+   "g": 0.3,
+   "word": 6
+  },
+  {
+   "line": "b1",
+   "fx": "splash",
+   "dt": 0,
+   "g": 0.35
+  },
+  {
+   "line": "b2",
+   "fx": "ding",
+   "dt": -0.05,
+   "g": 0.15
+  },
+  {
+   "line": "b5",
+   "fx": "ding",
+   "dt": 0,
+   "g": 0.2,
+   "word": 1
+  },
+  {
+   "line": "c1",
+   "fx": "creak",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "crickets",
+   "dt": -0.1,
+   "g": 0.15,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "rumble",
+   "dt": 0,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.5,
+   "g": 0.5
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.68,
+   "g": 0.4
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 1.72,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "thud",
+   "dt": 1.7,
+   "g": 0.5
+  },
+  {
+   "line": "c3",
+   "fx": "ring",
+   "dt": 0,
+   "g": 0.12
+  },
+  {
+   "line": "c3",
+   "fx": "splash",
+   "dt": 0.3,
+   "g": 0.25
+  },
+  {
+   "line": "c5",
+   "fx": "crickets",
+   "dt": 0,
+   "g": 0.15,
+   "edge": "end"
+  },
+  {
+   "line": "c6",
+   "fx": "squeak",
+   "dt": 0,
+   "g": 0.3,
+   "edge": "end"
+  },
+  {
+   "line": "h3",
+   "fx": "slap",
+   "dt": 0,
+   "g": 0.45
+  },
+  {
+   "line": "h3",
+   "fx": "plop",
+   "dt": 0.2,
+   "g": 0.4
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.45,
+   "g": 0.35
+  },
+  {
+   "line": "h3",
+   "fx": "pop",
+   "dt": 0.7,
+   "g": 0.3
+  },
+  {
+   "line": "c7",
+   "fx": "pop",
+   "dt": 0.0,
+   "g": 0.3,
+   "word": 1
+  },
+  {
+   "line": "c7",
+   "fx": "pop",
+   "dt": 0.0,
+   "g": 0.3,
+   "word": 2
+  },
+  {
+   "line": "c9",
+   "fx": "pop",
+   "dt": -0.15,
+   "g": 0.4
+  }
+ ]
+}

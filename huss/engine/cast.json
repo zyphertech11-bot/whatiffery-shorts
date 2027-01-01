@@ -96,5 +96,11 @@
   "speed": 0.9,
   "color": "#ff8f7a"
  },
- "_note": "Pitch chosen by the owner on 17 Dec 2026 (\"pitch 1\"): everything high. Kevin narrates. No deep narrator, ever."
+ "_note": "Pitch chosen by the owner on 17 Dec 2026 (\"pitch 1\"): everything high. Kevin narrates. No deep narrator, ever.",
+ "rez": {
+  "voice": "am_liam",
+  "pitch": 1.6,
+  "speed": 0.86,
+  "color": "#b6ff6a"
+ }
 }
