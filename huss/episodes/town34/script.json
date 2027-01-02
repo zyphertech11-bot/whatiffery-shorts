@@ -1,0 +1,370 @@
+{
+ "number": "town34",
+ "title": "In This Town, the Floor Is Actually Lava",
+ "tail": 0.6,
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kevin",
+   "text": "In this town, when somebody yells \"the floor is lava\"... the floor IS lava.",
+   "say": "In this town, when somebody yells the floor is lava, the floor is lava.",
+   "gap": 0.08,
+   "speed": 0.88
+  },
+  {
+   "id": "h1",
+   "who": "huss",
+   "crowd": true,
+   "n": 3,
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "who": "kevin",
+   "text": "First day delivering pizza. Thirty seconds, or it's FREE.",
+   "say": "First day delivering pizza. Thirty seconds, or it's free.",
+   "gap": 0.1,
+   "speed": 0.88
+  },
+  {
+   "id": "a3",
+   "who": "grandma",
+   "text": "Over here, sweetie!",
+   "say": "Over here, sweetie!",
+   "gap": 0.12,
+   "speed": 0.86
+  },
+  {
+   "id": "a4",
+   "who": "baby",
+   "text": "The floor is LAVA!",
+   "say": "The floor is lava!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "a5",
+   "who": "kevin",
+   "text": "Buddy, it's been lava for six HOURS!",
+   "say": "Buddy, it's been lava for six hours!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "b1",
+   "who": "fridge",
+   "text": "Kevin. I'm a fridge. In a hole. In LAVA.",
+   "say": "Kevin. I'm a fridge. In a hole. In lava.",
+   "gap": 0.12,
+   "speed": 0.9
+  },
+  {
+   "id": "b2",
+   "who": "kevin",
+   "text": "Okay. Couch... bin...",
+   "say": "Okay. Couch. Bin.",
+   "gap": 0.05,
+   "speed": 0.86
+  },
+  {
+   "id": "b3",
+   "who": "linda",
+   "text": "That's my fucking HOUSE!",
+   "say": "That's my fucking house!",
+   "gap": 0.1,
+   "speed": 0.88
+  },
+  {
+   "id": "b4",
+   "who": "kevin",
+   "text": "...and the DUCK!",
+   "say": "And, the duck!",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "b5",
+   "who": "duck",
+   "text": "Kevin. You're standing on a police officer.",
+   "say": "Kevin. You're standing on a police officer.",
+   "gap": 0.12,
+   "speed": 0.8
+  },
+  {
+   "id": "b6",
+   "who": "kevin",
+   "text": "Buddy! Say it's NOT lava, and you get PIZZA!",
+   "say": "Buddy! Say it's not lava, and you get pizza!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c1",
+   "who": "baby",
+   "text": "The floor is NOT lava!",
+   "say": "The floor is not lava!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c2",
+   "who": "linda",
+   "text": "It's OVER!",
+   "say": "It's over!",
+   "gap": 0.35,
+   "speed": 0.88
+  },
+  {
+   "id": "c3",
+   "who": "kevin",
+   "text": "Finally! Who even YELLS \"the floor is lava\"?",
+   "say": "Finally! Who even yells the floor is lava?",
+   "gap": 0.35,
+   "speed": 0.86
+  },
+  {
+   "id": "c4",
+   "who": "duck",
+   "text": "You just said it, Kevin.",
+   "say": "You just said it, Kevin.",
+   "gap": 0.15,
+   "speed": 0.8
+  },
+  {
+   "id": "c5",
+   "who": "kevin",
+   "text": "...Oh, fuck.",
+   "say": "Oh, fuck.",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "h2",
+   "who": "huss",
+   "crowd": true,
+   "n": 4,
+   "gap": 1.4
+  },
+  {
+   "id": "c6",
+   "who": "grandma",
+   "text": "Ooh, pizza! Thank you, sweetie!",
+   "say": "Ooh, pizza! Thank you, sweetie!",
+   "gap": 0.1,
+   "speed": 0.86
+  },
+  {
+   "id": "c7",
+   "who": "kevin",
+   "text": "How are you ON the floor?!",
+   "say": "How are you on the floor?!",
+   "gap": 0.15,
+   "speed": 0.86
+  },
+  {
+   "id": "c8",
+   "who": "grandma",
+   "text": "Fluffy slippers, sweetie.",
+   "say": "Fluffy slippers, sweetie.",
+   "gap": 0.35,
+   "speed": 0.86
+  },
+  {
+   "id": "c9",
+   "who": "duck",
+   "text": "Thirty-one seconds. It's FREE.",
+   "say": "Thirty one seconds. It's free.",
+   "gap": 0.15,
+   "speed": 0.8
+  },
+  {
+   "id": "c10",
+   "who": "kevin",
+   "text": "Seriously. Who even yells \"the floor is...\"",
+   "say": "Seriously. Who even yells the floor is",
+   "gap": 0.05,
+   "speed": 0.86
+  }
+ ],
+ "sfx": [
+  {
+   "line": "a1",
+   "fx": "riser",
+   "dt": 0,
+   "g": 0.2
+  },
+  {
+   "line": "a1",
+   "fx": "fizz",
+   "dt": 0.3,
+   "g": 0.15
+  },
+  {
+   "line": "a1",
+   "fx": "boom",
+   "dt": 1.6,
+   "g": 0.35
+  },
+  {
+   "line": "a1",
+   "fx": "whoosh",
+   "dt": 1.62,
+   "g": 0.35
+  },
+  {
+   "line": "h1",
+   "fx": "whistle",
+   "dt": 0,
+   "g": 0.25
+  },
+  {
+   "line": "a2",
+   "fx": "tick",
+   "dt": 0,
+   "g": 0.15,
+   "word": 4
+  },
+  {
+   "line": "a4",
+   "fx": "fizz",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "b1",
+   "fx": "fizz",
+   "dt": 0,
+   "g": 0.15
+  },
+  {
+   "line": "b2",
+   "fx": "boing",
+   "dt": 0,
+   "g": 0.3,
+   "word": 1
+  },
+  {
+   "line": "b2",
+   "fx": "boing",
+   "dt": 0,
+   "g": 0.3,
+   "word": 2
+  },
+  {
+   "line": "b3",
+   "fx": "thud",
+   "dt": -0.1,
+   "g": 0.3
+  },
+  {
+   "line": "b4",
+   "fx": "boing",
+   "dt": -0.05,
+   "g": 0.35
+  },
+  {
+   "line": "b4",
+   "fx": "oof",
+   "dt": 0.2,
+   "g": 0.3
+  },
+  {
+   "line": "c1",
+   "fx": "ding",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c2",
+   "fx": "thud",
+   "dt": 0.1,
+   "g": 0.35,
+   "edge": "end"
+  },
+  {
+   "line": "c3",
+   "fx": "fizz",
+   "dt": 0,
+   "g": 0.35,
+   "word": 6
+  },
+  {
+   "line": "c3",
+   "fx": "rumble",
+   "dt": 0.1,
+   "g": 0.3,
+   "word": 6
+  },
+  {
+   "line": "c5",
+   "fx": "crickets",
+   "dt": -0.1,
+   "g": 0.12,
+   "edge": "end"
+  },
+  {
+   "line": "h2",
+   "fx": "boom",
+   "dt": 0.0,
+   "g": 0.45
+  },
+  {
+   "line": "h2",
+   "fx": "whoosh",
+   "dt": 0.05,
+   "g": 0.5
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.5,
+   "g": 0.35
+  },
+  {
+   "line": "h2",
+   "fx": "boing",
+   "dt": 0.75,
+   "g": 0.3
+  },
+  {
+   "line": "h2",
+   "fx": "crash",
+   "dt": 1.45,
+   "g": 0.4
+  },
+  {
+   "line": "c6",
+   "fx": "boing",
+   "dt": 0.3,
+   "g": 0.15
+  },
+  {
+   "line": "c7",
+   "fx": "boing",
+   "dt": 0.2,
+   "g": 0.15
+  },
+  {
+   "line": "c8",
+   "fx": "fizz",
+   "dt": 0,
+   "g": 0.15
+  },
+  {
+   "line": "c9",
+   "fx": "ding",
+   "dt": 0,
+   "g": 0.2,
+   "edge": "end"
+  },
+  {
+   "line": "c10",
+   "fx": "mmf",
+   "dt": 0.0,
+   "g": 0.4,
+   "edge": "end"
+  }
+ ]
+}
